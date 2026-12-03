@@ -1,0 +1,131 @@
+agent,task,error_kind,failed_tests,error_tests,lib_frames,first_E,fstage,ref_raise,ref_new_def,ref_new_class,ref_units,hit_units,missed_units
+cpubbig,rich_3180,wrong value (assertion),4,0,,"AssertionError: assert ['kji', 'hgf', 'edc', 'ba'] == ['abc', 'def', 'ghi', 'jk']",no fix function touched,0,3,0,4,0,4
+31B-e8,rich_3676,wrong value (assertion),1,0,,ZeroDivisionError: division by zero,some fix functions touched,0,0,0,6,1,5
+31B-e8,rich_3675,wrong value (assertion),1,0,,assert False,no fix function touched,0,0,0,4,0,4
+cpubtests,rich_3934,wrong value (assertion),1,0,,AssertionError: assert '\n' not in '\x1b[?25l\n\x1b[?25h',no fix function touched,0,1,0,3,0,3
+cpubtests,rich_3180,wrong value (assertion),13,0,,"AssertionError: assert ['kji', 'hgf', 'edc', 'ba'] == ['abc', 'def', 'ghi', 'jk']",no fix function touched,0,3,0,4,0,4
+31B-e8,rich_3480,ran out of memory,0,0,,,no fix function touched,0,0,0,2,0,2
+cpub,rich_3052,wrong value (assertion),1,0,,AssertionError: assert 'FoO' == 'foo',some fix functions touched,1,0,0,5,1,4
+31B-e8-fix,fastapi_14986,wrong value (assertion),2,0,,assert False,some fix functions touched,0,1,0,3,1,2
+31B-e8,fastapi_15589,wrong value (assertion),2,0,,AssertionError: assert {'x_user_id':...rscore-value'} == {'x_user_id':...enated-value'},no fix function touched,0,0,0,1,0,1
+31B-e8,fastapi_14258,other,1,0,,fastapi.exceptions.FastAPIError: Cannot include a router into itself,no fix function touched,0,0,0,1,0,1
+cpubbig,rich_3953,wrong value (assertion),10,0,,"AssertionError: assert (' ', ' 🔧') == (' ', ' ')",some fix functions touched,0,0,0,2,1,1
+31B-e8,rich_3944,wrong value (assertion),1,0,,AssertionError: assert 0 == 1,no fix function touched,0,0,0,1,0,1
+31B-e8,rich_3953,wrong value (assertion),2,0,,AssertionError: assert 2 == 1,some fix functions touched,0,0,0,2,1,1
+31B-e8,rich_3468,wrong value (assertion),1,0,,AssertionError: assert 120 == 1,no fix function touched,1,2,0,4,0,4
+cpub,fastapi_14616,wrong value (assertion),3,0,,"AssertionError: {""detail"":[{""type"":""json_type"",""loc"":[""body"",""items""],""msg"":""JSON input should be string, bytes or bytearray"",""input"":[""[\""abc\"", \""def\""]""]}]}",no fix function touched,0,1,0,2,0,2
+cpub,fastapi_15588,"exception raised, message wrong",6,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",1,3,0,2,2,0
+cpubbig,rich_3278,wrong value (assertion),4,0,,AssertionError: assert 'Found 4 erro... files)\x1b(B' == 'Found 4 erro...source files)',"all fix functions touched, still fails",0,0,0,1,1,0
+cpubbig,rich_4006,wrong value (assertion),6,0,,"assert [] == [(0, 1, 0)]",some fix functions touched,0,0,0,2,1,1
+cpub,rich_4076,wrong value (assertion),4,0,,AssertionError: assert [<text 'Hello...ue=0))))] ''>] == [<text 'Hello...ext '' [] ''>],no fix function touched,0,0,0,1,0,1
+31B-e8-fix,fastapi_14487,wrong value (assertion),1,0,,AssertionError: assert 'Validation errors:' in 'Invalid request',"all fix functions touched, still fails",0,1,0,1,1,0
+cpub,rich_3061,missing or wrong name (import/attribute),12,0,,"AssertionError: assert [Span(0, 1, '...pan(4, 7, '')] == []",some fix functions touched,0,2,0,12,1,11
+cpub,rich_3942,wrong value (assertion),6,0,,,some fix functions touched,0,0,1,5,1,4
+cpub,rich_3676,wrong value (assertion),1,0,,ZeroDivisionError: division by zero,some fix functions touched,0,0,0,6,1,5
+cpubtests,fastapi_15588,"exception raised, message wrong",6,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",1,3,0,2,2,0
+cpubtests,rich_3944,wrong value (assertion),1,0,,AssertionError: assert 0 == 1,no fix function touched,0,0,0,1,0,1
+31B-e8,fastapi_14448,missing or wrong name (import/attribute),4,0,/usr/local/lib/python3.13/contextlib.py:enter_async_context;/usr/local/lib/python3.13/contextlib.py:__aenter__;fastapi/concurrency.py:contextmanager_in_threadpool,TypeError: vars() argument must have __dict__ attribute,some fix functions touched,0,2,0,3,1,2
+cpubtests,fastapi_13920,wrong value (assertion),1,0,,assert 422 == 200,no fix function touched,0,0,0,2,0,2
+cpub,rich_3521,wrong value (assertion),4,0,,AssertionError: assert 23 == 21,no fix function touched,0,0,0,1,0,1
+cpubtests,fastapi_14616,wrong value (assertion),3,0,,"AssertionError: {""detail"":[{""type"":""json_type"",""loc"":[""body"",""items""],""msg"":""JSON input should be string, bytes or bytearray"",""input"":[""[\""abc\"", \""def\""]""]}]}",no fix function touched,0,1,0,2,0,2
+cpubtests,rich_3782,wrong value (assertion),7,0,,AssertionError: assert '╭───────────...──────────╯\n' == '╭───────────...──────────╯\n',no fix function touched,0,2,1,7,0,7
+31B-e8,fastapi_15588,expected exception not raised,6,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",1,3,0,2,2,0
+31B-e8-fix,rich_3061,missing or wrong name (import/attribute),12,0,,"AssertionError: assert [Span(0, 1, '...pan(4, 7, '')] == []",some fix functions touched,0,2,0,12,1,11
+cpubbig,rich_3675,wrong value (assertion),1,0,,assert False,no fix function touched,0,0,0,4,0,4
+cpub,fastapi_14448,library raised an exception,8,0,fastapi/routing.py:app;fastapi/routing.py:app;fastapi/routing.py:serialize_response,TypeError: 'coroutine' object is not iterable,no fix function touched,0,2,0,3,0,3
+cpub,rich_3930,tests could not import or collect,0,2,/usr/local/lib/python3.13/importlib/__init__.py:import_module;/usr/local/lib/python3.13/importlib/__init__.py:import_module,ImportError: cannot import name 'CellSpan' from 'rich.cells' (/tmp/swegemma_sandbox_930d7591-b3c_aehe6a2l/workspace/rich/cells.py),some fix functions touched,1,11,1,27,2,25
+cpub,fastapi_13920,wrong value (assertion),1,0,,assert 422 == 200,no fix function touched,0,0,0,2,0,2
+31B-e8,rich_3063,wrong value (assertion),2,0,,AssertionError: assert 'foo\\\\[bar]' == 'foo\\\\\\[bar]',no fix function touched,0,0,0,2,0,2
+31B-e8-fix,fastapi_14306,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,"File ""/tmp/swegemma_sandbox_e27ee020-22a_3xdl9mf3/workspace/fastapi/exceptions.py"", line 171",some fix functions touched,0,7,1,7,1,6
+cpub,rich_3782,wrong value (assertion),10,0,,assert '\x1b[1;39;41...    \x1b[0m\n' == '\x1b[1;39;41...alue\x1b[0m\n',no fix function touched,0,2,1,7,0,7
+31B-e8,fastapi_13920,wrong value (assertion),1,0,,assert 422 == 200,no fix function touched,0,0,0,2,0,2
+31B-e8-fix,fastapi_13920,wrong value (assertion),1,0,,assert 422 == 200,no fix function touched,0,0,0,2,0,2
+31B-e8,rich_3942,wrong value (assertion),6,0,,,some fix functions touched,0,0,1,5,1,4
+31B-e8,rich_3718,wrong value (assertion),1,0,,AssertionError: assert '\x1b[44m╭─\x...4m─╯\x1b[0m\n' == '\x1b[44m╭─\x...4m─╯\x1b[0m\n',no fix function touched,0,0,0,2,0,2
+31B-e8,rich_4006,wrong value (assertion),14,0,,"AssertionError: assert ('👩\u200d', '🔧') == ('👩\u200d🔧', '')",some fix functions touched,0,0,0,2,1,1
+cpubtests,rich_3777,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,"File ""/tmp/swegemma_sandbox_e86235c2-91a_80t4fiam/workspace/rich/console.py"", line 972",no fix function touched,0,0,0,3,0,3
+cpubtests,rich_3675,wrong value (assertion),1,0,,assert False,no fix function touched,0,0,0,4,0,4
+cpubbig,fastapi_15280,missing or wrong name (import/attribute),1,0,,AttributeError: 'FastAPI' object has no attribute 'vibe',no fix function touched,1,3,0,3,0,3
+cpubtests,fastapi_14306,wrong value (assertion),7,0,,"assert 'get_user' in ""1 validation errors:\n  {'type': 'int_parsing', 'loc': ('path', 'user_id'), 'msg': 'Input should be a valid integer, unable to parse strin",some fix functions touched,0,7,1,7,1,6
+31B-e8,fastapi_14986,wrong value (assertion),4,0,,assert False,some fix functions touched,0,1,0,3,1,2
+cpub,fastapi_15800,missing or wrong name (import/attribute),47,0,,TypeError: FastAPI.frontend() got an unexpected keyword argument 'fallback',no fix function touched,15,34,4,17,0,17
+cpubbig,rich_3782,wrong value (assertion),7,0,,AssertionError: assert '╭───────────...──────────╯\n' == '╭───────────...──────────╯\n',no patch,0,2,1,7,0,7
+31B-e8,rich_3772,ran out of memory,1,0,rich/console.py:print_exception,MemoryError,no fix function touched,0,0,0,4,0,4
+cpub,rich_3777,missing or wrong name (import/attribute),96,0,,AttributeError: property 'is_interactive' of 'Console' object has no setter,no fix function touched,0,0,0,3,0,3
+cpubtests,fastapi_15280,other,1,0,,TypeError: APIRouter.vibe() got an unexpected keyword argument 'prompt',no fix function touched,1,3,0,3,0,3
+cpub,rich_3472,missing or wrong name (import/attribute),2,0,rich/pretty.py:__rich_console__;rich/pretty.py:pretty_repr;rich/pretty.py:traverse,"assert 'Foo(\n    ba... \'bar\'"")\n)' == 'Foo(bar=Attr...te \'bar\'""))'",no fix function touched,0,0,0,1,0,1
+31B-e8-fix,rich_3930,tests could not import or collect,0,2,/usr/local/lib/python3.13/importlib/__init__.py:import_module;/usr/local/lib/python3.13/importlib/__init__.py:import_module,ImportError: cannot import name 'CellSpan' from 'rich.cells' (/tmp/swegemma_sandbox_5923b63d-377_9o9xjzbl/workspace/rich/cells.py),some fix functions touched,1,11,1,27,2,25
+31B-e8,rich_3061,missing or wrong name (import/attribute),12,0,,"AssertionError: assert [Span(0, 1, '...pan(4, 7, '')] == []",some fix functions touched,0,2,0,12,1,11
+cpub,rich_3675,wrong value (assertion),1,0,,assert False,no fix function touched,0,0,0,4,0,4
+31B-e8,rich_3777,missing or wrong name (import/attribute),1,0,,AttributeError: 'Console' object has no attribute 'is_interactive',no fix function touched,0,0,0,3,0,3
+cpub,rich_3935,wrong value (assertion),3,0,,AssertionError: assert 'test table\n...           \n' == 'test table\n...           \n',no fix function touched,0,0,0,5,0,5
+cpub,fastapi_14986,wrong value (assertion),5,0,,assert False,some fix functions touched,0,1,0,3,2,1
+31B-e8,rich_3934,wrong value (assertion),1,0,,AssertionError: assert '\n' not in '\x1b[?25l\n\x1b[?25h',no fix function touched,0,1,0,3,0,3
+cpub,fastapi_14479,"exception raised, message wrong",4,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",0,0,0,1,1,0
+31B-e8-fix,rich_4006,wrong value (assertion),6,0,,"assert [] == [(0, 1, 0)]",some fix functions touched,0,0,0,2,1,1
+31B-e8-fix,rich_3944,wrong value (assertion),1,0,,AssertionError: assert 0 == 1,no fix function touched,0,0,0,1,0,1
+cpubtests,rich_4076,wrong value (assertion),4,0,,AssertionError: assert [<text 'Hello...ue=0))))] ''>] == [<text 'Hello...ext '' [] ''>],no fix function touched,0,0,0,1,0,1
+cpubtests,rich_3772,ran out of memory,0,0,,,no fix function touched,0,0,0,4,0,4
+cpub,rich_3772,ran out of memory,0,0,,,some fix functions touched,0,0,0,4,1,3
+cpub,rich_3471,library raised an exception,1,0,rich/console.py:render;rich/text.py:__rich_console__;rich/text.py:wrap,IndexError: list index out of range,no fix function touched,0,0,0,1,0,1
+cpub,rich_3944,wrong value (assertion),1,0,,AssertionError: assert 0 == 1,no fix function touched,0,0,0,1,0,1
+cpubtests,rich_3938,missing or wrong name (import/attribute),3,0,,AttributeError: type object 'Segment' has no attribute 'split_lines_terminator',no fix function touched,0,1,0,2,0,2
+cpub,fastapi_15661,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,ModuleNotFoundError: No module named 'scripts.prepare_release',no fix function touched,8,9,0,1,0,1
+cpubtests,rich_3953,wrong value (assertion),1,0,,AssertionError: assert 1 == 0,some fix functions touched,0,0,0,2,1,1
+31B-e8-fix,rich_3105,wrong value (assertion),3,0,,assert '<!DOCTYPE ht...y>\n</html>\n' == '<!DOCTYPE ht...y>\n</html>\n',no fix function touched,0,0,0,1,0,1
+cpubbig,rich_3772,ran out of memory,1,0,rich/console.py:print_exception,MemoryError,no fix function touched,0,0,0,4,0,4
+cpub,fastapi_14306,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,"File ""/tmp/swegemma_sandbox_f6aaf5f6-35c_b1h32c4n/workspace/fastapi/exceptions.py"", line 175",some fix functions touched,0,7,1,7,3,4
+31B-e8-fix,rich_3953,wrong value (assertion),1,0,,AssertionError: assert 1 == 0,some fix functions touched,0,0,0,2,1,1
+cpubbig,rich_3938,missing or wrong name (import/attribute),3,0,,AttributeError: type object 'Segment' has no attribute 'split_lines_terminator',no fix function touched,0,1,0,2,0,2
+31B-e8-fix,fastapi_15800,missing or wrong name (import/attribute),60,0,,TypeError: StaticFiles.__init__() takes 1 positional argument but 2 were given,some fix functions touched,15,34,4,17,2,15
+cpubbig,fastapi_15588,"exception raised, message wrong",6,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",1,3,0,2,2,0
+31B-e8-fix,fastapi_15661,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,ModuleNotFoundError: No module named 'scripts.prepare_release',no fix function touched,8,9,0,1,0,1
+31B-e8,fastapi_14479,"exception raised, message wrong",4,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",0,0,0,1,1,0
+cpubbig,fastapi_14448,missing or wrong name (import/attribute),4,0,/usr/local/lib/python3.13/contextlib.py:enter_async_context;/usr/local/lib/python3.13/contextlib.py:__aenter__;fastapi/concurrency.py:contextmanager_in_threadpool,TypeError: vars() argument must have __dict__ attribute,no fix function touched,0,2,0,3,0,3
+31B-e8,rich_3930,tests could not import or collect,0,2,/usr/local/lib/python3.13/importlib/__init__.py:import_module;/usr/local/lib/python3.13/importlib/__init__.py:import_module,ImportError: cannot import name 'CellSpan' from 'rich.cells' (/tmp/swegemma_sandbox_dc7e8eeb-59d_6znan0pa/workspace/rich/cells.py),some fix functions touched,1,11,1,27,1,26
+cpubtests,fastapi_9753,library raised an exception,5,0,fastapi/routing.py:app;fastapi/routing.py:app;fastapi/routing.py:app,fastapi.exceptions.ResponseValidationError: 1 validation errors:,no fix function touched,0,0,0,2,0,2
+cpubtests,fastapi_14479,"exception raised, message wrong",4,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",0,0,0,1,1,0
+31B-e8,rich_3052,wrong value (assertion),1,0,,AssertionError: assert 'FoO' == 'foo',some fix functions touched,1,0,0,5,1,4
+31B-e8-fix,rich_3535,wrong value (assertion),1,0,,AssertionError: assert None,some fix functions touched,0,0,0,2,1,1
+31B-e8,fastapi_14306,wrong value (assertion),7,0,,"assert 'get_user' in ""1 validation errors:\n  {'type': 'int_parsing', 'loc': ('path', 'user_id'), 'msg': 'Input should be a valid integer, unable to parse strin",some fix functions touched,0,7,1,7,1,6
+cpubtests,fastapi_15661,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,ModuleNotFoundError: No module named 'scripts.prepare_release',no fix function touched,8,9,0,1,0,1
+31B-e8-fix,rich_3472,missing or wrong name (import/attribute),2,0,rich/pretty.py:__rich_console__;rich/pretty.py:pretty_repr;rich/pretty.py:traverse,"assert 'Foo(\n    ba... \'bar\'"")\n)' == 'Foo(bar=Attr...te \'bar\'""))'",no fix function touched,0,0,0,1,0,1
+31B-e8,rich_3521,wrong value (assertion),4,0,,AssertionError: assert 23 == 21,no fix function touched,0,0,0,1,0,1
+cpub,rich_4006,wrong value (assertion),6,0,,"assert [] == [(0, 1, 0)]",some fix functions touched,0,0,0,2,1,1
+cpubbig,rich_3468,wrong value (assertion),1,0,,AssertionError: assert 120 == 1,no fix function touched,1,2,0,4,0,4
+cpubtests,fastapi_14986,wrong value (assertion),4,0,,assert False,some fix functions touched,0,1,0,3,1,2
+cpubbig,rich_3934,wrong value (assertion),1,0,,AssertionError: assert '\n' not in '\x1b[?25l\r...n\x1b[?25h\r',no fix function touched,0,1,0,3,0,3
+cpubtests,rich_3935,wrong value (assertion),2,0,,AssertionError: assert '────────────...         \n\n' == '────────────...         \n\n',no fix function touched,0,0,0,5,0,5
+cpub,rich_3063,wrong value (assertion),1,0,,AssertionError: assert 'C:\\' == 'C:\\\\',no fix function touched,0,0,0,2,0,2
+cpubtests,rich_3535,wrong value (assertion),1,0,,AssertionError: assert None,some fix functions touched,0,0,0,2,1,1
+31B-e8-fix,fastapi_14448,missing or wrong name (import/attribute),4,0,/usr/local/lib/python3.13/contextlib.py:enter_async_context;/usr/local/lib/python3.13/contextlib.py:__aenter__;fastapi/concurrency.py:contextmanager_in_threadpool,TypeError: vars() argument must have __dict__ attribute,no fix function touched,0,2,0,3,0,3
+cpubtests,rich_3930,tests could not import or collect,0,2,/usr/local/lib/python3.13/importlib/__init__.py:import_module;/usr/local/lib/python3.13/importlib/__init__.py:import_module,ImportError: cannot import name 'CellSpan' from 'rich.cells' (/tmp/swegemma_sandbox_076c7597-a3b_d1_53m81/workspace/rich/cells.py),some fix functions touched,1,11,1,27,2,25
+cpub,fastapi_14258,other,1,0,,fastapi.exceptions.FastAPIError: Cannot include a router into itself,no fix function touched,0,0,0,1,0,1
+cpubtests,rich_3468,wrong value (assertion),1,0,,AssertionError: assert 120 == 1,no fix function touched,1,2,0,4,0,4
+31B-e8-fix,rich_3935,wrong value (assertion),2,0,,AssertionError: assert '────────────...         \n\n' == '────────────...         \n\n',no fix function touched,0,0,0,5,0,5
+cpubtests,rich_3942,wrong value (assertion),7,0,,AssertionError: assert 'inline \x1b[...           \n' == 'inline \x1b[...           \n',some fix functions touched,0,0,1,5,1,4
+cpub,rich_3468,wrong value (assertion),1,0,,AssertionError: assert 120 == 1,no fix function touched,1,2,0,4,0,4
+cpubbig,fastapi_14306,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,"File ""/tmp/swegemma_sandbox_5ee0fa68-7b7_t4t5i5mh/workspace/fastapi/exceptions.py"", line 166",some fix functions touched,0,7,1,7,1,6
+31B-e8,rich_4075,wrong value (assertion),1,0,,AssertionError: assert '\n' == '!',no fix function touched,0,1,0,3,0,3
+31B-e8-fix,rich_3777,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,"File ""/tmp/swegemma_sandbox_381ddc78-526_6ccneg0e/workspace/rich/console.py"", line 972",no fix function touched,0,0,0,3,0,3
+31B-e8,fastapi_15661,tests could not import or collect,0,1,/usr/local/lib/python3.13/importlib/__init__.py:import_module,ModuleNotFoundError: No module named 'scripts.prepare_release',no fix function touched,8,9,0,1,0,1
+31B-e8,rich_3535,wrong value (assertion),1,0,,AssertionError: assert None,some fix functions touched,0,0,0,2,1,1
+cpubtests,rich_4006,other,0,0,,,no fix function touched,0,0,0,2,0,2
+cpubtests,fastapi_14487,wrong value (assertion),1,0,,AssertionError: assert 'Validation errors:' in 'Validation Error',"all fix functions touched, still fails",0,1,0,1,1,0
+cpub,rich_3934,wrong value (assertion),1,0,,AssertionError: assert '\n' not in '\x1b[?25l\n\x1b[?25h',no fix function touched,0,1,0,3,0,3
+31B-e8,fastapi_14487,wrong value (assertion),1,0,,AssertionError: assert 'Validation errors:' in 'Validation Error',"all fix functions touched, still fails",0,1,0,1,1,0
+cpubbig,fastapi_14479,"exception raised, message wrong",4,0,,AssertionError: Regex pattern did not match.,"all fix functions touched, still fails",0,0,0,1,1,0
+cpubbig,rich_3930,tests could not import or collect,0,2,/usr/local/lib/python3.13/importlib/__init__.py:import_module;/usr/local/lib/python3.13/importlib/__init__.py:import_module,ImportError: cannot import name 'CellSpan' from 'rich.cells' (/tmp/swegemma_sandbox_5f8b337f-dbf_efgy3z20/workspace/rich/cells.py),some fix functions touched,1,11,1,27,1,26
+cpubtests,rich_3052,wrong value (assertion),1,0,,AssertionError: assert 'FoO' == 'foo',some fix functions touched,1,0,0,5,1,4
+cpubtests,rich_3471,library raised an exception,1,0,rich/console.py:render;rich/text.py:__rich_console__;rich/text.py:wrap,IndexError: list index out of range,no fix function touched,0,0,0,1,0,1
+cpub,fastapi_14487,wrong value (assertion),1,0,,AssertionError: assert 'Validation errors:' in 'Validation Error',"all fix functions touched, still fails",0,1,0,1,1,0
+cpub,rich_3953,wrong value (assertion),2,0,,AssertionError: assert 2 == 1,some fix functions touched,0,0,0,2,1,1
+cpubbig,rich_3052,wrong value (assertion),1,0,,AssertionError: assert 'FoO' == 'foo',some fix functions touched,1,0,0,5,1,4
+cpub,rich_3470,wrong value (assertion),1,0,,AssertionError: assert 'Print 0\nPri... 3\nPrint 4\n' == 'Print 0\n',no fix function touched,0,0,0,1,0,1
+cpubtests,rich_3676,missing or wrong name (import/attribute),1,0,,ZeroDivisionError: division by zero,some fix functions touched,0,0,0,6,1,5
+31B-e8,rich_3935,wrong value (assertion),2,0,,AssertionError: assert '────────────...         \n\n' == '────────────...         \n\n',no fix function touched,0,0,0,5,0,5
+cpubbig,rich_3061,missing or wrong name (import/attribute),12,0,,"AssertionError: assert [Span(0, 1, '...pan(4, 7, '')] == []",some fix functions touched,0,2,0,12,1,11
+cpub,rich_4079,wrong value (assertion),1,0,,AssertionError: assert '\n\x1b[36m  ...    \x1b[0m\n' == '\n\x1b[36m  ...    \x1b[0m\n',no fix function touched,0,0,0,1,0,1
+cpub,rich_3535,wrong value (assertion),1,0,,AssertionError: assert None,some fix functions touched,0,0,0,2,1,1
+cpubtests,fastapi_14258,other,1,0,,fastapi.exceptions.FastAPIError: Cannot include a router into itself,no fix function touched,0,0,0,1,0,1
+cpubtests,fastapi_14448,missing or wrong name (import/attribute),4,0,/usr/local/lib/python3.13/contextlib.py:enter_async_context;/usr/local/lib/python3.13/contextlib.py:__aenter__;fastapi/concurrency.py:contextmanager_in_threadpool,TypeError: vars() argument must have __dict__ attribute,no fix function touched,0,2,0,3,0,3

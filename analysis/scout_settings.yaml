@@ -1,0 +1,23 @@
+# Settings for analysis/idea_scout.py (spec 001 US1, #179). One declaration per setting, the same in every
+# environment; a change comes by pull request. The credential is not here: KAGGLE_API_TOKEN comes from the environment.
+
+# The competition whose main board and public notebooks are read.
+competition_slug: gemma-4-developer-agent
+
+# The host's small-model leaderboard: a notebook whose output holds leaderboard.csv (Rank, TeamName, PublicScore).
+small_board_notebook_ref: ryanholbrook/gemma-4-developer-agent-small-model-leaderboard
+
+# Our team on both boards.
+our_team_name: jcblearning
+
+# Our best public score per model. A notebook claiming more than its model's number is flagged is_above_our_best.
+# 31b: entry 31B-e8, ref 58486057 (docs/leaderboard-plan.md). e4b and e2b: the small-model bar this spec names.
+our_best_ratio:
+  "e4b": 0.08
+  "e2b": 0.08
+  "31b": 0.17
+
+# Notebook listing: rows per page, the most pages one scan reads, and how far back a first scan (no rows yet) goes.
+kernel_list_page_size: 100
+max_list_pages: 10
+first_scan_days: 7

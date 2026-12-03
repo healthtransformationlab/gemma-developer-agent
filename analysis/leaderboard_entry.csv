@@ -1,0 +1,17 @@
+ref,submitted_ts,finished_ts,wall_hours,final_status_text,budget_calls,budget_minutes,mean_task_seconds,below_017_mean,source_name
+58290615,2026-11-13T01:09:18Z,unknown,unknown,0.05,40,4.5,,unknown,first_sight_terminal
+58333590,2026-11-14T05:52:38Z,unknown,unknown,0.03,40,4.5,,unknown,first_sight_terminal
+58364801,2026-11-15T02:18:52Z,2026-11-15T17:48:36Z,15.50,0.05,40,4.5,,unknown,watcher:leaderboard-entries-43743124224
+58406723,2026-11-16T00:08:33Z,2026-11-17T00:07:08Z,23.98,0.12,28,5,,unknown,watcher:leaderboard-entries-43984870622
+58448837,2026-11-17T00:05:34Z,2026-11-18T03:31:26Z,27.43,0.15,28,8,,unknown,watcher:leaderboard-entries-44230934600
+58486057,2026-11-18T00:03:11Z,2026-11-19T03:03:25Z,27.00,0.17,36,8,253,no,watcher:leaderboard-entries-44448595061
+58575084,2026-11-19T18:43:21Z,2026-11-20T16:52:45Z,22.16,Notebook Timeout,36,8,253,no,watcher:leaderboard-entries-44777628050
+58622854,2026-11-20T16:48:12Z,unknown,unknown,Notebook Timeout,50,8,305,no,leaderboard_plan:#86
+58685342,2026-11-21T20:11:18Z,unknown,unknown,0.12,,,,unknown,kaggle_submissions_list
+58752620,2026-11-23T01:49:05Z,unknown,unknown,0.15,,,,unknown,kaggle_submissions_list
+58818327,2026-11-24T07:40:13Z,unknown,unknown,0.12,,,,unknown,kaggle_submissions_list
+58890353,2026-11-25T13:39:43Z,unknown,unknown,0.06,,,,unknown,kaggle_submissions_list
+58959264,2026-11-26T17:40:19Z,unknown,unknown,0.05,,,,unknown,kaggle_submissions_list
+59019104,2026-11-27T20:55:43Z,unknown,unknown,0.01,,,,unknown,kaggle_submissions_list
+59083457,2026-11-29T04:01:12Z,unknown,unknown,0.05,,,,unknown,kaggle_submissions_list
+59188520,2026-12-01T04:05:31Z,unknown,unknown,0.12,,,,unknown,kaggle_submissions_list

@@ -1,0 +1,8 @@
+[project]
+name = "civic_app"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["fastapi", "httpx", "requests", "rich", "pydantic"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

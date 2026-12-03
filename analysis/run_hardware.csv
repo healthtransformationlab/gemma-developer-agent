@@ -1,0 +1,65 @@
+run_label,task_set_code,agent_name,hardware_code,max_tool_call_count,max_time_minutes_count,task_count,solved_count,avg_task_seconds,p90_task_seconds
+c31be-nlp25,nlp25,ours 31B-e (5 min),unknown,36,5.0,25,12,235.443,301.259
+c31be-onav-big,unknown,ours 31B-e,unknown,,,12,9,131.82,194.765
+c31be-onav10,unknown,ours 31B-e,unknown,,,10,9,76.7,116.943
+c31be8-calls50-nlp25,nlp25,"ours 31B-e8, 50 calls",unknown,36,8.0,25,16,328.6,481.28
+c31be8-hard36,hard36,ours 31B-e8,colab_a100,36,8.0,36,11,207.09,373.48
+c31be8-imp-nlp25,nlp25,ours 31B-e8 + import hint,unknown,36,8.0,25,12,319.978,481.256
+c31be8-nlp25,nlp25,ours 31B-e (8 min),unknown,36,8.0,25,17,301.319,480.95
+c31be8-think2k-nlp25,nlp25,"ours 31B-e8, thinking 2048",unknown,36,8.0,25,15,301.251,481.028
+c31bg-nlp25,nlp25,"ours 31B-g (state on disk, tests after each edit, 6 min)",unknown,32,6.0,7,3,308.043,361.235
+colab-31b-smoke-2,unknown,ours 31B,unknown,,,3,0,302.616,302.808
+colab-31b-timing,unknown,ours 31B,unknown,,,10,0,340.872,482.598
+colab-skill,unknown,ours skill,unknown,,,10,0,216.66,303.688
+cpub-hard36,hard36,public Budget-Fit (31B),unknown,28,8.0,36,12,179.406,363.867
+cpub-nlp25,nlp25,public Budget-Fit (31B),unknown,28,8.0,25,12,252.067,430.392
+cpub-onav-big,unknown,public bundle,unknown,28,8.0,12,9,83.152,148.379
+cpub-onav10,unknown,public bundle,unknown,28,8.0,10,9,50.548,71.935
+devset-c31be8-c1,practice,ours 31B-e (8 min),unknown,36,8.0,33,9,258.233,481.078
+devset-c31be8-c2,practice,ours 31B-e (8 min),unknown,36,8.0,32,9,266.78,471.938
+devset-c31be8-c3,practice,ours 31B-e (8 min),unknown,36,8.0,32,7,254.418,412.061
+devset-c31be8-c4,practice,ours 31B-e (8 min),unknown,36,8.0,32,6,240.847,400.431
+devset-c31be8fix-c1,practice,"ours 31B-e (8 min), scratch fix",unknown,36,8.0,33,11,281.813,449.704
+devset-c31be8fix-c2,practice,"ours 31B-e (8 min), scratch fix",unknown,36,8.0,32,10,258.04,464.735
+devset-c31be8fix-c3,practice,"ours 31B-e (8 min), scratch fix",unknown,36,8.0,32,7,273.057,449.373
+devset-c31be8fix-c4,practice,"ours 31B-e (8 min), scratch fix",unknown,36,8.0,32,8,254.038,384.673
+devset-c31bt-thin39,thin39,ours 31B-e + tests helper (thin39),unknown,,,39,9,253.451,303.895
+devset-cidris-c1,practice,public Idris v24 (31B),unknown,,,24,7,227.033,336.721
+devset-cidris-c2,practice,public Idris v24 (31B),unknown,,,32,10,183.412,275.221
+devset-cidris-c3,practice,public Idris v24 (31B),unknown,,,32,6,233.577,343.401
+devset-cpub-c1,practice,public Budget-Fit (31B),unknown,28,8.0,33,11,216.639,313.22
+devset-cpub-c2,practice,public Budget-Fit (31B),unknown,28,8.0,32,11,196.879,389.833
+devset-cpub-c3,practice,public Budget-Fit (31B),unknown,28,8.0,32,7,206.407,390.919
+devset-cpub-c4,practice,public Budget-Fit (31B),unknown,28,8.0,32,7,213.713,341.904
+devset-cpub-r2-c1,practice,"public Budget-Fit (31B), second pass",unknown,28,8.0,33,10,203.962,332.875
+devset-cpub-r2-c2,practice,"public Budget-Fit (31B), second pass",unknown,28,8.0,32,11,197.692,357.322
+devset-cpub-r2-c3,practice,"public Budget-Fit (31B), second pass",unknown,28,8.0,32,7,191.963,308.791
+devset-cpub-r2-c4,practice,"public Budget-Fit (31B), second pass",unknown,28,8.0,11,3,235.377,343.515
+devset-cpubbig-48,big48,"public Budget-Fit (31B), big-fix rule",unknown,28,8.0,48,14,225.653,422.139
+devset-cpubtests-c1,practice,public Budget-Fit (31B) + our tests check,unknown,28,8.0,33,10,220.926,303.086
+devset-cpubtests-c2,practice,public Budget-Fit (31B) + our tests check,unknown,28,8.0,32,10,219.059,395.468
+devset-cpubtests-c3,practice,public Budget-Fit (31B) + our tests check,unknown,28,8.0,32,8,223.219,363.455
+devset-cpubtests-c4,practice,public Budget-Fit (31B) + our tests check,unknown,28,8.0,32,7,221.9,361.586
+devset-e4b-all,e4b23,ours E4B,unknown,,,23,4,193.915,303.561
+devset-e4b-all-k,e4b23,ours E4B-all (small model),unknown,,,23,5,155.333,310.317
+devset-e4b-colab-l4,e4b23,"ours E4B (small model, one L4)",colab_l4,,,23,4,202.269,305.701
+devset-e4b-max-output-8192,e4b23,ours E4B out8192 (small model),unknown,,,23,3,145.762,225.609
+devset-e4b-prompt98-out8192,e4b23,ours E4B prompt98 (small model),unknown,,,23,4,135.814,304.417
+devset-e4b-tests,e4b23,ours E4B + tests helper (small model),unknown,,,23,4,202.269,305.701
+devset-exp025-c2,practice,patchsmith-exp025,colab_a100,36,8.0,32,9,277.604,429.924
+devset-exp025-c3,practice,patchsmith-exp025,colab_a100,36,8.0,32,6,282.198,483.968
+devset-exp025-c4,practice,patchsmith-exp025,colab_a100,36,8.0,32,8,292.091,455.798
+devset-m31b-d2,practice,ours 31B-d2,modal_a100,,,23,7,213.155,281.709
+devset-m31be-c1,practice,ours 31B-e (5 min),modal_a100,36,5.0,33,10,241.4,310.77
+devset-m31be-c2,practice,ours 31B-e (5 min),modal_a100,36,5.0,32,12,244.033,313.303
+devset-m31be-c3,practice,ours 31B-e (5 min),modal_a100,36,5.0,32,5,242.315,312.428
+devset-m31be-c4,practice,ours 31B-e (5 min),modal_a100,36,5.0,32,5,244.659,309.458
+e8fix-nlp25,nlp25,"ours 31B-e (8 min), scratch fix",unknown,36,8.0,25,14,261.605,388.717
+e8fn-nlp25,nlp25,function ranking,unknown,36,8.0,25,14,309.776,480.965
+k-c31be8-calls50-hard36,hard36,ours 31B-e,kaggle_4xl4,36,8.0,36,14,305.035,481.038
+k-c31be8-hard36,hard36,ours 31B-e,kaggle_4xl4,36,8.0,36,11,252.816,480.907
+k-screen-1,screen24,"screen: 31B-e8 + fast exit, 50 calls, 5 min",kaggle_4xl4,36,8.0,24,3,271.73,302.53
+k-screen-2,screen24,"screen: 31B-e8 + reproduce first + fast exit, 36 calls, 5 min",kaggle_4xl4,36,8.0,24,4,271.933,303.053
+k-screen-3,screen24,"screen: 31B-e8 + context survival + fast exit, 36 calls, 5 min",kaggle_4xl4,36,8.0,24,3,273.72,303.04
+k-screen-4,screen24,"screen: 31B-e8 + reproduce first + context survival + fast exit, 50 calls, 5 min",kaggle_4xl4,36,8.0,24,3,284.721,303.379
+repair-nlp25,nlp25,repair agent,unknown,,,8,2,299.195,481.172

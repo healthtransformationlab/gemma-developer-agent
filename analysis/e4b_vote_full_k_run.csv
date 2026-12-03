@@ -1,0 +1,9 @@
+instance_id,is_submitted_resolved,is_attempt1_resolved,is_attempt2_resolved,is_attempt3_resolved,is_vote_pick_resolved,vote_pick_num,attempt_count,is_vote_run,agent_seconds,tool_call_count,agent_error_text
+fastapi_13537,false,false,false,false,false,1,3,true,351.1,47,
+fastapi_14301,true,true,true,true,true,1,3,true,84.8,19,
+fastapi_14463,true,true,true,,true,1,2,true,73.6,17,
+fastapi_14492,false,false,true,false,false,1,3,true,98.9,25,
+fastapi_14873,false,,,,,,0,false,545.1,83,Agent exceeded session timeout (9.0 min)
+rich_3454,false,,,,,,0,false,543.4,65,Agent exceeded session timeout (9.0 min)
+rich_3480,false,false,false,false,false,1,3,true,139.8,34,
+rich_4076,false,false,false,false,false,1,3,true,252.9,44,

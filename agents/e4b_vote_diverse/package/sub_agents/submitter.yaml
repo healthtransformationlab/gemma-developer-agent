@@ -1,0 +1,8 @@
+name: submitter
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: Submits the code as the vote left it.
+instruction: !include ../prompts/submitter.md
+include_contents: none
+tools:
+  - submit_patch
+generate_content_config: !include ../configs/control.yaml

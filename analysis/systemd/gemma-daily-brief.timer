@@ -1,0 +1,10 @@
+[Unit]
+Description=ResearchForge daily brief at 7:00 AM Central
+
+[Timer]
+OnCalendar=*-*-* 07:00:00 America/Chicago
+Persistent=true
+Unit=gemma-daily-brief.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,10 @@
+[Unit]
+Description=ResearchForge daily sync and ntfy brief
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/.local/share/researchforge/gemma-ntfy
+EnvironmentFile=-%h/.config/researchforge/ntfy.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/tmp/ledger-venv/bin/python %h/.local/share/researchforge/gemma-ntfy/analysis/daily_brief.py --no-sync

@@ -166,8 +166,25 @@ def test_agents_md_rations_the_gpu_hours():
     section = text.split("## Kaggle GPU hours", 1)[1].split("\n## ", 1)[0] if "## Kaggle GPU hours" in text else ""
     assert "gpu_quota.py" in section, "say to read the quota before and after every run"
     assert "one gpu run at a time" in section.lower()
+    assert "weekly threshold" in section.lower() and "ADR 0011" in section, "#59: weekly Kaggle GPU threshold"
     assert "owner's explicit yes" in section and "ADR 0007" in section, "#120: cite the GPU decisions"
-    assert "owner's Colab by default" in section, "#120: every GPU run goes to Colab unless the owner approves Kaggle"
+    assert "owner's Colab by default" in section, "#120: Colab remains the default GPU path"
+
+
+def test_agents_md_puts_new_ideas_first_below_the_top_10_percent():
+    """#42: while our best scored entry is below the public leaderboard's top-10% score, a session looks for a
+    significantly new idea before it reads logs or tunes what is there (the owner, November 18, 2026)."""
+    text = (ROOT / "AGENTS.md").read_text()
+    head = "## Below the top 10%: new ideas first"
+    assert head in text, "the section is missing"
+    assert text.index("## Kaggle GPU hours") < text.index(head) < text.index("## Layout")
+    section = text.split(head, 1)[1].split("\n## ", 1)[0]
+    assert "top-10% score" in section and "dated download" in section, "read the line before choosing work"
+    assert "three" in section and "#142" in section, "new means aimed at three tasks or more"
+    assert "is a tweak" in section, "say what a tweak is"
+    assert "analysis/ideas.csv" in section, "an idea gets its row before work starts"
+    assert "names no idea" in section, "trace reading serves a named idea"
+    assert "our own runs" in section and "owner's explicit yes" in section, "what does not change"
 
 
 def test_graph_tools_are_not_given_or_named():

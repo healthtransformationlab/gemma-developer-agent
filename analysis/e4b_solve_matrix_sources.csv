@@ -1,0 +1,13 @@
+run_label,task_count,solved_count,source_text
+devset,23,3,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset.csv
+devset-e4b-all,23,4,"Unity Catalog trace tags (is_resolved), health_transformation_lab.ops_agent_trace"
+devset-e4b-all-k,23,5,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-e4b-all-k.csv
+devset-e4b-colab-l4,23,4,"Unity Catalog trace tags (is_resolved), health_transformation_lab.ops_agent_trace"
+devset-e4b-nothink,23,4,analysis/runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-e4b-nothink.csv
+devset-e4b-pub-k,20,4,analysis/runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-e4b-pub-k.csv
+devset-e4b-tests,23,4,"Unity Catalog trace tags (is_resolved), health_transformation_lab.ops_agent_trace"
+devset-max-output-8192,23,3,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-max-output-8192.csv
+devset-pr107,23,4,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-pr107.csv
+devset-pr60,23,4,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-pr60.csv
+devset-prompt97,23,4,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-prompt97.csv
+devset-prompt98-out8192,23,4,health-transformation-lab-nlp data/tasks/official_agent_runs/gemma-4-e4b-it-qat-w4a16-ct_swegemma_devset-prompt98-out8192.csv

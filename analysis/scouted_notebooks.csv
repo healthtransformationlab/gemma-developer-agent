@@ -1,0 +1,119 @@
+notebook_ref,version_num,last_run_ts,model_code,max_tool_calls_count,max_time_minutes,thinking_budget_count,temperature_ratio,prompt_sha256,claimed_score_text,claimed_score_ratio,licence_name,is_new_config,is_above_our_best,is_compiled,extract_reason_text,read_at_ts
+tuijiaaa/gemma-4-budget-aware-40-call-v1,20261120035708,2026-11-20T03:57:08Z,31b,40,8,4096,0.2,f69aea8035046d961b4738d4ef8e93fe6a834dd3f905edfc5d34f20e5ae598de,,,,true,false,,,2026-11-26T23:19:31Z
+mathleteutd/gemma-4-agent-reproducible-bundle-9-submissions,20261120071537,2026-11-20T07:15:37Z,unknown,,,,,,LB 0.22,0.22,,,true,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+guinievere/original-colpali-colsmol-colqwen,20261120145137,2026-11-20T14:51:37Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+xvmhieu/typological-exp-1911,20261120163505,2026-11-20T16:35:05Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+purnimapathak15/agent-31b-thinking-off-completeness-vs-n-72tasks,20261121002131,2026-11-21T00:21:31Z,unknown,,,,,,scored 0.17,0.17,,,,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+guinievere/12-qmvu-encode-colqwen,20261121040232,2026-11-21T04:02:32Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+sivakumard/notebook-vllm-gemma,20261121041850,2026-11-21T04:18:50Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+matterhorn3838/gemma-4-superagent,20261121054216,2026-11-21T05:42:16Z,31b,28,8,4096,0.2,f78e5bf51c739e8f74de0eb005503cafa168c8b4c8bfef8b09bba4a6d53c4db7,,,,true,false,,,2026-11-26T23:19:31Z
+tuijiaaa/gemma-4-budget-aware-40-call-v2,20261121105202,2026-11-21T10:52:02Z,31b,40,8,4096,0.2,01b68458fbd5ba355831860c4cf050d68710e7b25e716350164dcabc829caa5c,,,,true,false,,,2026-11-26T23:19:31Z
+tuijiaaa/gemma-4-budget-aware-28-call-short-v1,20261121121215,2026-11-21T12:12:15Z,31b,28,8,4096,0.2,3bd31849b2d6399fb1e124c5bacb3671dfbf53afab4fd1cec3b9a64d08968428,,,,true,false,,,2026-11-26T23:19:31Z
+orel1986/gemma-top-fork,20261121231203,2026-11-21T23:12:03Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+tuijiaaa/gemma-4-budget-aware-28-call-finalize-v1,20261122032437,2026-11-22T03:24:37Z,31b,28,8,4096,0.2,c218aefcf7b0d39f66cb6a9b2634de002b5c58878e504e9df5e64554debc60c6,,,,true,false,,,2026-11-26T23:19:31Z
+pablodiegoo/gemma-4-developer-agent-starter-notebook,20261122062424,2026-11-22T06:24:24Z,unknown,,,,,,0.22` public,0.22,,,true,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+kawh1111/g4-blackcat-e4b,20261122145712,2026-11-22T14:57:12Z,e4b,100,10,4096,0.2,bef36740e1b8098019457806d7a7790972eceec20a1015cd1360de3aac3ad2dc,,,,true,false,,,2026-11-26T23:19:31Z
+purnimapathak15/score-gemma4-agent-on-72-scorable-tasks,20261122225359,2026-11-22T22:53:59Z,unknown,,,,,,leaderboard score was 0.41,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+harigov63/notebook-agent-ipynb,20261122230315,2026-11-22T23:03:15Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+nthday/dich-erax,20261123043755,2026-11-23T04:37:55Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+nthday/dich-qwen,20261123052803,2026-11-23T05:28:03Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+vitquangh/12-qmvu-encode-colqwen,20261123054122,2026-11-23T05:41:22Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+ranjeet258/gemma-4-forty-call-repair-with-edit-lora,20261123071337,2026-11-23T07:13:37Z,unknown,,,,,,public score of 0.22,0.22,,,true,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+vanshithasoma/getting-started-gemma-4-developer-agent,20261123115052,2026-11-23T11:50:52Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+spiritofvishwakarma/gemma4-agent2,20261123131641,2026-11-23T13:16:41Z,31b,,,4096,0.9,17dfb661615a6eb0a7fced43e1e7829314fbff0d185db0635bd8457ddb1c56ed,,,,true,false,,,2026-11-26T23:19:31Z
+spiritofvishwakarma/gemma4-agent1,20261123154835,2026-11-23T15:48:35Z,31b,,,,,230a8cb2ecc07975f5e0992b1feeec4124b9e2916a94eb2d2e696bea53f92121,,,,true,false,,,2026-11-26T23:19:31Z
+jnliang/gemma4-envfix-020x3,20261123161345,2026-11-23T16:13:45Z,31b,28,8,4096,0.2,9c7c75fd0256e1cbf31426b0aae2b602ad643091fbf121b180581e66989432d6,public 0.20,0.2,,true,true,,,2026-11-26T23:19:31Z
+coltondowning/the-0-24-config-is-below-median,20261123214749,2026-11-23T21:47:49Z,unknown,,,,,,scored 0.24,0.24,,,true,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+rasrobo/gemma-4-developer-agent-build-block-1,20261123223235,2026-11-23T22:32:35Z,unknown,,,0,0.2,9e8a19457c0eccc6c8e88d84ff1c7e447d91f83b3c78f0181f3fe00ea99906fe,,,,true,false,,agent.yaml has no model,2026-11-26T23:19:31Z
+fatmazenhom/generation-shard-4-gpu,20261123225558,2026-11-23T22:55:58Z,31b,28,15,2048,1,4d7d59f4a0160969cd4a5740215f933a58d17ae7045d7102172b50f55aa9fc39,,,,true,false,,,2026-11-26T23:19:31Z
+purnimapathak15/agent-31b-edit-by-15-vs-n-72tasks-pinned-env,20261123234545,2026-11-23T23:45:45Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+purnimapathak15/agent-31b-arm-n-zip-smoke-4tasks-pinned-env,20261123234549,2026-11-23T23:45:49Z,unknown,,,,,,scored 0.17,0.17,,,,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+kawh1111/g4-e4b-v3b,20261124020014,2026-11-24T02:00:14Z,e4b,28,8,4096,0.2,37dbbed1a80113851abae5166b48b9205e6929c05d46682d06c64ad607190345,scored 0.08,0.08,,true,false,,,2026-11-26T23:19:31Z
+xbzouzx/gemma4-agent-eval,20261124080142,2026-11-24T08:01:42Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+camvsfd/clab-ablation-plaidx,20261124121329,2026-11-24T12:13:29Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+dheerajpiduru/gemma-4-e4b-what-moved-the-score-and-what-didn-t,20261124164530,2026-11-24T16:45:30Z,unknown,,,,,,scored 0.08,0.08,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+lucifer19/same-bytes-two-scores-gemma-4-agent-lab,20261124180328,2026-11-24T18:03:28Z,unknown,,,,,a232100cb068f74d7202271e353f5ce4b0754ff2e89b38ec19a8d568bfa04bdc,public 0.24,0.24,Apache-2.0,true,true,,agent.yaml has no model,2026-11-26T23:19:31Z
+atunx375/ec-rag-train-a,20261124184012,2026-11-24T18:40:12Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+ccuuuuy/lb-0-22-4-config-files-no-training,20261125011015,2026-11-25T01:10:15Z,31b,28,8,4096,0.2,475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4,LB 0.22,0.22,,true,true,,,2026-11-26T23:19:31Z
+koushikkumardinda/gemma-4-agent-adk-baseline-ast-graph-skills,20261125011841,2026-11-25T01:18:41Z,unknown,,,,,93c58a253126d4436d9eda099e7fcd0def3e6af303df96f796071bd0ef69fd89,,,,true,false,,"agent.yaml model '{CFG.base_model}' is not e4b, e2b or 31b",2026-11-26T23:19:31Z
+dennis6886/gemma-4-agent-0-18-exact-budget-aware-package,20261125030234,2026-11-25T03:02:34Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+gre4te4r/melbert,20261125043921,2026-11-25T04:39:21Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+arsen123/gemma-4-reproducible-bundles-and-evidence-audit,20261125073418,2026-11-25T07:34:18Z,unknown,,,,,,0.18 public,0.18,Apache-2.0,,true,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+philgear/sovereign-loom-gemma-4-paper-track-companion,20261125074220,2026-11-25T07:42:20Z,31b,28,8,2048,0.2,39cf6fdcd0f47510b59fcee41d895a59b5c0934aec325a3755245061aa26a57d,LB 0.15,0.15,Apache-2.0,true,false,,,2026-11-26T23:19:31Z
+xvmhieu/linear-merging-diagnosis-l4x4,20261125083557,2026-11-25T08:35:57Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+tuyennguyen21pt/mainmainmain,20261125092307,2026-11-25T09:23:07Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+huypt94/tpu-v5e8-public-benchmark,20261125115526,2026-11-25T11:55:26Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+flexonafft/gemma-4-budget-aware-short-prompt,20261125121705,2026-11-25T12:17:05Z,31b,28,10,1024,0.2,fb907bd082d6ae5d2f735d4013156893032475acc291c904aa80f6e861e0ddcb,scored 0.20,0.2,,true,true,,,2026-11-26T23:19:31Z
+nusrati/gemma4-swekit-gpu-dev,20261125132959,2026-11-25T13:29:59Z,e4b,60,8,4096,0.2,41bff76ed4f839e72e5802120220cdeaaca007f46f450a63c3c312d148594e4b,LB 0.29,,,true,false,,,2026-11-26T23:19:31Z
+robinamirbahar/robina-gemma-4-sovereign-budget-calibrated-agent,20261125143855,2026-11-25T14:38:55Z,31b,28,7,3584,0.2,c1667f90e2a14fab79f3da3b29a0620fc5d8c3a14f93cfe0ef5c0a9a0925f21d,,,,true,false,,,2026-11-26T23:19:31Z
+robinamirbahar/gemma-4-opaque-localization-variance-study,20261125153848,2026-11-25T15:38:48Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+robinamirbahar/robina-s-gemma-4-developer-agent,20261125153916,2026-11-25T15:39:16Z,e4b,24,8,2048,0.2,7d103a7668058ada7e3a71f1818ba02994cde253167ed2c8cf6be8bf946145fd,,,,true,false,,,2026-11-26T23:19:31Z
+robinamirbahar/gemma-4-loop-breaker-g-ccr-trap-25-verification,20261125153934,2026-11-25T15:39:34Z,31b,,,2048,0.25,deab5efc1518a682aa7d629798d916a075c9fb2340b7ed650e6b1666e0625151,,,,true,false,,,2026-11-26T23:19:31Z
+allankipruto/getting-started-gemma-4-developer-agent-adedc9,20261125162706,2026-11-25T16:27:06Z,unknown,,,4096,0.2,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+robinamirbahar/gemma-4-e4b-loop-breaker-developer-agent,20261125164747,2026-11-25T16:47:47Z,e4b,24,8,2048,0.2,7d103a7668058ada7e3a71f1818ba02994cde253167ed2c8cf6be8bf946145fd,,,,false,false,,,2026-11-26T23:19:31Z
+sankalpsthakur/gemma-4-agent-a-setting-change-looks-like-a-rerun,20261125175818,2026-11-25T17:58:18Z,unknown,28,,4096,0.2,ebd3ccd6e8e73c122ed7a28c538847c7033698ea4fa9012db8d338a406c94c77,scored 0.12,0.12,,true,,,agent.yaml has no model,2026-11-26T23:19:31Z
+allankipruto/getting-started-gemma-4-developer-agent,20261125182642,2026-11-25T18:26:42Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+ryanholbrook/gemma-4-developer-agent-small-model-leaderboard,20261125235839,2026-11-25T23:58:39Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+miyuki301207/splitlora-64,20261126024240,2026-11-26T02:42:40Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+camvsfd/notebook-rvq-colbert-beir-v1,20261126032117,2026-11-26T03:21:17Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+narenthirabalaji/gemma4-submission,20261126043519,2026-11-26T04:35:19Z,31b,28,8,4096,0.1,7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6,,,,true,false,,,2026-11-26T23:19:31Z
+ziadsamer/fork-of-generation-all-shards-gpu,20261126091410,2026-11-26T09:14:10Z,31b,28,15,2048,1,4d7d59f4a0160969cd4a5740215f933a58d17ae7045d7102172b50f55aa9fc39,,,,false,false,,,2026-11-26T23:19:31Z
+voidwalkers123/getting-started-gemma-4-developer-agent,20261126135546,2026-11-26T13:55:46Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+anhtunnguyen/getting-started-gemma-4-developer-agent-6119c5,20261126151628,2026-11-26T15:16:28Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+ppksamy/getting-started-gemma-4-developer-agent-37765b,20261126165512,2026-11-26T16:55:12Z,unknown,16,3,2048,0.2,f07cfaa17a46e6d5cd7a9e296433d4d346f519df04354277e572734e6cb2e0ae,,,,true,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+engziadsamer/arms-again,20261126175913,2026-11-26T17:59:13Z,31b,28,15,2048,1,4d7d59f4a0160969cd4a5740215f933a58d17ae7045d7102172b50f55aa9fc39,,,,false,false,,,2026-11-26T23:19:31Z
+evgendvorkin/gemma-4-rich-3894-41-42-42-42,20261126184928,2026-11-26T18:49:28Z,unknown,,,,,9be73542c5b6b9e0be08d890238e57cce4c2630e4c135db3b7b22af58882beb6,LB 0.22,0.22,MIT,true,true,,agent.yaml has no model,2026-11-26T23:19:31Z
+parkwave1/notebook-recode-rebuttal,20261126200415,2026-11-26T20:04:15Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-26T23:19:31Z
+jorgerome/gemmagraph-agent,20261126225614,2026-11-26T22:56:14Z,31b,28,8,4096,1,9c023676721c4dab860c15b5e684209751329f25bce32abcfc62f93c02d2bfe0,,,,true,false,,,2026-11-26T23:19:31Z
+parkwave1/notebook-recode-rebuttal,20261127050417,2026-11-27T05:04:17Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+dheerajpiduru/what-moved-the-score-and-what-didn-t-e4b-31b,20261127060559,2026-11-27T06:05:59Z,unknown,,,,,,"""LB 0.24""",,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+allankipruto/getting-started-gemma-4-developer-agent-adedc9,20261127070613,2026-11-27T07:06:13Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+ayush04barai/version-1-added-adaptor,20261127102510,2026-11-27T10:25:10Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+flexonafft/gemma-4-budget-aware-short-prompt,20261127105357,2026-11-27T10:53:57Z,31b,28,10,1024,0.2,9b7472fe825cd1129341ceb99f3082aeaacd89a3375a6570d8047061a6527bc4,public score 0.18,0.18,,true,true,,,2026-11-27T15:24:31Z
+nthday/dich-qwen,20261127115701,2026-11-27T11:57:01Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+evgendvorkin/gemma-4-rich-3894-41-42-42-42,20261127133627,2026-11-27T13:36:27Z,unknown,,,,,9be73542c5b6b9e0be08d890238e57cce4c2630e4c135db3b7b22af58882beb6,0.22 Public,0.22,Apache-2.0,false,true,,agent.yaml has no model,2026-11-27T15:24:31Z
+nthday/dich-erax,20261127143200,2026-11-27T14:32:00Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+allankipruto/getting-started-gemma-4-developer-agent,20261127144947,2026-11-27T14:49:47Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-27T15:24:31Z
+parkwave1/notebook-recode-rebuttal,20261127161649,2026-11-27T16:16:49Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-28T13:18:38Z
+ismaileladraoui/getting-started-gemma-4-developer-agent,20261127191414,2026-11-27T19:14:14Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-28T13:18:38Z
+ryanholbrook/gemma-4-developer-agent-small-model-leaderboard,20261127235547,2026-11-27T23:55:47Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-28T13:18:38Z
+fatmazenhom/generation-shard-4-gpu,20261128015048,2026-11-28T01:50:48Z,31b,28,15,2048,1,4d7d59f4a0160969cd4a5740215f933a58d17ae7045d7102172b50f55aa9fc39,,,,false,false,,,2026-11-28T13:18:38Z
+narenthirabalaji/gemma4-submission,20261128015434,2026-11-28T01:54:34Z,31b,28,8,4096,0.05,7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6,,,,true,false,,,2026-11-28T13:18:38Z
+allankipruto/getting-started-gemma-4-developer-agent,20261128081241,2026-11-28T08:12:41Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-28T13:18:38Z
+evgendvorkin/gemma-4-rich-3894-41-42-42-42,20261128120639,2026-11-28T12:06:39Z,unknown,,,,,9be73542c5b6b9e0be08d890238e57cce4c2630e4c135db3b7b22af58882beb6,0.22 Public,0.22,Apache-2.0,false,true,,agent.yaml has no model,2026-11-28T13:18:38Z
+allankipruto/getting-started-gemma-4-developer-agent-adedc9,20261128130543,2026-11-28T13:05:43Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-28T13:18:38Z
+engziadsamer/arms-again,20261128140939,2026-11-28T14:09:39Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+rasrobo/gemma-4-developer-agent-build-block-1,20261128151820,2026-11-28T15:18:20Z,unknown,,,0,0.2,9e8a19457c0eccc6c8e88d84ff1c7e447d91f83b3c78f0181f3fe00ea99906fe,,,,false,false,,agent.yaml has no model,2026-11-30T15:23:48Z
+voidwalkers123/getting-started-gemma-4-developer-agent,20261128231405,2026-11-28T23:14:05Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+ppksamy/getting-started-gemma-4-developer-agent-37765b,20261129034627,2026-11-29T03:46:27Z,unknown,16,3,2048,0.2,f07cfaa17a46e6d5cd7a9e296433d4d346f519df04354277e572734e6cb2e0ae,,,,false,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+nthday/dich-erax,20261129083443,2026-11-29T08:34:43Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+allankipruto/getting-started-gemma-4-developer-agent-adedc9,20261129092917,2026-11-29T09:29:17Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+nusrati/gemma4-swekit-gpu-dev,20261129095747,2026-11-29T09:57:47Z,31b,28,8,4096,0.2,02f5e202b2649305cc5bcc9f9734a0a0b6ad35d094bac1e872f57c12907af361,LB 0.15,0.15,Apache-2.0,true,false,,,2026-11-30T15:23:48Z
+narenthirabalaji/gemma4-submission,20261129114440,2026-11-29T11:44:40Z,31b,28,8,8192,0.1,a4576eb71f5faaf6b363687d742c6ba25c64c37aa98fff44c324e82b25c76a6d,,,,true,false,,,2026-11-30T15:23:48Z
+ziadsamer/fork-of-generation-all-shards-gpu,20261129215311,2026-11-29T21:53:11Z,31b,28,15,2048,1,4d7d59f4a0160969cd4a5740215f933a58d17ae7045d7102172b50f55aa9fc39,,,,false,false,,,2026-11-30T15:23:48Z
+harigov63/notebook-agent-ipynb,20261129230447,2026-11-29T23:04:47Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+ryanholbrook/gemma-4-developer-agent-small-model-leaderboard,20261129235450,2026-11-29T23:54:50Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+dheerajpiduru/what-moved-the-score-and-what-didn-t-e4b-31b,20261130050336,2026-11-30T05:03:36Z,unknown,,,,,,LB 0.22,0.22,,,true,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+flexonafft/gemma-4-budget-aware-short-prompt,20261130093308,2026-11-30T09:33:08Z,31b,28,10,1024,0.2,1cf358c543dd225dcf8a3b07bbdae8edc4ec2ef06309303edc0496ab1502a21d,public score 0.18,0.18,,true,true,,,2026-11-30T15:23:48Z
+nthday/benchmark-nlp-lab-1,20261130103514,2026-11-30T10:35:14Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+evgendvorkin/gemma-4-httpx-19-24-24-24,20261130141745,2026-11-30T14:17:45Z,unknown,,,,,9be73542c5b6b9e0be08d890238e57cce4c2630e4c135db3b7b22af58882beb6,0.22 Public,0.22,Apache-2.0,false,true,,agent.yaml has no model,2026-11-30T15:23:48Z
+allankipruto/getting-started-gemma-4-developer-agent,20261130145958,2026-11-30T14:59:58Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-11-30T15:23:48Z
+ryanholbrook/gemma-4-developer-agent-small-model-leaderboard,20261130235606,2026-11-30T23:56:06Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-12-01T15:24:35Z
+narenthirabalaji/gemma4-submission,20261201090557,2026-12-01T09:05:57Z,31b,35,9,4096,0.01,7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6,,,,true,false,,,2026-12-01T15:24:35Z
+allankipruto/getting-started-gemma-4-developer-agent,20261201114436,2026-12-01T11:44:36Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-12-01T15:24:35Z
+ppksamy/getting-started-gemma-4-developer-agent-37765b,20261201114842,2026-12-01T11:48:42Z,unknown,16,3,2048,0.2,f07cfaa17a46e6d5cd7a9e296433d4d346f519df04354277e572734e6cb2e0ae,,,,false,false,,no agent.yaml found in the code cells,2026-12-01T15:24:35Z
+adilshamim8/the-gemma-4-developer-agent-101,20261201141646,2026-12-01T14:16:46Z,31b,28,8,4096,0.2,d197738a9bd25359586701d406345f16477cc832d7fa79d18deee0a6bf832eb8,0.24 public,0.24,,true,true,,,2026-12-01T15:24:35Z
+allankipruto/getting-started-gemma-4-developer-agent-adedc9,20261201144749,2026-12-01T14:47:49Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-12-01T15:24:35Z
+evgendvorkin/gemma-4-3-agents-33-experiments,20261201152036,2026-12-01T15:20:36Z,unknown,60,15,,0.2,d04a85c8b0793e46cfbb13b344a0cf401b7f26f43fcc04fa86098d549dba05c7,0.22 Public,0.22,Apache-2.0,true,true,,agent.yaml has no model,2026-12-01T15:24:35Z
+flexonafft/gemma-4-budget-aware-short-prompt,20261201155501,2026-12-01T15:55:01Z,31b,28,6,1024,0.2,ec66aa850796464bc020d20d99e4302f1dec8cb51b68034224b97d66225eda14,public score 0.18,0.18,,true,true,,,2026-12-02T15:24:29Z
+ryanholbrook/gemma-4-developer-agent-small-model-leaderboard,20261201235833,2026-12-01T23:58:33Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-12-02T15:24:29Z
+jorgerome/gemmagraph-agent,20261202004758,2026-12-02T00:47:58Z,31b,28,8,4096,1,9c023676721c4dab860c15b5e684209751329f25bce32abcfc62f93c02d2bfe0,,,,false,false,,,2026-12-02T15:24:29Z
+adilshamim8/the-gemma-4-developer-agent-101,20261202043152,2026-12-02T04:31:52Z,31b,28,8,4096,0.2,d197738a9bd25359586701d406345f16477cc832d7fa79d18deee0a6bf832eb8,0.24 public,0.24,,false,true,,,2026-12-02T15:24:29Z
+matterhorn3838/gemma-4-superagent,20261202051707,2026-12-02T05:17:07Z,31b,28,8,3072,0.7,0a4a47ac2d6b2ac07ef70a48ccca7d2dc47e4b6d3ce7a2885db547eb8f6f67c9,,,,true,false,,,2026-12-02T15:24:29Z
+evgendvorkin/gemma-4-3-agents-33-experiments,20261202081650,2026-12-02T08:16:50Z,unknown,60,15,,0.2,d04a85c8b0793e46cfbb13b344a0cf401b7f26f43fcc04fa86098d549dba05c7,0.22 Public,0.22,Apache-2.0,false,true,,agent.yaml has no model,2026-12-02T15:24:29Z
+allankipruto/getting-started-gemma-4-developer-agent,20261202090026,2026-12-02T09:00:26Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-12-02T15:24:29Z
+praneethkajjam/gemma-4-developer-agent-submission,20261202104655,2026-12-02T10:46:55Z,e2b,60,4,4096,0.2,6ee5d260cb8afbea0453ca0e8b339ef469d789b7c56391b638cfa4a2993a66ad,,,,true,false,,,2026-12-02T15:24:29Z
+ppksamy/getting-started-gemma-4-developer-agent-37765b,20261202112825,2026-12-02T11:28:25Z,unknown,16,3,2048,0.2,f07cfaa17a46e6d5cd7a9e296433d4d346f519df04354277e572734e6cb2e0ae,,,,false,false,,no agent.yaml found in the code cells,2026-12-02T15:24:29Z
+allankipruto/getting-started-gemma-4-developer-agent-adedc9,20261202125517,2026-12-02T12:55:17Z,unknown,,,,,,,,,,false,,no agent.yaml found in the code cells,2026-12-02T15:24:29Z
+narenthirabalaji/gemma4-submission,20261202130405,2026-12-02T13:04:05Z,31b,28,8,4096,0.01,7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6,,,,true,false,,,2026-12-02T15:24:29Z
+amiramohammed2006/notebookc3702d22a6,20261202145217,2026-12-02T14:52:17Z,unknown,95,55,4096,0.2,,,,,,false,,agent.yaml has no model; no system prompt found,2026-12-02T15:24:29Z

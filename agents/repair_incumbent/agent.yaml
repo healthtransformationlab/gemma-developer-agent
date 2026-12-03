@@ -1,0 +1,15 @@
+# The policy one author kept (Repair Lab exp021, built on Patchsmith V7). Both notebooks
+# are Apache 2.0. This is that policy in our own words, not their prompt.
+# Six tools, no adapter, no graph tools, no sub-agent. Gemma 4 31B, as their 0.22 draw used.
+name: repair_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+description: Repairs one issue with a short unique edit, a compile after the last edit, and one focused check, holding four calls and 75 seconds for the finish.
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

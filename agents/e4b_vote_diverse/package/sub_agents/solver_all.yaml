@@ -1,0 +1,16 @@
+name: solver_all
+model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: copyfix          # E4B-all's training-free rank-128 LoRA for the QAT copy defect (gemma-developer-agent #108)
+description: Attempt 2, E4B-all's own attempt (gemma-developer-agent a09e97e) with its edit-fallback skill.
+instruction: !include ../prompts/solver_all.md
+include_contents: none
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - search_similar_code
+skills:
+  - skills/edit-fallback
+generate_content_config: !include ../configs/sampling_all.yaml

@@ -9,3 +9,24 @@ Source: https://www.kaggle.com/datasets/michi883/ple-proj-svd-r128 and
 https://github.com/michi883/gemma-copying-tensor-fix (release v1.0.1). It is a derivative of one tensor of
 google/gemma-4-E4B-it-qat-w4a16-ct (Gemma 4, Google DeepMind; Apache-2.0 per its model card). The files are
 included unmodified. Not affiliated with or endorsed by Google or the adapter's author.
+
+Files published by other competition participants
+
+Some agent packages under agents/ contain files that other participants in the Gemma 4 Developer Agent
+Competition published in public Kaggle notebooks. They are kept so that the entries we scored can be rebuilt
+byte for byte. Their notebooks record no licence; the competition's rules (General Rules, "Public Code
+Sharing") deem competition code shared publicly to be licensed under an Open Source Initiative-approved
+licence that does not limit commercial use. The copyright stays with their authors, who are not affiliated
+with this project and do not endorse it.
+
+- agents/public/kawh1111-g4-e4b-v3b/package: the submission files of the notebook kawh1111/g4-e4b-v3b
+  (https://www.kaggle.com/code/kawh1111/g4-e4b-v3b), unchanged. See its SOURCE.md.
+- agents/e4b_pub/package, and the sub-agents of agents/e4b_vote, agents/e4b_vote_full and
+  agents/e4b_vote_diverse: the prompt of kawh1111/g4-e4b-v10, and the agent, sampling and budget files of
+  the public "Budget-Fit Single Agent" notebook, verracodeguacas/gemma-4-agent-budget-fit-single-agent
+  (https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent), with the changes
+  each build.py states.
+- agents/e4b_mobius_max/package: see its own NOTICE.md (Apache License, Version 2.0).
+- agents/repair_incumbent: our wording of a policy from two Apache-2.0 notebooks; see its build.py.
+
+An author who wants a file removed can open an issue on this repository.

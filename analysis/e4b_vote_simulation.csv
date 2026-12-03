@@ -1,0 +1,11 @@
+runs_text,vote_solved_count,member_solved_text,task_count
+devset-e4b-all-k devset-e4b-colab-l4 devset-e4b-max-output-8192,5,5 4 3,23
+devset-e4b-all-k devset-e4b-colab-l4 devset-e4b-prompt98-out8192,5,5 4 4,23
+devset-e4b-all-k devset-e4b-colab-l4 devset-e4b-tests,4,5 4 4,23
+devset-e4b-all-k devset-e4b-max-output-8192 devset-e4b-prompt98-out8192,5,5 3 4,23
+devset-e4b-all-k devset-e4b-max-output-8192 devset-e4b-tests,5,5 3 4,23
+devset-e4b-all-k devset-e4b-prompt98-out8192 devset-e4b-tests,5,5 4 4,23
+devset-e4b-colab-l4 devset-e4b-max-output-8192 devset-e4b-prompt98-out8192,5,4 3 4,23
+devset-e4b-colab-l4 devset-e4b-max-output-8192 devset-e4b-tests,4,4 3 4,23
+devset-e4b-colab-l4 devset-e4b-prompt98-out8192 devset-e4b-tests,4,4 4 4,23
+devset-e4b-max-output-8192 devset-e4b-prompt98-out8192 devset-e4b-tests,5,3 4 4,23
