@@ -1,0 +1,15 @@
+[Unit]
+Description=ResearchForge ntfy control panel (leaderboard, GPU queue, watcher heartbeat)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/researchforge/gemma-ntfy
+EnvironmentFile=-%h/.config/researchforge/ntfy.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/tmp/ledger-venv/bin/python %h/.local/share/researchforge/gemma-ntfy/analysis/control_panel.py --interval 120
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

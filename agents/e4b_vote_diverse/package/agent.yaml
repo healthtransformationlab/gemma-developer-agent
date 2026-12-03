@@ -1,0 +1,12 @@
+name: e4b_vote_diverse
+agent_class: SequentialAgent
+description: Three full attempts with three different small-model setups (E4B-pub, E4B-all, E4B-pub without thinking), then the change most of them agree on.
+sub_agents:
+  - config_path: sub_agents/starter_1.yaml
+  - config_path: sub_agents/solver_pub.yaml
+  - config_path: sub_agents/starter_2.yaml
+  - config_path: sub_agents/solver_all.yaml
+  - config_path: sub_agents/starter_3.yaml
+  - config_path: sub_agents/solver_pub_nothink.yaml
+  - config_path: sub_agents/voter.yaml
+  - config_path: sub_agents/submitter.yaml

@@ -1,0 +1,3 @@
+hardware_code,task_count,turn_count,avg_turns_per_task_count,avg_output_tokens_per_turn_count,avg_message_tokens_per_turn_count,avg_copied_code_tokens_per_turn_count,avg_turn_seconds
+kaggle_4xl4,36,870,24.2,217,136,33,7.44
+colab_a100,258,6916,26.8,276,191,59,7.65

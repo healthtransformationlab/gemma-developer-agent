@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {"label": "k-base", "agent": "ours 31B-e (8 min)", "task_set_code": "hard36", "instance_id": "t1", "resolved": true, "outcome": "solved", "ended": "ended_itself", "seconds": 100, "tool_calls": 10, "loaded_ts": "2026-11-20T03:00:00Z"},
+    {"label": "k-base", "agent": "ours 31B-e (8 min)", "task_set_code": "hard36", "instance_id": "t2", "resolved": false, "outcome": "no_patch", "ended": "call_cap", "seconds": 200, "tool_calls": 36, "loaded_ts": "2026-11-20T03:00:00Z"},
+    {"label": "k-same", "agent": "ours 31B-e (8 min)", "task_set_code": "hard36", "instance_id": "t3", "resolved": true, "outcome": "solved", "ended": "ended_itself", "seconds": 110, "tool_calls": 12, "loaded_ts": "2026-11-20T05:00:00Z"},
+    {"label": "k-same", "agent": "ours 31B-e (8 min)", "task_set_code": "hard36", "instance_id": "t4", "resolved": true, "outcome": "solved", "ended": "ended_itself", "seconds": 130, "tool_calls": 36, "loaded_ts": "2026-11-20T05:00:00Z"},
+    {"label": "k-calls50", "agent": "ours 31B-e (8 min)", "task_set_code": "hard36", "instance_id": "t5", "resolved": false, "outcome": "patch_failed", "ended": "ended_itself", "seconds": 250, "tool_calls": 40, "loaded_ts": "2026-11-20T07:00:00Z"},
+    {"label": "k-calls50", "agent": "ours 31B-e (8 min)", "task_set_code": "hard36", "instance_id": "t6", "resolved": false, "outcome": "no_patch", "ended": "call_cap", "seconds": 260, "tool_calls": 50, "loaded_ts": "2026-11-20T07:00:00Z"},
+    {"label": "colab-arm", "agent": "ours 31B-e (8 min)", "task_set_code": "nlp25", "instance_id": "t7", "resolved": false, "outcome": "no_patch", "ended": "time_cap", "seconds": 480, "tool_calls": 8, "loaded_ts": "2026-11-19T12:00:00Z"},
+    {"label": "colab-arm", "agent": "ours 31B-e (8 min)", "task_set_code": "nlp25", "instance_id": "t8", "resolved": false, "outcome": "no_patch", "ended": "ended_itself", "seconds": 300, "tool_calls": 4, "loaded_ts": "2026-11-19T12:00:00Z"}
+  ],
+  "hits": [
+    {"label": "k-base", "instance_id": "t2", "kind": "edit_fail"},
+    {"label": "k-base", "instance_id": "t2", "kind": "command_timeout"},
+    {"label": "k-base", "instance_id": "t1", "kind": "read", "path": "src/a.py"},
+    {"label": "k-base", "instance_id": "t1", "kind": "read", "path": "src/a.py"},
+    {"label": "k-base", "instance_id": "t1", "kind": "read", "path": "src/a.py"},
+    {"label": "k-calls50", "instance_id": "t5", "kind": "patch_stripped"},
+    {"label": "colab-arm", "instance_id": "t7", "kind": "write_refused"},
+    {"label": "colab-arm", "instance_id": "t7", "kind": "context_wipe"}
+  ]
+}

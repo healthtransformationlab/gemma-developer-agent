@@ -4,9 +4,16 @@
 @AGENTS.md
 
 The shared rules apply first, then this repository's own. Branch `<type>/<issue>-<slug>`, PR `Closes #<issue>`,
-review file in `pull_requests/`. The competition's own rulebook (`docs/rulebook-notes.md`) is authoritative for
-anything about the submission.
+review file in `pull_requests/pr-private-<n>-review.md`. The competition's own rulebook (`docs/rulebook-notes.md`)
+is authoritative for anything about the submission.
 
+## Workflow: PRs (from health-transformation-lab-nlp)
+
+| Stage | Tool | Output |
+|-------|------|--------|
+| Open a PR | `/create-pr` (checks, opens the PR with `Closes #<issue>`, reviews it) | PR + `pull_requests/pr-private-<n>-review.md` |
+| Before merge | `/pr-review <n>` (rubric in `.claude/review-rubric.md`) | `pull_requests/pr-private-<n>-review.md` |
+| Merge | AGENTS.md standing rule: merge when CI green, no conflict, review nothing-blocking | merged, unless an exception applies |
 
 ## Times
 

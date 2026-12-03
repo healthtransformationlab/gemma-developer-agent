@@ -1,0 +1,57 @@
+label,agent,task_set_code,machine,task_count,solved_count,no_patch_count,timed_out_count,calls_used_up_count,avg_task_seconds,budget,run_date,comparable_group
+devset-c31be8-c1,ours 31B-e (8 min),,"Colab, GPU not recorded",33,9,6,4,12,251,36 calls / 8 min,2026-11-17,not-comparable|devset-c31be8-c1
+devset-c31be8-c2,ours 31B-e (8 min),,"Colab, GPU not recorded",32,9,5,1,13,254,36 calls / 8 min,2026-11-17,not-comparable|devset-c31be8-c2
+devset-c31be8-c3,ours 31B-e (8 min),,"Colab, GPU not recorded",32,7,4,1,15,251,36 calls / 8 min,2026-11-17,not-comparable|devset-c31be8-c3
+devset-c31be8-c4,ours 31B-e (8 min),,"Colab, GPU not recorded",32,6,3,1,13,237,36 calls / 8 min,2026-11-17,not-comparable|devset-c31be8-c4
+devset-cidris-c2,public Idris v24 (31B),,"Colab, GPU not recorded",32,10,5,0,6,171,28 calls,2026-11-17,not-comparable|devset-cidris-c2
+devset-cidris-c3,public Idris v24 (31B),,"Colab, GPU not recorded",32,6,5,1,9,230,28 calls,2026-11-17,not-comparable|devset-cidris-c3
+devset-cpub-c1,public Budget-Fit (31B),,"Colab, GPU not recorded",33,11,2,2,11,213,28 calls,2026-11-17,not-comparable|devset-cpub-c1
+devset-cpub-c2,public Budget-Fit (31B),,"Colab, GPU not recorded",32,11,2,0,12,184,28 calls,2026-11-17,not-comparable|devset-cpub-c2
+devset-cpub-c3,public Budget-Fit (31B),,"Colab, GPU not recorded",32,7,2,1,10,202,28 calls,2026-11-17,not-comparable|devset-cpub-c3
+devset-cpub-c4,public Budget-Fit (31B),,"Colab, GPU not recorded",32,7,2,1,14,210,28 calls,2026-11-17,not-comparable|devset-cpub-c4
+devset-cpub-r2-c2,"public Budget-Fit (31B), second pass",,"Colab, GPU not recorded",32,11,3,0,11,194,28 calls,2026-11-17,not-comparable|devset-cpub-r2-c2
+devset-cpub-r2-c3,"public Budget-Fit (31B), second pass",,"Colab, GPU not recorded",32,7,1,1,13,188,28 calls,2026-11-17,not-comparable|devset-cpub-r2-c3
+devset-cpubbig-48,"public Budget-Fit (31B), big-fix rule",,"Colab, GPU not recorded",48,14,6,1,20,216,28 calls,2026-11-17,not-comparable|devset-cpubbig-48
+devset-cpubtests-c1,public Budget-Fit (31B) + our tests check,,"Colab, GPU not recorded",33,10,1,1,13,208,28 calls,2026-11-17,not-comparable|devset-cpubtests-c1
+devset-cpubtests-c2,public Budget-Fit (31B) + our tests check,,"Colab, GPU not recorded",32,10,5,0,12,206,28 calls,2026-11-17,not-comparable|devset-cpubtests-c2
+devset-cpubtests-c3,public Budget-Fit (31B) + our tests check,,"Colab, GPU not recorded",32,8,5,2,12,219,28 calls,2026-11-17,not-comparable|devset-cpubtests-c3
+devset-cpubtests-c4,public Budget-Fit (31B) + our tests check,,"Colab, GPU not recorded",32,7,4,2,14,218,28 calls,2026-11-17,not-comparable|devset-cpubtests-c4
+devset-e4b-all-k,ours E4B-all (small model),,"Colab, GPU not recorded",23,5,2,2,0,126,29 calls,2026-11-17,not-comparable|devset-e4b-all-k
+devset-e4b-max-output-8192,ours E4B out8192 (small model),,"Colab, GPU not recorded",23,3,5,0,1,117,40 calls,2026-11-17,not-comparable|devset-e4b-max-output-8192
+devset-e4b-prompt98-out8192,ours E4B prompt98 (small model),,"Colab, GPU not recorded",23,4,4,2,0,107,29 calls,2026-11-17,not-comparable|devset-e4b-prompt98-out8192
+devset-m31be-c1,ours 31B-e (5 min),,"Colab, GPU not recorded",33,10,8,13,6,237,36 calls / 5 min,2026-11-17,not-comparable|devset-m31be-c1
+devset-m31be-c2,ours 31B-e (5 min),,"Colab, GPU not recorded",32,12,5,10,6,229,36 calls / 5 min,2026-11-17,not-comparable|devset-m31be-c2
+devset-m31be-c3,ours 31B-e (5 min),,"Colab, GPU not recorded",32,5,7,11,8,236,36 calls / 5 min,2026-11-17,not-comparable|devset-m31be-c3
+devset-m31be-c4,ours 31B-e (5 min),,"Colab, GPU not recorded",32,5,10,12,11,239,36 calls / 5 min,2026-11-17,not-comparable|devset-m31be-c4
+c31be-nlp25,ours 31B-e (5 min),nlp25,"Colab, GPU not recorded",25,12,1,11,0,235,35 calls / 5 min,2026-11-19,not-comparable|c31be-nlp25
+c31be-onav-big,ours 31B-e,,"Colab, GPU not recorded",12,9,0,0,0,132,25 calls,2026-11-19,not-comparable|c31be-onav-big
+c31be-onav10,ours 31B-e,,"Colab, GPU not recorded",10,9,0,0,0,77,24 calls,2026-11-19,not-comparable|c31be-onav10
+c31be8-nlp25,ours 31B-e (8 min),nlp25,"Colab, GPU not recorded",25,17,1,3,0,301,36 calls / 8 min,2026-11-19,not-comparable|c31be8-nlp25
+c31be8-think2k-nlp25,"ours 31B-e8, thinking 2048",nlp25,"Colab, GPU not recorded",25,15,0,3,0,301,36 calls,2026-11-19,not-comparable|c31be8-think2k-nlp25
+c31bg-nlp25,"ours 31B-g (state on disk, tests after each edit, 6 min)",nlp25,"Colab, GPU not recorded",7,3,1,4,0,308,42 calls / 6 min,2026-11-19,not-comparable|c31bg-nlp25
+colab-31b-smoke-2,ours 31B,,"Colab, GPU not recorded",3,0,2,3,0,303,35 calls,2026-11-19,not-comparable|colab-31b-smoke-2
+colab-31b-timing,ours 31B,,"Colab, GPU not recorded",10,0,2,2,0,341,28 calls,2026-11-19,not-comparable|colab-31b-timing
+colab-skill,ours skill,,"Colab, GPU not recorded",10,0,2,4,0,216,20 calls,2026-11-19,not-comparable|colab-skill
+cpub-nlp25,public Budget-Fit (31B),nlp25,"Colab, GPU not recorded",25,12,0,0,0,252,28 calls,2026-11-19,not-comparable|cpub-nlp25
+cpub-onav-big,public bundle,,"Colab, GPU not recorded",12,9,0,0,0,83,20 calls,2026-11-19,not-comparable|cpub-onav-big
+cpub-onav10,public bundle,,"Colab, GPU not recorded",10,9,0,0,0,51,18 calls,2026-11-19,not-comparable|cpub-onav10
+devset-c31be8fix-c1,"ours 31B-e (8 min), scratch fix",,"Colab, GPU not recorded",33,11,5,2,10,279,36 calls / 8 min,2026-11-19,not-comparable|devset-c31be8fix-c1
+devset-c31be8fix-c2,"ours 31B-e (8 min), scratch fix",,"Colab, GPU not recorded",32,10,6,3,10,255,36 calls / 8 min,2026-11-19,not-comparable|devset-c31be8fix-c2
+devset-c31be8fix-c3,"ours 31B-e (8 min), scratch fix",,"Colab, GPU not recorded",32,7,6,3,12,269,36 calls / 8 min,2026-11-19,not-comparable|devset-c31be8fix-c3
+devset-c31be8fix-c4,"ours 31B-e (8 min), scratch fix",,"Colab, GPU not recorded",32,8,6,2,14,250,36 calls / 8 min,2026-11-19,not-comparable|devset-c31be8fix-c4
+devset-c31bt-thin39,ours 31B-e + tests helper (thin39),,"Colab, GPU not recorded",39,9,9,9,14,240,36 calls,2026-11-19,not-comparable|devset-c31bt-thin39
+devset-cpub-r2-c1,"public Budget-Fit (31B), second pass",,"Colab, GPU not recorded",33,10,2,0,8,200,28 calls,2026-11-19,not-comparable|devset-cpub-r2-c1
+devset-e4b-all,ours E4B,,"Colab, GPU not recorded",23,4,1,5,0,178,28 calls,2026-11-19,not-comparable|devset-e4b-all
+devset-e4b-tests,ours E4B + tests helper (small model),,"Colab, GPU not recorded",23,4,2,4,0,173,22 calls,2026-11-19,not-comparable|devset-e4b-tests
+devset-m31b-d2,ours 31B-d2,,"Colab, GPU not recorded",23,7,0,1,8,209,28 calls,2026-11-19,not-comparable|devset-m31b-d2
+e8fix-nlp25,"ours 31B-e (8 min), scratch fix",nlp25,"Colab, GPU not recorded",25,14,0,1,0,261,36 calls / 8 min,2026-11-19,not-comparable|e8fix-nlp25
+e8fn-nlp25,function ranking,nlp25,"Colab, GPU not recorded",25,14,1,3,0,310,36 calls,2026-11-19,not-comparable|e8fn-nlp25
+repair-nlp25,repair agent,nlp25,"Colab, GPU not recorded",8,2,0,1,0,299,28 calls,2026-11-19,not-comparable|repair-nlp25
+c31be8-calls50-nlp25,"ours 31B-e8, 50 calls",nlp25,"Colab, GPU not recorded",25,16,1,8,0,328,50 calls,2026-11-20,not-comparable|c31be8-calls50-nlp25
+c31be8-hard36,ours 31B-e8,hard36,"Colab, GPU not recorded",36,11,11,1,0,207,36 calls,2026-11-20,not-comparable|c31be8-hard36
+c31be8-imp-nlp25,ours 31B-e8 + import hint,nlp25,"Colab, GPU not recorded",25,12,1,5,0,320,36 calls,2026-11-20,not-comparable|c31be8-imp-nlp25
+cpub-hard36,public Budget-Fit (31B),hard36,"Colab, GPU not recorded",36,12,9,0,0,179,28 calls,2026-11-20,not-comparable|cpub-hard36
+devset-cidris-c1,public Idris v24 (31B),,"Colab, GPU not recorded",24,7,4,1,9,223,28 calls,2026-11-20,not-comparable|devset-cidris-c1
+devset-cpub-r2-c4,"public Budget-Fit (31B), second pass",,"Colab, GPU not recorded",11,3,0,0,4,231,28 calls,2026-11-20,not-comparable|devset-cpub-r2-c4
+k-c31be8-calls50-hard36,ours 31B-e,hard36,Kaggle 4xL4,36,14,12,10,0,305,50 calls,2026-11-20,Kaggle 4xL4|50 calls|hard36
+k-c31be8-hard36,ours 31B-e,hard36,Kaggle 4xL4,36,11,15,5,0,253,36 calls,2026-11-20,Kaggle 4xL4|36 calls|hard36

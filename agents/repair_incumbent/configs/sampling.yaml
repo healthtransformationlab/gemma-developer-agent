@@ -1,0 +1,8 @@
+# Their kept sampling. A larger output ceiling, tried on this same incumbent, drew 0.12 and was dropped,
+# so this stays at 8192.
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true

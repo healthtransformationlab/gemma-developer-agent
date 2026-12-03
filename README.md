@@ -1,9 +1,28 @@
-# gemma-developer-agent
-**Can a small local agent redo a cloud agent's work?**
+# Can an open model on one GPU redo a cloud agent's work?
+
+A Gemma 4 coding agent for the Gemma 4 Developer Agent Competition, the paper on what it did, and where each number
+comes from (repository `gemma-developer-agent`).
+
+<a href="https://healthtransformationlab.org/gemma-developer-agent/architecture/"><img src="docs/img/view_architecture_button.svg" alt="View the architecture diagram: a page with two tabs, Context and Side by side" width="640"></a>
+
+**Which model.** The agent on `main` and the paper run Gemma 4 E4B, the small model (the entry for the small-model
+bonus). The leaderboard entries since November 16 run Gemma 4 31B as one agent, from the
+branches in [the leaderboard plan](docs/leaderboard-plan.md): 31B parameters, served 4-bit on one GPU (an A100 in our
+Colab runs). So "small" in the paper's title is about E4B.
 
 > **Personal learning project.** Built on my own time: not affiliated with or endorsed by any employer, institution or
 > vendor, and nothing here is any organization's plan, study or finding. Every patient record in the source repository
 > is synthetic.
+
+<a href="docs/img/coding_agent_architecture.png"><img src="docs/img/coding_agent_architecture.png" alt="The developer coding agent and the three projects it runs on. Left: Health Transformation Lab (93 tasks from 197 real code changes), Open Navigator (150 of the 255 tasks in a wider check of the search and edit skills) and the competition's development set (129 tasks). Centre: the agent, Gemma 4 E4B with a read-only helper agent, two skills, a five-minute budget and its tools; below it, how it is watched and scored: traces, the competition's evaluator, an AI screen of the tasks and a pre-registered experiment; it runs on Hugging Face, Kaggle, Colab and Databricks, with Snowflake and dbt in the design phase. Bottom left: finding the cause from traces, where a function names the stage at which each run stopped. Right: what the runs showed, as in Results at a glance below."></a>
+
+**The picture in five lines** (the source is [`docs/img/coding_agent_architecture.drawio`](docs/img/coding_agent_architecture.drawio)):
+
+- **Three projects.** Two of ours, [health-transformation-lab-nlp](https://github.com/healthtransformationlab/health-transformation-lab-nlp) and [open-navigator](https://github.com/getcommunityone/open-navigator), and the competition's development set: [where the task set comes from](#what-has-been-run-and-what-it-cost), [the wider check](docs/leaderboard-plan.md).
+- **The agent.** One open model (the picture shows E4B, as on `main`), one configuration file: [`agent.yaml`](agent.yaml), [the agent, file by file](docs/agent_walkthrough.md).
+- **Finding the cause.** A function reads each run's trace and names the stage where it stopped: never read a file the fix changes, no edit went through, an empty patch, a patch on the wrong file, or a patch on the right file whose tests still fail: [`analysis/failure_stages.py`](analysis/failure_stages.py), [the study of the two helper scripts it led to](docs/fallback-scripts-study.md). The agent also carries the [pipeline-doctor](https://github.com/healthtransformationlab/pipeline-doctor) method as a skill, and no run so far has called it ([`skills/pipeline-doctor/`](skills/pipeline-doctor/SKILL.md)).
+- **Watched and scored.** Every step traced, every patch scored by the competition's own evaluator, in an experiment planned in advance: [every run and what it cost](#what-has-been-run-and-what-it-cost).
+- **What it showed.** [Results at a glance](#results-at-a-glance), each number with its run and interval.
 
 **Paper Track submission:** [Can a small local agent redo a cloud agent's work?](https://kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/can-a-small-local-agent-redo-a-cloud-agents-work)
 · [the paper as a PDF](paper/small-local-agent-redo-cloud-agent-work.pdf)
@@ -12,8 +31,8 @@
 · [the 93 tasks on Kaggle](https://www.kaggle.com/datasets/jcblearning/health-transformation-lab-coding-agent-tasks)
 
 In fifteen days, one person in the loop with a cloud coding agent took a health-data repository from nothing to 960
-commits and 2,269 tests, without typing code. This repository asks how much of that work a small model, one that
-runs on a single GPU, can redo by itself. It holds a coding agent for the Gemma 4 Developer Agent Competition, the
+commits and 2,269 tests, without typing code. This repository asks how much of that work an open model that runs
+on a single GPU can redo by itself. It holds a coding agent for the Gemma 4 Developer Agent Competition, the
 paper on what that agent did, and where each number in the paper comes from.
 
 <a href="https://healthtransformationlab.org/gemma-developer-agent/pitch/deck.html"><img src="docs/img/pitch_deck_cover.png" alt="Can a small local agent redo a cloud agent's work? Play the slides." width="480"></a>
@@ -104,12 +123,193 @@ One model, one repository, and an AI screen that a person checked in part:
 [what this does not show](paper/small-local-agent-redo-cloud-agent-work.md#7-limitations). Each run, with its
 hardware, interval and cost, is in [the table below](#what-has-been-run-and-what-it-cost).
 
+## Latest findings (November 16-17, 2026)
+
+From the 31B runs on all 129 practice tasks; details, sources and what they rule out are in
+[docs/findings.md](docs/findings.md).
+
+1. **Our 31B solves 32 of 129 practice tasks, the public Budget-Fit bundle 36**, a difference that could be chance
+   (p = 0.39). Ours more often ends with no patch (31 against 9).
+2. **Only 76 of the 129 practice tasks can pass at all** (the reference fix passes in the competition's verifier on
+   74, and an agent solved 2 more). On those, ours solves 42% and the public bundle 47%.
+3. **The size of the real fix decides most outcomes:** fixes of 16 lines or more are almost never solved, by any
+   agent.
+
+<!-- ideas:start -->
+
+## Ideas
+
+What we might change, what a run of ours did to the measured outcome, and what has no run yet. The rows are [`analysis/ideas.csv`](analysis/ideas.csv). The workbook, with the verdict as a formula, is [`analysis/ideas.xlsx`](analysis/ideas.xlsx). The filterable cross-set view is [`analysis/ideas.html`](analysis/ideas.html). `python analysis/research_ledger.py` rewrites this section, the workbook, and the HTML from the csv.
+
+A leaderboard verdict of up or down takes two of our draws and a gap of more than two tasks. One task on the public score is 1/58. One draw stays in the table of scores that do not decide. A public notebook's number stays in "Reported by others". The notebooks in [`analysis/public_notebook_ideas.csv`](analysis/public_notebook_ideas.csv) were read at 10:15 PM UTC on November 18, 2026 (4:15 PM Central), and the repeat draws at 7:52 PM UTC on November 21, 2026 (1:52 PM Central).
+
+**3** moved the measured outcome up. **15** moved it down. **33** have a measurement that does not decide. **20** are untested. **9** carry someone else's directional draw.
+
+### Across task sets
+
+Each idea below shows Practice 129 | Our 25 | Hard 36 | Leaderboard when a run exists. ↑ up, → level (within 2 tasks), ↓ down. `analysis/ideas.html` has hardware badges, filters, and the Hardware panel. Source columns are on `analysis/ideas.csv`; timings on `analysis/run_hardware.csv`.
+
+#### Helped
+
+| Idea | Practice 129 | Our 25 | Hard 36 | Leaderboard | Repeats? |
+|---|---|---|---|---|---|
+| Keep writes inside /workspace | 31/129 -> 36/129 ↑ | 17/25 -> 14/25 ↓ | — | pending | Mixed |
+| Give our 31B 8 minutes on the practice set | 32/129 -> 31/129 → | 12/25 -> 17/25 ↑ | — | 0.12 -> 0.17 ↑ | Mixed |
+
+#### No difference shown
+
+| Idea | Practice 129 | Our 25 | Hard 36 | Leaderboard | Repeats? |
+|---|---|---|---|---|---|
+| Compare our 31B with the public bundle on the practice set | 31/129 -> 36/129 ↑ | 17/25 -> 12/25 ↓ | 11/36 -> 12/36 → | 0.17 -> 0.15 → | Mixed |
+| Raise the 31B-e8 call cap from 36 to 50 on the harder set | — | 17/25 -> 16/25 → | 11/36 -> 14/36 ↑ | timed out | Mixed |
+| The Mobius study's max scaffold on the competition E4B | 6 of 23 capped at 8192 | — | — | slot B, pending | — |
+| Compare the Patchsmith exp025 bundle with 31B-e8-fix on the 129 practice tasks | 25/96 -> 23/96 → | unfinished (8 of 25 | — | — | One set only |
+| Tell the agent to localize before editing | 3/23 -> 4/23 → | — | — | 0.05 -> 0.05 → | Yes |
+| Run the same agent twice on the same tasks | 29/97 -> 28/97 → | — | — | 0.17 then timed out | Mixed |
+| Cut the 31B wall clock to 6 minutes with state on disk | — | unfinished (7 of 25 | — | — | One set only |
+| Three short E4B attempts with an agreement vote over their patches, at zero thinking | 4 of 23 | — | — | — | — |
+| Three full attempts with three different proven E4B setups, then a vote | 4 of 23 | — | — | — | — |
+| Three full E4B-pub attempts with an agreement vote, with the task budget to fit them | 2 of 8 | — | — | — | — |
+| Rank functions in find.py (top names first) | — | 14/25 -> 14/25 → | — | — | One set only |
+| Screen: reproduce first / fast exit / context survival | screen24: k-screen-1 3/24; k-screen-2 4/24; k-screen-3 3/24; k-screen-4 3/24 | — | — | — | — |
+| Add a rule for tasks that ask for several things | 14/48 -> 14/48 → | — | — | — | One set only |
+| Point the agent at the existing test file | 7/39 -> 9/39 → | — | — | — | One set only |
+| Pick call and minute budgets that finish inside 12 hours | — | — | — | 0.17 then timed out | One set only |
+
+#### Didn't help
+
+| Idea | Practice 129 | Our 25 | Hard 36 | Leaderboard | Repeats? |
+|---|---|---|---|---|---|
+| Force a test before submit | 36/129 -> 35/129 → | — | — | — | One set only |
+| Add an import-path hint to the prompt | — | 17/25 -> 12/25 ↓ | — | — | One set only |
+| Halve the 31B thinking budget to 2048 tokens | — | 17/25 -> 15/25 → | — | — | One set only |
+
+### Moves the needle up
+
+The measured outcome is named in the row. Localization and the leaderboard are different outcomes.
+
+| Idea | What our run measured | Source |
+|---|---|---|
+| Give our 31B 8 minutes on the practice set | solved 17 of 25 vs baseline 12 of 25 (c31be8-nlp25 against the 5-minute pass), same machine yes. not comparable. | docs/findings.md |
+| Keep writes inside /workspace | Helped, adopted. The /tmp scratch fix: refused writes 113 to 24; practice 31 to 36 (E10). | docs/experiments.md |
+| Leave test code out of the file ranking | On 124 development tasks, the right file is in the top 10 for 7 tasks only when tests are left out, and for 0 the other way (exact McNemar p = 0.016). | docs/localization-study.md |
+
+### Moves the needle down
+
+| Idea | What our run measured | Source |
+|---|---|---|
+| Add an import-path hint to the prompt | solved 12 of 25 vs baseline 17 of 25 (c31be8-imp-nlp25). | docs/findings.md |
+| Add one prompt rule per top first-wrong-decision cause | Rule version 2 fails its check (finding 22, #129). Edit after N reads past the fix location: it changes 46 to 50 of the 56 kept-searching failures, but interrupts 4 to 17 solved runs at every N in 6, 8, 10, 12 (mark: 8 or more changed, 2 or fewer interrupted). Rule version 1 failed too (finding 20). | analysis/failure_trace |
+| Batch file reads so the call cap is not spent on one-at-a-time opens | find.py --show fails its mechanism check (finding 21): 0.21 of the agent's first 3 reads a run fall inside the shown code (mark 1.5); shown code misses the reference files in 98 of 245 runs against 81 for the top-3 file list. --read (agent-chosen ranges) untested. | docs/findings.md |
+| Before submitting, run the repository's own tests for the changed module and retry on a break | Stopped: fails its CPU mark on false alarms (finding 26, #152). Existing tests (the test_patch files as they are at the base commit) flag 207 of 474 checkable failing E4B patches (44%, mark 30%: pass) but also 9 of 67 solved ones (13%, mark 10%: fail). All 9 are on tasks whose own reference patch breaks an existing test (26 of 77 tasks). On the others, failing 92 of 281 and solved 0 of 58, but the agent cannot tell the two kinds apart without the reference. | docs/findings.md |
+| Cap answers over 400 tokens | Closed as a duplicate of answer-length-cap (down). Typical answers ~100 tokens; a p99 cap saves about 12 tokens a turn (finding 18). | docs/findings.md |
+| Cap model answers so long thoughts stop crowding the window | Closed. Typical answers are about 100 tokens; a p99 cap saves about 12 tokens a turn (PR 109 / finding 18). Too little to move the window or the score. | docs/findings.md |
+| Compile and import the changed files after every E4B edit | Stopped: fails its CPU mark (finding 26, #152). A compile or import check after the edit catches 61 of 193 recorded E4B runs whose patch errored before any test ran (32%; 37 compile, 24 import; mark 60% across at least 8). It catches 32 of 35 where the patch itself stopped collection, and 29 of 158 where the tests need a name the patch never adds. | docs/findings.md |
+| Edit twin functions when one side of a pair changes | Fails its mechanism check (finding 23, #128): 2 hits against a mark of 8; false alarms on 4 of 4 solved runs where it fires (25 of 26 over all runs), mark 25%. | docs/findings.md |
+| Force a test before submit | solved 35 of 76 vs baseline 36 of 76 on the passable practice set with 31B-e8 (forced test before submit), same machine yes. not comparable. | docs/findings.md |
+| Halve the 31B thinking budget to 2048 tokens | solved 15 of 25 vs baseline 17 of 25 (c31be8-nlp25), same machine yes. not comparable. | jcblearning/htlnlp-colab-official-c31be8-think2k-nlp25 |
+| Raise or retune the 14,336-token compaction threshold | Closed. Not a submission setting: the harness fixes events_compaction at 14,336 tokens (keep 5). Compaction speeds later turns (~5.5 s against ~10 s) for a one-off cost of about 16 s at the drop; eval_config cannot retune it. | docs/findings.md |
+| Restore an earlier patch from the same run | Of 48 earlier, different patches on tasks whose reference passes, the competition's verifier passed 0 (41 failed the tests, 5 could not start, 2 timed out). | docs/findings.md |
+| Route issues that read as big fixes to a plan of every place, then one multi-file edit | Stopped: fails all three marks of its CPU pre-check (finding 25, #146). Switch: 7 of 48 big practice fixes flagged (mark 70%), 15 of 81 small (mark at most 20%). List: a missed reference file in find.py --issue top 5 in 19 of 42 partial-fix runs (mark 50%). Budget: 13 of 44 partial-fix runs final with 4 or more calls and 60 s left (mark 50%). | docs/next-big-fix.md |
+| Sample several candidate patches and keep the best | Rejected: doubles or triples model time on the same task budget. | docs/findings.md |
+| Stop the context window from wiping the run | Closed. Only 4 of 294 recorded 31B runs hit the context limit (finding 14). | docs/findings.md |
+
+### Measured, and the score does not decide
+
+| Idea | Verdict | What was measured | Source |
+|---|---|---|---|
+| Add a rule for tasks that ask for several things | no clear move | solved 14 of 48 vs baseline 14 of 48 (devset-cpubbig-48), same machine yes. not comparable. | docs/findings.md |
+| Compare our 31B with the public bundle on the practice set | no clear move | Solved 32 against 36 (exact McNemar p = 0.39). Both solve 28, only ours 4, only the bundle 8. No patch at the end: 31 against 9. | docs/findings.md |
+| Compare the Patchsmith exp025 bundle with 31B-e8-fix on the 129 practice tasks | no clear move | On the 64 paired practice tasks of chunks 2 and 3 (devset-exp025-c2/-c3 against devset-c31be8fix-c2/-c3), exp025 solved 15 and 31B-e8-fix solved 17; exp025 gained 0 and lost 2 (fastapi_9753, rich_3052); exact McNemar p = 0.5. Mean agent time 271 s a task against about 267. Chunk 1 is dropped (its tab stopped); chunk 4's dataset jcblearning/htlnlp-colab-official-devset-exp025-c4 is not in the trace tables yet, so its numbers are not added. | docs/experiments.md |
+| Cut the 31B wall clock to 6 minutes with state on disk | no clear move | unfinished: 3 of 7 on c31bg-nlp25. | docs/leaderboard-plan.md |
+| Delete scratch files and raise the output cap to 12288 | no clear move | 4 of 23 development tasks, the same count as main. No scratch files in the patches, no cut-off answers, no context-window endings. | docs/leaderboard-plan.md |
+| Drop the code-analyzer sub-agent on the 31B | no clear move | On the 294 recorded 31B runs the code_analyzer sub-agent took 0 calls and 0.0 s a task. | docs/leaderboard-plan.md |
+| Expand the search along the code graph | no clear move | Top-10 file on 124 development tasks: graph expansion finds 7 tasks regex misses and misses 13 regex finds (p = 0.26). Fusing regex with the graph: 3 tasks only regex finds, 5 only the fusion finds (p = 0.73). | docs/localization-study.md |
+| Expand the search with embeddings | no clear move | Top-10 file: 11 tasks only regex finds, 12 only the embedding finds (p = 1.0). Fusing them was 8 only regex and 8 only the fusion (p = 1.0). | docs/localization-study.md |
+| Forty calls, a one-word reply, and the issue pinned at the end | no clear move | Covered by calls-36-to-50-hard36 (14 of 36 against 11), then the 50-call leaderboard entry timed out as ref 58622854. | analysis/public_notebook_ideas.csv |
+| Hand the agent a graph-retrieval list | no clear move | On one Colab A100 the graph arm resolved 6 of 93 and the baseline 4 (exact McNemar p = 0.5). | README.md |
+| Hand the agent the failing test's report | no clear move | On one Colab A100 the report arm resolved 4 of 93 and the baseline 4 (exact McNemar p = 1.0). | README.md |
+| Install the edit-fallback skill and run find.py first | no clear move | 5 of 23 resolved, against 3 or 4 in each earlier run on the same tasks. 23 of 23 tasks called the skill, then find.py. | docs/leaderboard-plan.md |
+| Keep the Patchsmith-style repair policy | no clear move | Merged into exp025-vs-e8fix-practice: Patchsmith repair policy is that row. | jcblearning/htlnlp-colab-official-repair-nlp25 |
+| Make the two missing test libraries importable in the agent's sandbox | no clear move | Ruled out on CPU (#164). The 21 practice tasks whose hidden tests import the libraries were solved 0 of 142 times and all fail the reference fix; runs that hit the import error on other tasks solved at about the usual rate. | analysis/public_notebook_ideas.csv |
+| Point the agent at the existing test file | no clear move | solved 9 of 39 vs baseline 7 of 39 (devset-c31bt-thin39); within 2 tasks (noise). same machine yes. not comparable. | docs/findings.md |
+| Raise the 31B-e8 call cap from 36 to 50 on the harder set | no clear move | solved 14 of 36 vs baseline 11 of 36 (k-c31be8-hard36), same machine yes. not comparable. | k-c31be8-calls50-hard36 |
+| Raise the paid-call cap from 28 to 40 | no clear move | Covered by calls-36-to-50-hard36 (14 of 36 against 11), then the 50-call leaderboard entry timed out as ref 58622854. | analysis/public_notebook_ideas.csv |
+| Raise the share of runs whose edits all apply | no clear move | On 294 recorded 31B runs, 61 had a failed edit and solved 6; 69 of 185 clean runs solved. Worth 1-2 hidden tasks at most. | docs/findings.md |
+| Rank functions in find.py (top names first) | no clear move | solved 14 of 25 vs baseline 14 of 25 (e8fix-nlp25), same machine yes. not comparable. | jcblearning/htlnlp-colab-official-e8fn-nlp25 |
+| Run both agents on 25 small fixes from our repository | no clear move | ours 12, public bundle 12 of 25 (c31be-nlp25 against cpub-nlp25). No clear move. | docs/findings.md |
+| Run the same agent twice on the same tasks | no clear move | Practice: public bundle r2 vs first pass (paired chunks). Leaderboard: 58486057 then timed out 58575084. | docs/findings.md |
+| Screen: reproduce first / fast exit / context survival | no clear move | Screening stage-1: k-screen-1 3/24, k-screen-2 4/24, k-screen-3 3/24, k-screen-4 3/24. | analysis/screening-stage1/README.md |
+| Stop runs that stop themselves with no patch | no clear move | Closed. Duplicate of early-first-patch (no-patch / gave-up endings are the late-or-never first-edit slice). | docs/findings.md |
+| Tell the agent to localize before editing | no clear move | 4 of 23 development tasks against 3 (p = 1.0). The public score was 0.05 (entry 4), the same as entry 1 (ref 58290615). | docs/leaderboard-plan.md |
+| The Mobius study's max scaffold on the competition E4B | no clear move | Kaggle 4xL4 safety runs on the 23 development tasks: 4 of 23 at the study's 16384 output cap, which failed the error mark on one task (context overflow, E21); 6 of 23 capped at 8192, no errors, mean 86.5 s a task (E22). Thirteen earlier E4B runs solved 2 to 5; two runs don't rank configs. Slot B of the November 26 plan (#183). | Mobius study |
+| Three full E4B-pub attempts with an agreement vote, with the task budget to fit them | no clear move | Kaggle 4xL4 run devset-e4b-vote-full-k (owner yes) was cut by the runner's 45-minute kernel limit after 8 of 23 tasks (nlp #975). On those 8: 2 solved, a perfect pick of the attempts 3, the vote 2 (it picked the wrong attempt on fastapi_14492); the vote ran in 6 of 8 and a task took 261 s. The 90% mark was already missed, so no slot (finding 28, #170). | docs/findings.md |
+| Three full attempts with three different proven E4B setups, then a vote | no clear move | Kaggle 4xL4 run devset-e4b-vote-diverse-k (owner yes): 4 of 23, the stable core; graded on CPU a perfect pick of its attempts also solves 4. 306 s a task against the 280 s mark (attempt 1 had no call cap of its own); vote ran in 21 of 23. CPU check on 6 recorded runs had said vote 5.10, picker 5.35, single 4.00 (finding 28, #172). | docs/findings.md |
+| Three short E4B attempts with an agreement vote over their patches, at zero thinking | no clear move | Development run devset-e4b-vote3 (Colab L4, 23 tasks): 4 of 23, as single E4B runs. Graded on CPU, no attempt solved a task the submitted patch missed, so the vote cannot add a solve here; it ran in 16 of 23 tasks and took 299 s a task (173 s for E4B-all on the same GPU). Two stop marks hit, so no slot (finding 28, #168). | docs/findings.md |
+| Shorten the prompt and drop submit_patch | one draw | Public score 0.03 (ref 58333590) against 0.05 (ref 58290615). One draw. | docs/leaderboard-plan.md |
+| Submit 31B-e8 at 36 calls and 8 minutes | one draw | Public score 0.17 (ref 58486057); the same files timed out as ref 58575084. | docs/leaderboard-plan.md |
+| Submit the 31B-d2 stack at 5 minutes | one draw | Public score 0.12 (ref 58406723). There is no earlier 31B score on our account to subtract, and the stack is more than one change. | docs/leaderboard-plan.md |
+| Submit the public Budget-Fit bundle unchanged | one draw | Public score 0.15 (ref 58448837). One draw. | docs/leaderboard-plan.md |
+| Pick call and minute budgets that finish inside 12 hours | waiting on a score | 8 minutes and 36 calls timed out as ref 58575084; 50 calls timed out as ref 58622854; 32 calls and 6 minutes is ref 58685342 (pending). | docs/leaderboard-plan.md |
+
+### Untested
+
+The queue number is the share of failed runs that idea could fix, highest first, after a direction in [`analysis/steering.csv`](analysis/steering.csv) and after anything pinned. A blank queue number is a run we still owe that is not an agent change.
+
+| Queue | Idea | What would change | Their draw | Needs a GPU |
+|---|---|---|---|---|
+| 100 | Context discipline: one short sentence a turn, no copied code, unused tools and skills removed | On the 31B-c32t6-locator package (ref 58752620): drop search_similar_code, the pipeline-doctor skill and the analyzer files; one short sentence before each tool call and never copy read code into a message; 34 calls and 7 minutes. Package agents/31b_lean (zip sha256 8aa6ec51820dbaf3). | — | yes |
+| 74 | Locate by observed behaviour when find.py misses the file | When find.py does not name the reference file, search from failing behaviour (stack, import error, or a short repro) before the first edit. | — | yes |
+| 30 | Stop commands from timing out | from traces | — | yes |
+| 20 | Add a paragraph on verifying a new file | One prompt paragraph, Repair Lab exp024, on their 0.22 incumbent. | 0.12, against their 0.22 incumbent. They dropped it. | yes |
+| 19 | Raise the output-token ceiling on the repair policy | Repair Lab exp023. The notebook does not state the new number. The prompt otherwise matches their 0.22 incumbent. | 0.12, against their 0.22 incumbent. They dropped it. | yes |
+| 12 | Swap copyfix for a distilled rank-16 LoRA | Entry 5c. omallo's Apache 2.0 adapter, rank 16, in place of copyfix. | Its card says 9.7 to 19.7 of 47 locally. Write-ups 92175, 89814 and 93591 found distilled adapters loop and score lower. | yes |
+| 9 | Score the copyfix adapter on its own | Entry 5. A training-free rank-128 LoRA for the QAT model's copying defect. | Another team: 0.05, then 0.10, then 0.05 on a repeat (write-up 92175). | yes |
+| — | Bound the searches, read a caller or a test, and recover a failed edit | Added to a SuperAgent adaptation. Limits stay 28 calls, 8 minutes and 240-second commands. | The cell said the candidate was unscored when packed. The page badge on version 10 was 0.22, and a prior adaptation drew 0.18. | yes |
+| — | Replace a whole function by name and restore on bad parse | edit_file applies a by-name whole-function replace when the edit sits in one function of 80 lines or fewer, and runs ast.parse after a successful apply to restore on syntax break. | — | — |
+| — | Judge changes only on the 76 practice tasks whose reference fix passes | Not an agent change: score development comparisons on the 76 passable practice tasks; leave the 53 that cannot pass out of the paired count. | — | — |
+| — | Submit the E4B stack | copyfix, the edit-fallback skill, no graph tools, short anchors, scratch cleanup, 12288 output tokens, and the skill install as the first calls. | — | yes |
+| — | Force an earlier first edit | Require the first edit_file by a fixed call or wall-time budget, with a short localise-then-edit prompt. Absorbs from-traces-no-patch-gave-up (runs that stop with no patch). | — | yes |
+| — | Force None or empty guards into the patch | A standing instruction to add those guards. | — | yes |
+| — | Run the same tasks on one GPU and on four | The same software, one GPU against four. | — | yes |
+| — | Finish the withheld baseline arm | The pre-registered experiment's baseline for the 72 of our 93 tasks that never ran on Kaggle. | — | yes |
+| — | Compare the agent with and without the pipeline-doctor skill | The same agent on the development set and on our 93 tasks, with the skill and without it. | — | yes |
+| — | Restart the agent after the first edit with a short handover | After the first successful edit_file, restart the agent with a handover of about 150 words and keep the working tree. | — | — |
+| — | Use edit anchors of one to three plain lines | Entry 7. One retry, and a neighbouring line when the anchor matches more than once. | — | yes |
+| — | Send the model less to read on each turn | Shorter tool output and a tighter history. | — | — |
+| — | Adopt the later status policy | The status-policy trial Repair Lab ran on its 0.22 incumbent. | 0.17, against their 0.22 incumbent. They dropped it. | yes |
+
+### Reported by others
+
+Their draw is the number they published. The verdict column is ours.
+
+| Idea | Their draw | Our verdict | Source |
+|---|---|---|---|
+| The Mobius study's max scaffold on the competition E4B | 15.4% against 10.0% for its min level on 104 public tasks, 5 seeds, QAT q4_0 E4B (the study's preregistered test) | no clear move | Mobius study |
+| Make the two missing test libraries importable in the agent's sandbox | 0.20 three times on the 31B (refs 58485496, 58531526, 58642247) against their base's mean of 9.41 of 58 over 13 entries. | no clear move | analysis/public_notebook_ideas.csv |
+| Force a test before submit | Another team: 4 tasks gained and 10 lost. | down | docs/findings.md |
+| Rank functions in find.py (top names first) |  | no clear move | jcblearning/htlnlp-colab-official-e8fn-nlp25 |
+| Keep the Patchsmith-style repair policy | 0.22 on their account. They call it an observation, not a paired estimate. Another account rebuilt the exp021/V5 files and reports a latest draw of 0.17 and a best of 0.20 (evgendvorkin, read 2026-11-21). | no clear move | jcblearning/htlnlp-colab-official-repair-nlp25 |
+| Raise the output-token ceiling on the repair policy | 0.12, against their 0.22 incumbent. They dropped it. | untested | analysis/public_notebook_ideas.csv |
+| Add a paragraph on verifying a new file | 0.12, against their 0.22 incumbent. They dropped it. | untested | analysis/public_notebook_ideas.csv |
+| Adopt the later status policy | 0.17, against their 0.22 incumbent. They dropped it. | untested | analysis/public_notebook_ideas.csv |
+| Halve the 31B thinking budget to 2048 tokens |  | down | jcblearning/htlnlp-colab-official-c31be8-think2k-nlp25 |
+
+### What the next round would do
+
+Follow **Context discipline bundle (31B-lean): leaderboard entry in the 2026-11-24 slot** (`lean-context-bundle`). A Kaggle GPU run stays queued when hours left are at or below the weekly reserve floor (ADR 0011), or when this command would start one without reading the quota. Colab is the default; this command does not start a run.
+
+<!-- ideas:end -->
+
 ## Where to go next
 
 | For | Go to |
 |---|---|
 | **Executives** (8 slides, 5 minutes, plus backup) | [play the slides](https://healthtransformationlab.org/gemma-developer-agent/pitch/deck.html) · [read the pitch with speaker notes](docs/pitch/full_text_and_notes.md) · [slides as a PDF](docs/pitch/deck.pdf) |
 | **Scientists** | [the paper](paper/small-local-agent-redo-cloud-agent-work.pdf) ([as text](paper/small-local-agent-redo-cloud-agent-work.md), [as a Word file with line numbers](paper/small-local-agent-redo-cloud-agent-work.docx)), [where each number comes from](paper/sources.md), [the paper against the competition's rules](paper/rules_check.md), [every run and what it cost](#what-has-been-run-and-what-it-cost), [the experiment's plan, addenda and tables](https://github.com/healthtransformationlab/health-transformation-lab-nlp/blob/526ea08c75e063ba8d288883ccf47144ea367386/data/tasks/official_agent_runs/README.md) |
+| **What the latest runs found** | [findings, newest first, with sources](docs/findings.md) |
+| **What public notebooks changed** | [one row per change, author's draw separate from ours](analysis/public_notebook_ideas.csv) |
+| **Which ideas moved the outcome, and which are untested** | [the list](#ideas) · [the sheet](analysis/ideas.xlsx) |
 | **Engineers** | [the agent, file by file](docs/agent_walkthrough.md), [the competition's rules as read here](docs/rulebook-notes.md), [the dataset's format](docs/dataset-format.md), [the starter notebook](docs/starter-notebook-notes.md), [how we work](AGENTS.md) |
 
 ## The question behind the agent

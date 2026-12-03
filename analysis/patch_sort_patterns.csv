@@ -1,0 +1,5 @@
+pattern_code,run_count,task_count,share_pct,example_label,example_task_id
+wrong_file,2,6,100.0,k-c31be8-calls50-hard36,fastapi_16739
+right_change_plus_stray,0,0,0.0,,
+broke_another_test,0,0,0.0,,
+right_file_wrong_change,2,14,100.0,k-c31be8-calls50-hard36,fastapi_16503

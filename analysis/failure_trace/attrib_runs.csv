@@ -1,0 +1,301 @@
+agent,task,solved,fix_lines,fix_files,issue_words,repo,hints,calls,first_edit_call,refused_writes,read_fix_file,compactions,tests_run,own_scripts,edit_failures,hit_time_cap,seconds,patched_all_fix_files,patched_any_fix_file,no_patch,repo_rich,repo_fastapi,agent_31B-e8,agent_cpub,agent_cpubtests,agent_cpubbig,agent_31B-e8-fix,stage,size
+31B-e8,fastapi_14492,1,1,1,26,fastapi,0,18,10,0,1,0,1,0,0,0,78.9,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3934,0,17,2,4,rich,0,38,14,2,1,3,0,2,1,0,441.8,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,16-40
+31B-e8,fastapi_14448,0,82,2,192,fastapi,0,35,17,1,1,3,0,0,2,0,400.5,0,1,0,0,1,1,0,0,0,0,4 patched some of the fix's files,41+
+31B-e8,rich_3930,0,12170,26,197,rich,0,16,9,0,1,2,0,4,0,1,481.1,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,
+31B-e8,rich_3454,1,1,1,136,rich,0,16,8,1,1,1,1,2,0,0,89.5,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3953,0,16,1,9,rich,0,34,25,2,1,4,1,10,0,0,475.3,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,rich_4006,0,33,1,9,rich,0,21,8,0,1,1,1,11,0,1,481.0,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,rich_3180,0,89,2,189,rich,0,31,32,1,1,3,0,4,0,1,481.1,0,0,1,1,0,1,0,0,0,0,2 no patch,41+
+31B-e8,fastapi_14463,1,2,1,772,fastapi,0,23,3,2,1,2,1,1,0,0,135.4,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14306,0,121,2,314,fastapi,0,37,35,0,1,2,0,0,0,0,197.6,0,1,0,0,1,1,0,0,0,0,4 patched some of the fix's files,41+
+31B-e8,rich_4076,0,3,1,4,rich,0,38,39,2,0,1,0,2,1,0,165.4,0,0,1,1,0,1,0,0,0,0,2 no patch,1-5
+31B-e8,fastapi_11194,1,3,1,101,fastapi,0,38,6,1,1,2,0,2,0,0,263.3,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14873,0,11,1,58,fastapi,0,39,40,2,1,3,0,4,0,0,261.5,0,0,1,0,1,1,0,0,0,0,2 no patch,6-15
+31B-e8,fastapi_13537,1,2,1,273,fastapi,0,37,7,2,1,3,1,6,0,0,459.9,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3472,0,3,1,8,rich,0,35,36,0,0,4,0,0,0,1,481.1,0,0,1,1,0,1,0,0,0,0,2 no patch,1-5
+31B-e8,rich_3480,0,2,1,7,rich,0,25,18,1,1,1,2,3,0,0,121.3,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+31B-e8,rich_3535,0,7,2,31,rich,0,24,17,1,1,2,1,0,0,0,193.4,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,6-15
+31B-e8,rich_3518,1,1,1,107,rich,0,24,12,1,1,1,1,2,0,0,92.6,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14986,0,25,2,166,fastapi,0,35,21,0,1,2,2,0,0,0,206.2,1,1,0,0,1,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,fastapi_15280,0,71,2,10,fastapi,0,40,41,0,1,2,0,0,2,0,145.0,0,0,1,0,1,1,0,0,0,0,2 no patch,41+
+31B-e8,fastapi_14616,1,10,1,164,fastapi,0,39,12,1,1,1,0,6,1,0,182.8,0,0,0,0,1,1,0,0,0,0,1 solved,6-15
+31B-e8,rich_3944,0,1,1,4,rich,0,31,23,0,0,3,2,0,0,0,190.8,0,0,0,1,0,1,0,0,0,0,3 patched only other files,1-5
+31B-e8,fastapi_14487,0,5,1,34,fastapi,0,37,36,0,1,2,0,0,0,0,133.5,1,1,0,0,1,1,0,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+31B-e8,fastapi_15661,0,216,1,172,fastapi,0,17,8,0,0,2,0,0,0,0,205.0,0,0,0,0,1,1,0,0,0,0,3 patched only other files,41+
+31B-e8,fastapi_14301,1,4,1,83,fastapi,0,28,21,1,1,1,4,0,0,0,205.2,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3905,1,4,1,272,rich,0,16,10,1,1,0,1,3,0,0,65.0,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3777,0,12,2,54,rich,0,38,35,0,1,2,0,0,1,0,164.4,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,6-15
+31B-e8,rich_3935,0,13,1,6,rich,0,36,32,1,0,2,1,9,0,0,330.7,0,0,0,1,0,1,0,0,0,0,3 patched only other files,6-15
+31B-e8,fastapi_9753,1,5,1,91,fastapi,0,36,15,0,1,2,1,1,2,0,252.4,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3772,0,29,1,7,rich,0,20,13,1,1,3,1,3,0,0,386.1,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,rich_3882,1,1,1,107,rich,0,42,7,1,1,2,5,7,1,0,289.6,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14258,0,4,1,50,fastapi,0,38,31,2,1,1,1,6,0,0,266.1,1,1,0,0,1,1,0,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+31B-e8,fastapi_14786,1,1,1,259,fastapi,0,20,6,1,1,0,2,0,0,0,86.1,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_2943,1,1,1,81,rich,0,24,14,1,1,0,1,2,0,0,93.1,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3105,0,1,1,81,rich,0,37,38,0,0,4,0,0,0,0,190.5,0,0,1,1,0,1,0,0,0,0,2 no patch,1-5
+31B-e8,fastapi_15800,0,649,8,197,fastapi,0,38,39,0,1,3,0,0,1,0,284.6,0,0,1,0,1,1,0,0,0,0,2 no patch,41+
+31B-e8,rich_3061,0,67,1,50,rich,0,25,9,1,1,1,1,0,0,0,161.3,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",41+
+31B-e8,rich_3718,0,3,1,125,rich,0,16,8,1,1,1,2,3,1,0,138.3,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+31B-e8,rich_4079,0,4,1,5,rich,0,39,40,2,1,2,0,2,1,0,312.5,0,0,1,1,0,1,0,0,0,0,2 no patch,1-5
+31B-e8,fastapi_15589,0,4,1,206,fastapi,0,28,24,2,1,2,3,3,0,1,481.8,0,0,0,0,1,1,0,0,0,0,3 patched only other files,1-5
+31B-e8,fastapi_15588,0,18,1,323,fastapi,0,24,8,2,1,1,1,2,4,0,161.7,1,1,0,0,1,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,rich_3067,1,1,1,100,rich,0,39,9,3,1,2,1,10,0,0,218.0,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14458,1,6,1,78,fastapi,0,24,25,1,1,1,2,2,0,0,221.3,1,1,0,0,1,1,0,0,0,0,1 solved,6-15
+31B-e8,rich_3782,0,24,1,4,rich,0,38,39,2,1,2,1,3,0,0,468.4,0,0,1,1,0,1,0,0,0,0,2 no patch,16-40
+31B-e8,fastapi_13920,0,4,1,26,fastapi,0,36,22,1,0,2,0,2,0,0,263.2,0,0,0,0,1,1,0,0,0,0,3 patched only other files,1-5
+31B-e8,fastapi_5077,1,4,1,344,fastapi,0,32,4,0,1,1,0,0,0,0,208.0,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14851,1,153,1,64,fastapi,0,38,39,0,1,2,0,0,0,0,216.8,0,0,1,0,1,1,0,0,0,0,1 solved,41+
+31B-e8,rich_4077,1,3,1,4,rich,0,19,13,1,1,0,1,6,0,0,155.9,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3471,0,1,1,6,rich,0,14,15,0,1,0,0,1,0,1,78.5,0,0,1,1,0,1,0,0,0,0,2 no patch,1-5
+31B-e8,fastapi_9425,1,2,1,39,fastapi,0,38,16,1,1,3,8,14,0,0,305.8,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3063,0,3,1,6,rich,0,36,15,1,1,2,0,7,0,0,346.6,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+31B-e8,rich_3052,0,29,1,126,rich,0,22,7,1,1,1,1,1,0,0,167.0,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,fastapi_14077,1,5,3,79,fastapi,0,56,8,0,1,1,3,0,0,0,131.0,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14372,1,4,2,184,fastapi,0,39,6,2,1,1,3,1,0,0,139.4,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14419,1,42,2,81,fastapi,0,39,29,2,1,3,0,4,0,0,386.1,0,1,0,0,1,1,0,0,0,0,1 solved,41+
+31B-e8,rich_3043,1,1,1,50,rich,0,80,10,0,1,2,1,0,0,1,217.7,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3006,1,1,1,112,rich,0,39,6,2,1,1,6,9,1,0,277.3,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3521,0,16,1,4,rich,0,23,18,1,1,2,1,2,0,0,419.6,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,rich_3942,0,43,2,8,rich,0,31,30,0,1,4,0,0,0,1,387.5,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,41+
+31B-e8,requests_6644,1,3,1,48,requests,0,28,19,1,1,0,2,5,0,0,105.2,0,0,0,0,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3938,0,40,2,8,rich,0,38,39,1,1,3,0,3,0,0,392.6,0,0,1,1,0,1,0,0,0,0,2 no patch,16-40
+31B-e8,fastapi_14794,1,3,1,101,fastapi,0,16,7,1,1,0,1,2,0,0,93.3,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_9555,1,14,1,359,fastapi,0,27,7,1,1,2,3,3,0,0,179.1,1,1,0,0,1,1,0,0,0,0,1 solved,6-15
+31B-e8,rich_4075,0,12,1,12,rich,0,37,36,1,0,4,0,2,1,0,396.5,0,0,0,1,0,1,0,0,0,0,3 patched only other files,6-15
+31B-e8,fastapi_5624,1,3,1,9,fastapi,0,29,18,1,1,1,0,3,0,0,180.7,1,1,0,0,1,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3278,1,1,1,165,rich,0,19,6,1,1,1,2,5,0,0,178.3,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_2725,1,5,1,212,rich,0,29,16,2,1,2,1,7,0,0,237.4,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,fastapi_14479,0,1,1,226,fastapi,0,34,7,1,1,2,3,2,0,0,174.2,1,1,0,0,1,1,0,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+31B-e8,rich_3470,0,1,1,6,rich,0,39,40,1,1,1,0,3,1,0,178.9,0,0,1,1,0,1,0,0,0,0,2 no patch,1-5
+31B-e8,rich_3468,0,36,1,15,rich,0,37,38,1,1,2,0,1,0,0,290.5,1,1,0,1,0,1,0,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+31B-e8,rich_3675,0,28,2,12,rich,0,19,11,1,1,1,1,0,0,0,116.8,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,16-40
+31B-e8,rich_3894,1,4,1,306,rich,0,27,8,2,1,2,3,3,1,0,176.1,1,1,0,1,0,1,0,0,0,0,1 solved,1-5
+31B-e8,rich_3676,0,12,2,5,rich,0,25,17,1,1,1,1,3,0,0,132.2,0,1,0,1,0,1,0,0,0,0,4 patched some of the fix's files,6-15
+31B-e8,rich_3506,0,15,1,9,rich,0,18,19,1,1,2,0,3,0,1,481.1,0,0,1,1,0,1,0,0,0,0,2 no patch,6-15
+cpub,fastapi_14492,1,1,1,26,fastapi,0,11,8,0,1,0,0,0,0,0,34.3,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_3934,0,17,2,4,rich,0,21,5,0,1,1,0,4,0,0,308.4,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,16-40
+cpub,fastapi_14448,0,82,2,192,fastapi,0,19,10,0,1,2,0,0,0,1,481.6,0,0,0,0,1,0,1,0,0,0,3 patched only other files,41+
+cpub,rich_3930,0,12170,26,197,rich,0,28,14,0,1,2,0,1,1,0,379.0,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,
+cpub,rich_3454,1,1,1,136,rich,0,13,4,0,1,0,2,0,0,0,81.3,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3953,0,16,1,9,rich,0,21,11,0,1,2,0,0,0,0,254.9,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,rich_4006,0,33,1,9,rich,0,16,3,0,1,1,0,0,0,0,244.7,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,rich_3180,1,89,2,189,rich,0,13,5,0,1,1,0,1,0,0,289.6,0,1,0,1,0,0,1,0,0,0,1 solved,41+
+cpub,fastapi_14463,1,2,1,772,fastapi,0,16,1,0,1,1,0,0,0,0,104.5,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14306,0,121,2,314,fastapi,0,36,14,0,1,1,0,0,2,0,195.3,1,1,0,0,1,0,1,0,0,0,"5 patched all the fix's files, tests still fail",41+
+cpub,rich_4076,0,3,1,4,rich,0,30,13,0,0,1,2,0,0,0,193.7,0,0,0,1,0,0,1,0,0,0,3 patched only other files,1-5
+cpub,fastapi_11194,1,3,1,101,fastapi,0,30,22,0,1,1,0,0,0,0,242.7,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14873,1,11,1,58,fastapi,0,27,19,0,1,2,0,0,0,0,222.6,1,1,0,0,1,0,1,0,0,0,1 solved,6-15
+cpub,fastapi_13537,1,2,1,273,fastapi,0,14,8,0,1,0,2,0,0,0,115.0,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_3472,0,3,1,8,rich,0,30,22,0,0,1,0,0,1,0,188.7,0,0,0,1,0,0,1,0,0,0,3 patched only other files,1-5
+cpub,rich_3480,1,2,1,7,rich,0,27,3,0,1,1,0,1,0,0,233.8,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3535,0,7,2,31,rich,0,17,15,0,1,1,1,0,0,0,205.6,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,6-15
+cpub,rich_3518,1,1,1,107,rich,0,17,8,0,1,1,0,0,0,0,90.8,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14986,0,25,2,166,fastapi,0,27,13,0,1,1,0,0,2,0,205.3,1,1,0,0,1,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,fastapi_15280,0,71,2,10,fastapi,0,26,27,0,1,1,0,0,0,1,481.7,0,0,1,0,1,0,1,0,0,0,2 no patch,41+
+cpub,fastapi_14616,0,10,1,164,fastapi,0,30,9,0,1,1,0,3,1,0,225.0,0,0,0,0,1,0,1,0,0,0,3 patched only other files,6-15
+cpub,rich_3944,0,1,1,4,rich,0,18,15,0,0,2,1,0,0,0,187.4,0,0,0,1,0,0,1,0,0,0,3 patched only other files,1-5
+cpub,fastapi_14487,0,5,1,34,fastapi,0,27,26,0,1,1,0,0,0,0,125.6,1,1,0,0,1,0,1,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpub,fastapi_15661,0,216,1,172,fastapi,0,27,14,0,0,2,0,0,0,0,290.2,0,0,0,0,1,0,1,0,0,0,3 patched only other files,41+
+cpub,fastapi_14301,1,4,1,83,fastapi,0,30,12,0,1,1,0,0,0,0,209.4,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_3905,1,4,1,272,rich,0,18,5,0,1,0,0,0,0,0,63.7,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3777,0,12,2,54,rich,0,29,26,0,1,1,0,0,0,0,133.1,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,6-15
+cpub,rich_3935,0,13,1,6,rich,0,30,2,0,0,1,0,0,0,0,248.7,0,0,0,1,0,0,1,0,0,0,3 patched only other files,6-15
+cpub,fastapi_9753,1,5,1,91,fastapi,0,20,8,0,1,1,1,0,0,0,146.1,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_3772,0,29,1,7,rich,0,29,13,0,1,2,0,0,1,0,288.0,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,rich_3882,1,1,1,107,rich,0,26,7,0,1,0,0,0,0,0,90.9,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14258,0,4,1,50,fastapi,0,31,9,0,1,1,0,0,0,0,272.2,1,1,0,0,1,0,1,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpub,fastapi_14786,1,1,1,259,fastapi,0,7,2,0,1,0,0,0,0,0,32.1,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_2943,1,1,1,81,rich,0,23,17,0,1,0,0,0,0,0,80.7,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3105,0,1,1,81,rich,0,29,30,0,0,2,0,0,0,0,136.6,0,0,1,1,0,0,1,0,0,0,2 no patch,1-5
+cpub,fastapi_15800,0,649,8,197,fastapi,0,29,27,0,1,1,0,0,0,0,152.4,0,1,0,0,1,0,1,0,0,0,4 patched some of the fix's files,41+
+cpub,rich_3061,0,67,1,50,rich,0,30,21,0,1,1,0,0,0,0,227.7,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",41+
+cpub,rich_3718,1,3,1,125,rich,0,16,3,0,1,0,0,0,0,0,98.0,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_4079,0,4,1,5,rich,0,14,10,0,0,1,0,0,0,0,234.1,0,0,0,1,0,0,1,0,0,0,3 patched only other files,1-5
+cpub,fastapi_15589,1,4,1,206,fastapi,0,33,19,0,1,2,0,0,0,0,404.2,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_15588,0,18,1,323,fastapi,0,19,2,0,1,1,1,0,7,0,179.6,1,1,0,0,1,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,rich_3067,1,1,1,100,rich,0,12,7,0,1,0,0,4,0,0,51.9,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14458,1,6,1,78,fastapi,0,25,5,0,1,0,0,0,1,0,165.3,1,1,0,0,1,0,1,0,0,0,1 solved,6-15
+cpub,rich_3782,0,24,1,4,rich,0,15,12,0,1,1,0,2,0,0,290.4,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,fastapi_13920,0,4,1,26,fastapi,0,36,17,0,0,2,0,3,0,0,475.4,0,0,0,0,1,0,1,0,0,0,3 patched only other files,1-5
+cpub,fastapi_5077,1,4,1,344,fastapi,0,27,5,0,1,1,0,1,0,0,218.9,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14851,1,153,1,64,fastapi,0,30,31,0,1,1,0,0,1,0,109.5,0,0,1,0,1,0,1,0,0,0,1 solved,41+
+cpub,rich_4077,1,3,1,4,rich,0,27,4,0,1,0,0,10,0,0,143.7,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3471,0,1,1,6,rich,0,23,13,0,1,1,0,0,0,0,204.2,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpub,fastapi_9425,1,2,1,39,fastapi,0,23,12,0,1,1,0,0,0,0,96.8,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_3063,0,3,1,6,rich,0,14,7,0,1,1,0,3,0,1,481.0,0,0,0,1,0,0,1,0,0,0,3 patched only other files,1-5
+cpub,rich_3052,0,29,1,126,rich,0,11,4,0,1,0,0,0,0,0,97.1,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,fastapi_14077,1,5,3,79,fastapi,0,20,2,0,1,0,1,0,0,0,63.5,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14372,1,4,2,184,fastapi,0,15,10,0,1,0,0,0,0,0,102.3,0,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14419,1,42,2,81,fastapi,0,28,21,0,1,2,0,0,0,0,258.5,0,1,0,0,1,0,1,0,0,0,1 solved,41+
+cpub,rich_3043,1,1,1,50,rich,0,24,15,0,1,3,2,0,2,0,317.9,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3006,1,1,1,112,rich,0,19,6,0,1,0,0,0,0,0,76.6,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3521,0,16,1,4,rich,0,30,28,0,1,3,0,1,3,0,467.9,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,rich_3942,0,43,2,8,rich,0,21,19,0,1,2,1,0,0,0,194.3,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,41+
+cpub,requests_6644,1,3,1,48,requests,0,27,7,0,1,0,0,0,0,0,106.8,0,0,0,0,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3938,0,40,2,8,rich,0,31,32,0,1,2,0,0,1,0,280.2,0,0,1,1,0,0,1,0,0,0,2 no patch,16-40
+cpub,fastapi_14794,1,3,1,101,fastapi,0,14,7,0,1,1,2,0,2,0,106.6,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_9555,1,14,1,359,fastapi,0,15,6,0,1,1,0,0,0,0,114.7,1,1,0,0,1,0,1,0,0,0,1 solved,6-15
+cpub,rich_4075,0,12,1,12,rich,0,30,31,0,1,1,0,0,1,0,149.8,0,0,1,1,0,0,1,0,0,0,2 no patch,6-15
+cpub,fastapi_5624,1,3,1,9,fastapi,0,24,13,0,1,2,0,0,0,0,267.6,1,1,0,0,1,0,1,0,0,0,1 solved,1-5
+cpub,rich_3278,1,1,1,165,rich,0,17,3,0,1,1,0,0,0,0,210.3,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_2725,1,5,1,212,rich,0,26,6,0,1,2,0,0,0,0,255.6,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,fastapi_14479,0,1,1,226,fastapi,0,13,4,0,1,0,0,0,0,0,65.2,1,1,0,0,1,0,1,0,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpub,rich_3470,0,1,1,6,rich,0,31,13,0,1,1,0,0,2,0,200.2,0,0,0,1,0,0,1,0,0,0,3 patched only other files,1-5
+cpub,rich_3468,0,36,1,15,rich,0,28,17,0,1,1,0,0,0,0,205.5,1,1,0,1,0,0,1,0,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpub,rich_3675,0,28,2,12,rich,0,24,19,0,1,1,0,0,0,0,221.2,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,16-40
+cpub,rich_3894,1,4,1,306,rich,0,15,1,0,1,0,0,0,0,0,94.7,1,1,0,1,0,0,1,0,0,0,1 solved,1-5
+cpub,rich_3676,0,12,2,5,rich,0,27,17,0,1,1,0,0,0,0,127.2,0,1,0,1,0,0,1,0,0,0,4 patched some of the fix's files,6-15
+cpub,rich_3506,1,15,1,9,rich,0,22,3,0,1,1,0,0,0,0,287.9,1,1,0,1,0,0,1,0,0,0,1 solved,6-15
+cpubtests,fastapi_14492,1,1,1,26,fastapi,0,26,11,0,1,1,1,0,0,0,102.1,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3934,0,17,2,4,rich,0,30,4,0,1,2,0,0,0,0,357.9,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,16-40
+cpubtests,fastapi_14448,0,82,2,192,fastapi,0,26,21,0,1,2,0,0,0,0,250.4,0,1,0,0,1,0,0,1,0,0,4 patched some of the fix's files,41+
+cpubtests,rich_3930,0,12170,26,197,rich,0,26,15,0,1,2,1,0,1,0,229.1,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,
+cpubtests,rich_3454,1,1,1,136,rich,0,12,4,0,1,1,2,0,0,0,77.7,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3953,0,16,1,9,rich,0,22,9,0,1,2,0,0,1,0,370.3,1,1,0,1,0,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,rich_4006,0,33,1,9,rich,0,11,3,0,1,1,0,0,0,1,481.1,0,0,0,1,0,0,0,1,0,0,3 patched only other files,16-40
+cpubtests,rich_3180,0,89,2,189,rich,0,11,6,0,1,2,0,0,0,0,299.6,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,41+
+cpubtests,fastapi_14463,1,2,1,772,fastapi,0,10,1,0,1,0,0,0,0,0,73.6,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14306,0,121,2,314,fastapi,0,29,28,0,1,1,0,0,0,0,146.0,0,1,0,0,1,0,0,1,0,0,4 patched some of the fix's files,41+
+cpubtests,rich_4076,0,3,1,4,rich,0,30,22,0,0,2,0,0,0,0,266.4,0,0,0,1,0,0,0,1,0,0,3 patched only other files,1-5
+cpubtests,fastapi_11194,1,3,1,101,fastapi,0,14,5,0,1,1,1,0,0,0,131.8,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14873,1,11,1,58,fastapi,0,29,22,0,1,2,2,0,0,0,161.1,1,1,0,0,1,0,0,1,0,0,1 solved,6-15
+cpubtests,fastapi_13537,1,2,1,273,fastapi,0,18,6,0,1,1,2,0,0,0,144.9,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3472,0,3,1,8,rich,0,29,30,0,1,1,0,0,0,0,102.7,0,0,1,1,0,0,0,1,0,0,2 no patch,1-5
+cpubtests,rich_3480,1,2,1,7,rich,0,25,5,0,1,0,0,0,0,0,239.1,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3535,0,7,2,31,rich,0,23,7,0,1,1,1,1,2,0,209.5,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,6-15
+cpubtests,rich_3518,1,1,1,107,rich,0,21,12,0,1,1,0,0,0,0,71.6,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14986,0,25,2,166,fastapi,0,26,13,0,1,1,2,0,2,0,140.2,1,1,0,0,1,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,fastapi_15280,0,71,2,10,fastapi,0,29,19,0,1,1,0,0,0,0,296.9,0,1,0,0,1,0,0,1,0,0,4 patched some of the fix's files,41+
+cpubtests,fastapi_14616,0,10,1,164,fastapi,0,30,11,0,1,1,0,0,1,0,251.7,0,0,0,0,1,0,0,1,0,0,3 patched only other files,6-15
+cpubtests,rich_3944,0,1,1,4,rich,0,26,22,0,0,3,1,0,0,0,197.7,0,0,0,1,0,0,0,1,0,0,3 patched only other files,1-5
+cpubtests,fastapi_14487,0,5,1,34,fastapi,0,28,25,0,1,1,0,0,0,0,173.3,1,1,0,0,1,0,0,1,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpubtests,fastapi_15661,0,216,1,172,fastapi,0,23,10,0,0,2,0,0,0,0,252.3,0,0,0,0,1,0,0,1,0,0,3 patched only other files,41+
+cpubtests,fastapi_14301,1,4,1,83,fastapi,0,31,6,0,1,2,0,0,0,0,196.1,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3905,1,4,1,272,rich,0,24,12,0,1,0,1,0,0,0,85.5,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3777,0,12,2,54,rich,0,29,23,0,1,2,0,0,0,0,149.6,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,6-15
+cpubtests,rich_3935,0,13,1,6,rich,0,30,6,0,0,2,0,0,1,0,235.9,0,0,0,1,0,0,0,1,0,0,3 patched only other files,6-15
+cpubtests,fastapi_9753,0,5,1,91,fastapi,0,31,7,0,0,1,0,0,1,0,201.9,0,0,0,0,1,0,0,1,0,0,3 patched only other files,1-5
+cpubtests,rich_3772,0,29,1,7,rich,0,14,7,0,1,2,0,0,0,0,311.7,1,1,0,1,0,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,rich_3882,1,1,1,107,rich,0,27,19,0,1,0,0,6,0,0,114.4,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14258,0,4,1,50,fastapi,0,14,5,0,1,0,1,0,0,0,54.4,1,1,0,0,1,0,0,1,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpubtests,fastapi_14786,1,1,1,259,fastapi,0,9,2,0,1,0,1,0,0,0,43.5,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_2943,1,1,1,81,rich,0,18,15,0,1,0,1,2,0,0,76.6,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3105,0,1,1,81,rich,0,26,27,0,0,3,0,0,0,0,234.2,0,0,1,1,0,0,0,1,0,0,2 no patch,1-5
+cpubtests,fastapi_15800,0,649,8,197,fastapi,0,31,32,0,1,2,0,0,1,0,221.8,0,0,1,0,1,0,0,1,0,0,2 no patch,41+
+cpubtests,rich_3061,0,67,1,50,rich,0,30,31,0,1,1,0,0,1,0,155.2,0,0,1,1,0,0,0,1,0,0,2 no patch,41+
+cpubtests,rich_3718,1,3,1,125,rich,0,22,9,0,1,1,1,0,0,0,158.9,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_4079,0,4,1,5,rich,0,31,32,0,1,2,0,0,1,0,433.6,0,0,1,1,0,0,0,1,0,0,2 no patch,1-5
+cpubtests,fastapi_15589,1,4,1,206,fastapi,0,22,7,0,1,1,2,0,0,0,258.2,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_15588,0,18,1,323,fastapi,0,18,2,0,1,1,1,1,3,0,170.6,1,1,0,0,1,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,rich_3067,1,1,1,100,rich,0,17,6,0,1,0,1,5,0,0,53.4,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14458,1,6,1,78,fastapi,0,31,4,0,1,2,2,1,1,0,363.7,1,1,0,0,1,0,0,1,0,0,1 solved,6-15
+cpubtests,rich_3782,0,24,1,4,rich,0,28,9,0,1,3,2,1,0,0,277.1,1,1,0,1,0,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,fastapi_13920,0,4,1,26,fastapi,0,30,10,0,0,2,0,7,1,0,391.6,0,0,0,0,1,0,0,1,0,0,3 patched only other files,1-5
+cpubtests,fastapi_5077,1,4,1,344,fastapi,0,12,6,0,1,1,0,0,0,0,150.5,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14851,1,153,1,64,fastapi,0,30,31,0,1,1,0,0,1,0,139.9,0,0,1,0,1,0,0,1,0,0,1 solved,41+
+cpubtests,rich_4077,1,3,1,4,rich,0,14,6,0,1,1,0,0,0,0,155.4,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3471,0,1,1,6,rich,0,22,11,0,1,1,0,0,0,0,190.3,1,1,0,1,0,0,0,1,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpubtests,fastapi_9425,1,2,1,39,fastapi,0,27,12,0,1,1,3,0,0,0,164.3,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3063,1,3,1,6,rich,0,23,4,0,1,2,0,0,0,1,481.1,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3052,0,29,1,126,rich,0,14,4,0,1,0,1,0,0,0,117.5,1,1,0,1,0,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,fastapi_14077,1,5,3,79,fastapi,0,25,3,0,1,0,4,0,0,0,99.8,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14372,1,4,2,184,fastapi,0,23,13,0,1,1,0,0,0,0,121.7,0,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14419,1,42,2,81,fastapi,0,25,19,0,1,2,1,0,0,0,259.2,0,1,0,0,1,0,0,1,0,0,1 solved,41+
+cpubtests,rich_3043,1,1,1,50,rich,0,14,4,0,1,1,1,0,0,0,193.5,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3006,1,1,1,112,rich,0,20,6,0,1,0,1,0,0,0,98.6,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3521,0,16,1,4,rich,0,18,16,0,1,2,1,0,0,1,481.2,0,0,1,1,0,0,0,1,0,0,2 no patch,16-40
+cpubtests,rich_3942,0,43,2,8,rich,0,29,28,0,1,4,0,0,0,0,359.9,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,41+
+cpubtests,requests_6644,1,3,1,48,requests,0,24,14,0,1,1,0,1,0,0,146.8,0,0,0,0,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3938,0,40,2,8,rich,0,28,6,0,1,1,0,0,0,0,280.6,0,0,0,1,0,0,0,1,0,0,3 patched only other files,16-40
+cpubtests,fastapi_14794,1,3,1,101,fastapi,0,14,5,0,1,0,1,0,0,0,94.5,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_9555,1,14,1,359,fastapi,0,19,8,0,1,2,0,0,0,0,163.3,1,1,0,0,1,0,0,1,0,0,1 solved,6-15
+cpubtests,rich_4075,0,12,1,12,rich,0,31,15,0,1,1,0,0,1,0,213.7,0,0,1,1,0,0,0,1,0,0,2 no patch,6-15
+cpubtests,fastapi_5624,1,3,1,9,fastapi,0,28,15,0,1,2,0,1,0,0,210.4,1,1,0,0,1,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3278,1,1,1,165,rich,0,29,3,0,1,2,0,8,0,0,350.3,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_2725,1,5,1,212,rich,0,30,8,0,1,2,1,0,1,0,240.4,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,fastapi_14479,0,1,1,226,fastapi,0,16,7,0,1,0,0,0,0,0,77.0,1,1,0,0,1,0,0,1,0,0,"5 patched all the fix's files, tests still fail",1-5
+cpubtests,rich_3470,0,1,1,6,rich,0,31,32,0,1,1,1,0,1,0,155.1,0,0,1,1,0,0,0,1,0,0,2 no patch,1-5
+cpubtests,rich_3468,0,36,1,15,rich,0,23,10,0,1,1,1,1,0,0,210.4,1,1,0,1,0,0,0,1,0,0,"5 patched all the fix's files, tests still fail",16-40
+cpubtests,rich_3675,0,28,2,12,rich,0,27,20,0,1,1,0,0,0,0,224.0,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,16-40
+cpubtests,rich_3894,1,4,1,306,rich,0,14,5,0,1,0,1,0,0,0,63.6,1,1,0,1,0,0,0,1,0,0,1 solved,1-5
+cpubtests,rich_3676,0,12,2,5,rich,0,29,14,0,1,1,0,0,2,0,133.1,0,1,0,1,0,0,0,1,0,0,4 patched some of the fix's files,6-15
+cpubtests,rich_3506,1,15,1,9,rich,0,12,7,0,1,2,2,0,0,0,358.8,1,1,0,1,0,0,0,1,0,0,1 solved,6-15
+cpubbig,rich_3938,0,40,2,8,rich,0,30,14,0,1,1,0,0,1,0,195.3,0,0,0,1,0,0,0,0,1,0,3 patched only other files,16-40
+cpubbig,fastapi_14794,1,3,1,101,fastapi,0,15,9,0,1,1,0,0,0,0,131.3,1,1,0,0,1,0,0,0,1,0,1 solved,1-5
+cpubbig,fastapi_9753,1,5,1,91,fastapi,0,30,15,0,1,1,0,1,1,0,238.8,1,1,0,0,1,0,0,0,1,0,1 solved,1-5
+cpubbig,rich_3772,0,29,1,7,rich,0,26,7,0,1,2,0,1,0,0,368.1,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",16-40
+cpubbig,fastapi_9555,1,14,1,359,fastapi,0,14,7,0,1,1,0,0,0,0,151.0,1,1,0,0,1,0,0,0,1,0,1 solved,6-15
+cpubbig,rich_3934,0,17,2,4,rich,0,30,3,0,1,1,0,0,1,0,237.3,0,0,0,1,0,0,0,0,1,0,3 patched only other files,16-40
+cpubbig,fastapi_14448,0,82,2,192,fastapi,0,15,7,0,1,1,0,0,0,0,249.5,0,1,0,0,1,0,0,0,1,0,4 patched some of the fix's files,41+
+cpubbig,fastapi_14786,1,1,1,259,fastapi,0,8,2,0,1,0,1,0,0,0,35.0,1,1,0,0,1,0,0,0,1,0,1 solved,1-5
+cpubbig,rich_3930,0,12170,26,197,rich,0,30,27,0,1,2,0,2,0,0,254.9,0,1,0,1,0,0,0,0,1,0,4 patched some of the fix's files,
+cpubbig,rich_2943,1,1,1,81,rich,0,21,15,0,1,0,1,0,0,0,72.3,1,1,0,1,0,0,0,0,1,0,1 solved,1-5
+cpubbig,rich_3105,0,1,1,81,rich,0,30,31,0,0,4,0,0,1,0,200.4,0,0,1,1,0,0,0,0,1,0,2 no patch,1-5
+cpubbig,fastapi_15800,0,649,8,197,fastapi,0,31,32,0,1,3,0,0,1,0,420.1,0,0,1,0,1,0,0,0,1,0,2 no patch,41+
+cpubbig,rich_3052,0,29,1,126,rich,0,11,3,0,1,1,0,0,0,0,177.2,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",16-40
+cpubbig,rich_3278,0,1,1,165,rich,0,10,5,0,1,1,0,0,1,0,212.1,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",1-5
+cpubbig,rich_3953,0,16,1,9,rich,0,21,6,0,1,2,2,1,0,0,328.0,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",16-40
+cpubbig,fastapi_14077,1,5,3,79,fastapi,0,20,7,0,1,0,1,0,0,0,71.2,1,1,0,0,1,0,0,0,1,0,1 solved,1-5
+cpubbig,rich_4006,0,33,1,9,rich,0,14,6,0,1,1,1,0,0,0,400.8,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",16-40
+cpubbig,fastapi_14479,0,1,1,226,fastapi,0,20,4,0,1,0,1,0,0,0,108.1,1,1,0,0,1,0,0,0,1,0,"5 patched all the fix's files, tests still fail",1-5
+cpubbig,rich_3180,0,89,2,189,rich,0,15,7,0,1,2,0,2,0,0,424.1,0,1,0,1,0,0,0,0,1,0,4 patched some of the fix's files,41+
+cpubbig,rich_3061,0,67,1,50,rich,0,22,16,0,1,1,0,0,0,0,185.2,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",41+
+cpubbig,fastapi_14419,1,42,2,81,fastapi,0,30,20,0,1,2,0,0,1,0,346.1,1,1,0,0,1,0,0,0,1,0,1 solved,41+
+cpubbig,fastapi_14463,1,2,1,772,fastapi,0,14,1,0,1,0,0,0,0,0,67.9,1,1,0,0,1,0,0,0,1,0,1 solved,1-5
+cpubbig,rich_3718,1,3,1,125,rich,0,15,3,0,1,0,0,0,0,0,88.0,1,1,0,1,0,0,0,0,1,0,1 solved,1-5
+cpubbig,fastapi_14306,0,121,2,314,fastapi,0,30,9,0,1,1,0,0,0,0,266.5,0,1,0,0,1,0,0,0,1,0,4 patched some of the fix's files,41+
+cpubbig,fastapi_15588,0,18,1,323,fastapi,0,8,3,0,1,0,0,0,0,0,75.9,1,1,0,0,1,0,0,0,1,0,"5 patched all the fix's files, tests still fail",16-40
+cpubbig,rich_3521,1,16,1,4,rich,0,15,9,0,1,1,0,0,0,0,278.4,1,1,0,1,0,0,0,0,1,0,1 solved,16-40
+cpubbig,fastapi_13537,1,2,1,273,fastapi,0,9,5,0,1,0,0,0,0,0,120.4,1,1,0,0,1,0,0,0,1,0,1 solved,1-5
+cpubbig,rich_3942,0,43,2,8,rich,0,30,31,0,1,3,0,0,1,0,198.1,0,0,1,1,0,0,0,0,1,0,2 no patch,41+
+cpubbig,fastapi_14986,0,25,2,166,fastapi,0,30,31,0,1,1,0,0,3,0,161.6,0,0,1,0,1,0,0,0,1,0,2 no patch,16-40
+cpubbig,fastapi_15280,0,71,2,10,fastapi,0,28,25,0,1,2,0,0,0,0,298.7,0,0,0,0,1,0,0,0,1,0,3 patched only other files,41+
+cpubbig,rich_3468,0,36,1,15,rich,0,14,7,0,1,2,0,1,0,0,290.4,1,1,0,1,0,0,0,0,1,0,"5 patched all the fix's files, tests still fail",16-40
+cpubbig,rich_3782,0,24,1,4,rich,0,30,8,0,1,2,0,0,1,0,418.3,0,0,0,1,0,0,0,0,1,0,3 patched only other files,16-40
+cpubbig,fastapi_14616,1,10,1,164,fastapi,0,29,10,0,1,1,0,0,1,0,236.7,1,1,0,0,1,0,0,0,1,0,1 solved,6-15
+cpubbig,fastapi_14851,1,153,1,64,fastapi,0,31,32,0,1,1,0,0,1,0,223.4,0,0,1,0,1,0,0,0,1,0,1 solved,41+
+cpubbig,rich_3675,0,28,2,12,rich,0,21,15,0,1,0,0,0,0,0,92.8,0,1,0,1,0,0,0,0,1,0,4 patched some of the fix's files,16-40
+cpubbig,rich_3905,1,4,1,272,rich,0,13,5,0,1,0,0,0,0,0,59.6,1,1,0,1,0,0,0,0,1,0,1 solved,1-5
+31B-e8-fix,fastapi_14492,1,1,1,26,fastapi,0,19,13,0,1,1,1,0,0,0,99.0,1,1,0,0,1,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3934,0,17,2,4,rich,0,12,13,0,1,0,0,2,0,1,82.2,0,0,1,1,0,0,0,0,0,1,2 no patch,16-40
+31B-e8-fix,fastapi_14448,0,82,2,192,fastapi,0,36,22,0,1,3,0,11,1,0,444.9,0,1,0,0,1,0,0,0,0,1,4 patched some of the fix's files,41+
+31B-e8-fix,rich_3930,0,12170,26,197,rich,0,37,14,0,1,3,2,1,4,0,415.1,0,1,0,1,0,0,0,0,0,1,4 patched some of the fix's files,
+31B-e8-fix,rich_3454,1,1,1,136,rich,0,17,5,0,1,1,1,3,0,0,104.8,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3953,0,16,1,9,rich,0,26,16,0,1,3,2,8,0,0,381.0,1,1,0,1,0,0,0,0,0,1,"5 patched all the fix's files, tests still fail",16-40
+31B-e8-fix,rich_4006,0,33,1,9,rich,0,17,18,0,1,1,1,5,0,0,480.3,1,1,0,1,0,0,0,0,0,1,"5 patched all the fix's files, tests still fail",16-40
+31B-e8-fix,rich_3180,0,89,2,189,rich,0,20,21,0,1,2,0,2,0,1,481.1,0,0,1,1,0,0,0,0,0,1,2 no patch,41+
+31B-e8-fix,fastapi_14463,1,2,1,772,fastapi,0,39,8,1,1,4,0,4,0,0,436.9,1,1,0,0,1,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,fastapi_14306,0,121,2,314,fastapi,0,38,31,0,1,2,0,0,0,0,208.0,0,1,0,0,1,0,0,0,0,1,4 patched some of the fix's files,41+
+31B-e8-fix,rich_4076,0,3,1,4,rich,0,39,40,0,0,2,0,7,1,0,230.5,0,0,1,1,0,0,0,0,0,1,2 no patch,1-5
+31B-e8-fix,fastapi_11194,1,3,1,101,fastapi,0,33,23,1,1,3,4,3,0,0,298.7,1,1,0,0,1,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,fastapi_14873,1,11,1,58,fastapi,0,45,14,0,1,1,3,3,0,0,196.3,1,1,0,0,1,0,0,0,0,1,1 solved,6-15
+31B-e8-fix,fastapi_13537,1,2,1,273,fastapi,0,30,6,0,1,2,0,4,0,0,286.3,1,1,0,0,1,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3472,0,3,1,8,rich,0,39,35,0,1,3,0,2,1,1,481.3,0,0,0,1,0,0,0,0,0,1,3 patched only other files,1-5
+31B-e8-fix,rich_3480,1,2,1,7,rich,0,32,26,1,1,1,1,9,0,0,406.5,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3535,0,7,2,31,rich,0,23,17,0,1,2,1,3,0,0,211.0,0,1,0,1,0,0,0,0,0,1,4 patched some of the fix's files,6-15
+31B-e8-fix,rich_3518,1,1,1,107,rich,0,19,8,0,1,1,3,3,0,0,84.0,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,fastapi_14986,0,25,2,166,fastapi,0,36,13,0,1,2,0,0,0,0,355.3,1,1,0,0,1,0,0,0,0,1,"5 patched all the fix's files, tests still fail",16-40
+31B-e8-fix,fastapi_15280,0,71,2,10,fastapi,0,39,40,0,1,2,0,1,1,0,170.2,0,0,1,0,1,0,0,0,0,1,2 no patch,41+
+31B-e8-fix,fastapi_14616,1,10,1,164,fastapi,0,34,13,1,1,2,2,0,0,0,279.1,1,1,0,0,1,0,0,0,0,1,1 solved,6-15
+31B-e8-fix,rich_3944,0,1,1,4,rich,0,30,15,0,0,5,1,0,1,0,410.7,0,0,0,1,0,0,0,0,0,1,3 patched only other files,1-5
+31B-e8-fix,fastapi_14487,0,5,1,34,fastapi,0,37,30,0,1,2,0,0,0,0,181.5,1,1,0,0,1,0,0,0,0,1,"5 patched all the fix's files, tests still fail",1-5
+31B-e8-fix,fastapi_15661,0,216,1,172,fastapi,0,36,37,0,0,2,0,0,0,0,222.8,0,0,0,0,1,0,0,0,0,1,3 patched only other files,41+
+31B-e8-fix,fastapi_14301,1,4,1,83,fastapi,0,17,9,0,1,0,1,2,0,0,79.3,1,1,0,0,1,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3905,1,4,1,272,rich,0,18,11,0,1,0,1,7,0,0,83.8,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3777,0,12,2,54,rich,0,37,25,0,1,3,1,0,1,0,339.2,0,1,0,1,0,0,0,0,0,1,4 patched some of the fix's files,6-15
+31B-e8-fix,rich_3935,0,13,1,6,rich,0,38,30,0,0,2,0,7,1,0,341.8,0,0,0,1,0,0,0,0,0,1,3 patched only other files,6-15
+31B-e8-fix,rich_3772,0,29,1,7,rich,0,31,32,0,1,3,0,4,0,1,481.1,0,0,1,1,0,0,0,0,0,1,2 no patch,16-40
+31B-e8-fix,rich_2943,1,1,1,81,rich,0,20,15,0,1,0,1,2,0,0,70.6,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3105,0,1,1,81,rich,0,36,29,0,0,6,0,2,0,0,461.7,0,0,0,1,0,0,0,0,0,1,3 patched only other files,1-5
+31B-e8-fix,fastapi_15800,0,649,8,197,fastapi,0,37,19,0,1,2,0,0,0,0,300.8,0,1,0,0,1,0,0,0,0,1,4 patched some of the fix's files,41+
+31B-e8-fix,rich_3061,0,67,1,50,rich,0,37,35,0,1,1,0,4,0,0,201.9,1,1,0,1,0,0,0,0,0,1,"5 patched all the fix's files, tests still fail",41+
+31B-e8-fix,rich_4079,0,4,1,5,rich,0,37,38,0,1,3,0,10,0,0,439.0,0,0,1,1,0,0,0,0,0,1,2 no patch,1-5
+31B-e8-fix,rich_3782,0,24,1,4,rich,0,40,41,0,1,4,0,3,1,0,426.0,0,0,1,1,0,0,0,0,0,1,2 no patch,16-40
+31B-e8-fix,fastapi_13920,0,4,1,26,fastapi,0,31,11,1,0,2,0,9,0,0,306.8,0,0,0,0,1,0,0,0,0,1,3 patched only other files,1-5
+31B-e8-fix,fastapi_5077,1,4,1,344,fastapi,0,29,13,0,1,2,0,5,0,0,270.1,1,1,0,0,1,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_4077,1,3,1,4,rich,0,32,10,0,1,1,1,13,0,0,189.7,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3278,1,1,1,165,rich,0,80,81,0,1,2,1,7,0,1,362.2,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_2725,1,5,1,212,rich,0,28,16,1,1,1,1,0,0,0,149.7,1,1,0,1,0,0,0,0,0,1,1 solved,1-5
+31B-e8-fix,rich_3676,1,12,2,5,rich,0,28,18,0,1,1,0,3,0,0,140.1,0,1,0,1,0,0,0,0,0,1,1 solved,6-15
+31B-e8-fix,rich_3506,1,15,1,9,rich,0,17,13,1,1,2,1,3,0,0,277.9,1,1,0,1,0,0,0,0,0,1,1 solved,6-15

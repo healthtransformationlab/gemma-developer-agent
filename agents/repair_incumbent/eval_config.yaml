@@ -1,0 +1,7 @@
+# Their kept draw: 60-second commands, 28 paid calls, 8 minutes, 80 turns.
+# The later try that only raised the call cap from 28 to 40 is still unscored, so it is not here.
+evaluation:
+  timeout_seconds: 60
+  max_tool_calls: 28
+  max_time_minutes: 8
+  max_turns: 80

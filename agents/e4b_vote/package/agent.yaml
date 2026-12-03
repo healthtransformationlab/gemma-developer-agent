@@ -1,0 +1,12 @@
+name: e4b_vote
+agent_class: SequentialAgent
+description: Three short, independent attempts at the issue, then the change most of them agree on.
+sub_agents:
+  - config_path: sub_agents/starter_1.yaml
+  - config_path: sub_agents/solver_1.yaml
+  - config_path: sub_agents/starter_2.yaml
+  - config_path: sub_agents/solver_2.yaml
+  - config_path: sub_agents/starter_3.yaml
+  - config_path: sub_agents/solver_3.yaml
+  - config_path: sub_agents/voter.yaml
+  - config_path: sub_agents/submitter.yaml

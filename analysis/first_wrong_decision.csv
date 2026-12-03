@@ -1,0 +1,217 @@
+run_label,instance_id,category_code,evidence_text,is_passable
+devset-c31be8fix-c1,fastapi_12942,edit_too_late,no library change; first edit tried at call 35 of 36 (call_cap); first saw a line the fix changes at call 19,False
+devset-c31be8fix-c1,fastapi_14306,kept_searching_after_right_function,"first saw a line the fix changes at call 3, first edit at call 31 of 36 (call_cap); patch reaches 6 of 10 fix function(s)",True
+devset-c31be8fix-c1,fastapi_14371,incomplete_multi_place_patch,patch reaches 1 of 11 fix functions (fastapi/_compat/v2.py::ModelField;fastapi/_compat/v2.py::get_schema_from_model_field;fastapi/dependencies/utils.py::_get_multidict_value;fastapi/dependencies/utils.py::request_params_to_args and 7 more),False
+devset-c31be8fix-c1,fastapi_14448,incomplete_multi_place_patch,patch reaches 4 of 6 fix functions (fastapi/dependencies/models.py::<module>;fastapi/dependencies/models.py::Dependant._unwrapped_call;fastapi/dependencies/models.py::Dependant.is_gen_callable;fastapi/dependencies/models.py::Dependant.is_async_gen_callable and 2 more),True
+devset-c31be8fix-c1,fastapi_14487,edit_too_late,first edit at call 30 of 36 (call_cap); first saw a line the fix changes at call 26; patch reaches 2 of 2 fix function(s),True
+devset-c31be8fix-c1,fastapi_14609,edit_failed_unrecovered,last edit to the fix file failed and was not redone (1 failed of 12); patch reaches 49 of 148,False
+devset-c31be8fix-c1,fastapi_14964,incomplete_multi_place_patch,patch reaches 2 of 3 fix functions (fastapi/responses.py::<module>;fastapi/responses.py::UJSONResponse;fastapi/responses.py::ORJSONResponse),False
+devset-c31be8fix-c1,fastapi_14986,incomplete_multi_place_patch,patch reaches 3 of 4 fix functions (fastapi/applications.py::FastAPI.setup;fastapi/applications.py::FastAPI.setup.openapi;fastapi/openapi/docs.py::<module>;fastapi/openapi/docs.py::get_swagger_ui_html),True
+devset-c31be8fix-c1,fastapi_15023,wrong_file,"patch changes 2 other file(s), none of docs_src/stream_data/tutorial002_py310.py; never read a fix file",False
+devset-c31be8fix-c1,fastapi_15280,right_file_wrong_function,"no library change; first read of a fix file at call 4 but never the lines the fix changes (call_cap, 36 calls)",True
+devset-c31be8fix-c1,fastapi_15661,wrong_file,"no library change; the fix creates scripts/prepare_release.py, which the run never created (ended_itself, 35 calls)",True
+devset-c31be8fix-c1,rich_3180,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 4, then 16 more calls without a lasting edit (time_cap, 20 calls)",True
+devset-c31be8fix-c1,rich_3472,wrong_file,"patch changes 1 other file(s), none of rich/pretty.py; first read of a fix file at call 15",True
+devset-c31be8fix-c1,rich_3535,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (rich/cells.py::<module>;rich/segment.py::Segment.split_cells),True
+devset-c31be8fix-c1,rich_3777,right_file_wrong_function,patch is in rich/console.py;rich/diagnose.py but none of the 2 function(s) the fix changes; never saw a line the fix changes,True
+devset-c31be8fix-c1,rich_3930,incomplete_multi_place_patch,patch reaches 5 of 31 fix functions (rich/__main__.py::<module>;rich/_cell_widths.py::<module>;rich/_unicode_data/__init__.py::<new file>;rich/_unicode_data/_versions.py::<new file> and 27 more),True
+devset-c31be8fix-c1,rich_3934,other,"no library change; first saw a line the fix changes at call 6, ended itself after 12 calls without editing",True
+devset-c31be8fix-c1,rich_3935,wrong_file,"patch changes 2 other file(s), none of rich/table.py; never read a fix file",True
+devset-c31be8fix-c1,rich_3944,wrong_file,"patch changes 2 other file(s), none of rich/cells.py; never read a fix file; find.py listed the fix file not at all",True
+devset-c31be8fix-c1,rich_3953,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (rich/cells.py::get_character_cell_size;rich/cells.py::_cell_len),True
+devset-c31be8fix-c1,rich_4006,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8fix-c1,rich_4076,wrong_file,"no library change; never read rich/ansi.py (call_cap, 36 calls); find.py listed the fix file not at all",True
+devset-c31be8fix-c2,fastapi_13920,wrong_file,"patch changes 1 other file(s), none of fastapi/dependencies/utils.py; never read a fix file",True
+devset-c31be8fix-c2,fastapi_14258,kept_searching_after_right_function,"first saw a line the fix changes at call 7, first edit at call 31 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",True
+devset-c31be8fix-c2,fastapi_14360,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,fastapi_14361,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,fastapi_14455,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,fastapi_14459,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 3, first edit tried at call 27 of 28 (time_cap)",False
+devset-c31be8fix-c2,fastapi_15588,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (fastapi/sse.py::_check_id_no_null;fastapi/sse.py::ServerSentEvent),True
+devset-c31be8fix-c2,fastapi_15589,right_file_wrong_function,"no library change; first read of a fix file at call 5 but never the lines the fix changes (call_cap, 36 calls)",True
+devset-c31be8fix-c2,fastapi_15800,edit_too_late,first edit at call 19 of 36 (call_cap); never saw a line the fix changes; patch reaches 2 of 13 fix function(s),True
+devset-c31be8fix-c2,requests_6592,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,requests_6629,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,requests_6757,wrong_file,"no library change; never read src/requests/compat.py;src/requests/utils.py (ended_itself, 31 calls); find.py listed the fix file at rank 7",False
+devset-c31be8fix-c2,requests_7205,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,requests_7309,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,requests_7315,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c2,rich_3061,kept_searching_after_right_function,"first saw a line the fix changes at call 7, first edit at call 35 of 36 (call_cap); patch reaches 1 of 10 fix function(s)",True
+devset-c31be8fix-c2,rich_3105,wrong_file,"patch changes 1 other file(s), none of rich/_export_format.py; never read a fix file",True
+devset-c31be8fix-c2,rich_3130,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 21 of 37 (call_cap); patch reaches 2 of 3 fix function(s)",False
+devset-c31be8fix-c2,rich_3772,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 6, then 25 more calls without a lasting edit (time_cap, 31 calls)",True
+devset-c31be8fix-c2,rich_3782,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 3, then 33 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8fix-c2,rich_4070,incomplete_multi_place_patch,patch reaches 5 of 21 fix functions (rich/_emoji_replace.py::_emoji_replace;rich/console.py::Console.render;rich/console.py::Console._collect_renderables;rich/console.py::Console._caller_frame_info and 17 more),False
+devset-c31be8fix-c2,rich_4079,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 5, then 31 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8fix-c3,fastapi_13786,edit_failed_unrecovered,last edit to the fix file failed and was not redone (4 failed of 10); patch reaches 7 of 28,False
+devset-c31be8fix-c3,fastapi_14099,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 4, then 32 more calls without a lasting edit (call_cap, 36 calls)",False
+devset-c31be8fix-c3,fastapi_14246,kept_searching_after_right_function,"first saw a line the fix changes at call 8, first edit at call 28 of 35 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8fix-c3,fastapi_14262,kept_searching_after_right_function,"first saw a line the fix changes at call 3, first edit at call 36 of 36 (call_cap); patch reaches 3 of 23 fix function(s)",False
+devset-c31be8fix-c3,fastapi_14266,edit_too_late,"no library change; first saw a line the fix changes at call 29 of 36 (call_cap), no lasting edit after it",False
+devset-c31be8fix-c3,fastapi_14297,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c3,fastapi_14303,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c3,fastapi_14356,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c3,fastapi_14419,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 4, then 25 more calls without a lasting edit (time_cap, 29 calls)",True
+devset-c31be8fix-c3,fastapi_14430,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c3,fastapi_14583,wrong_file,"patch changes 1 other file(s), none of fastapi/dependencies/utils.py;fastapi/routing.py; never read a fix file; find.py listed the fix file not at all",False
+devset-c31be8fix-c3,fastapi_14953,incomplete_multi_place_patch,patch reaches 1 of 4 fix functions (docs_src/json_base64_bytes/tutorial001_py310.py::<new file>;fastapi/_compat/v2.py::<module>;fastapi/datastructures.py::UploadFile.__get_pydantic_json_schema__;scripts/playwright/json_base64_bytes/image01.py::<new file>),False
+devset-c31be8fix-c3,fastapi_14962,incomplete_multi_place_patch,patch reaches 1 of 5 fix functions (docs_src/custom_response/tutorial010_py310.py::<module>;docs_src/custom_response/tutorial010_py310.py::read_items;fastapi/_compat/v2.py::ModelField;fastapi/routing.py::serialize_response and 1 more),False
+devset-c31be8fix-c3,fastapi_15030,right_file_wrong_function,patch is in docs_src/server_sent_events/tutorial001_py310.py;docs_src/server_sent_events/tutorial002_py310.py;docs_src/server_sent_events/tutorial003_py310.py;docs_src/server_sent_events/tutorial004_py310.py;docs_src/server_sent_events/tutorial005_py310.py;fastapi/openapi/utils.py;fastapi/responses.py;fastapi/routing.py;fastapi/sse.py but none of the 11 function(s) the fix changes; never saw a line the fix changes,False
+devset-c31be8fix-c3,fastapi_15745,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 34 of 36 (call_cap); patch reaches 3 of 21 fix function(s)",False
+devset-c31be8fix-c3,fastapi_15785,right_file_wrong_function,patch is in fastapi/openapi/utils.py;fastapi/routing.py but none of the 4 function(s) the fix changes; never saw a line the fix changes,False
+devset-c31be8fix-c3,requests_6589,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c3,requests_7433,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c3,requests_7505,incomplete_multi_place_patch,patch reaches 3 of 4 fix functions (src/requests/_types.py::<module>;src/requests/models.py::RequestEncodingMixin._encode_params;src/requests/models.py::RequestEncodingMixin._encode_files;src/requests/models.py::PreparedRequest.prepare_body),False
+devset-c31be8fix-c3,rich_3063,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 4, first edit tried at call 29 of 36 (time_cap)",True
+devset-c31be8fix-c3,rich_3064,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 5, then 7 more calls without a lasting edit (call_cap, 37 calls)",False
+devset-c31be8fix-c3,rich_3469,wrong_file,"patch changes 2 other file(s), none of rich/markdown.py; never read a fix file; find.py listed the fix file not at all",False
+devset-c31be8fix-c3,rich_3471,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8fix-c3,rich_3521,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 3, then 33 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8fix-c3,rich_3942,kept_searching_after_right_function,"first saw a line the fix changes at call 8, first edit at call 34 of 36 (call_cap); patch reaches 1 of 6 fix function(s)",True
+devset-c31be8fix-c4,fastapi_11355,right_file_wrong_function,patch is in fastapi/dependencies/utils.py but none of the 2 function(s) the fix changes; first saw a line the fix changes at call 10,False
+devset-c31be8fix-c4,fastapi_13207,kept_searching_after_right_function,"first saw a line the fix changes at call 14, first edit at call 34 of 36 (call_cap); patch reaches 2 of 2 fix function(s)",False
+devset-c31be8fix-c4,fastapi_13713,kept_searching_after_right_function,"first saw a line the fix changes at call 10, first edit at call 21 of 36 (call_cap); patch reaches 3 of 3 fix function(s)",False
+devset-c31be8fix-c4,fastapi_14186,right_file_wrong_function,patch is in fastapi/_compat/__init__.py;fastapi/_compat/main.py;fastapi/_compat/may_v1.py;fastapi/_compat/shared.py;fastapi/_compat/v1.py;fastapi/_compat/v2.py;fastapi/dependencies/utils.py;fastapi/encoders.py;fastapi/temp_pydantic_v1_params.py;fastapi/utils.py but none of the 32 function(s) the fix changes; first saw a line the fix changes at call 4,False
+devset-c31be8fix-c4,fastapi_14349,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c4,fastapi_14479,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8fix-c4,fastapi_14482,wrong_file,"patch changes 1 other file(s), none of fastapi/_compat/v2.py; first read of a fix file at call 10; find.py listed the fix file not at all",False
+devset-c31be8fix-c4,fastapi_14485,kept_searching_after_right_function,"first saw a line the fix changes at call 8, first edit at call 28 of 36 (call_cap); patch reaches 2 of 2 fix function(s)",False
+devset-c31be8fix-c4,fastapi_14512,right_file_wrong_function,"no library change; first read of a fix file at call 17 but never the lines the fix changes (call_cap, 36 calls)",False
+devset-c31be8fix-c4,fastapi_14605,incomplete_multi_place_patch,patch reaches 8 of 10 fix functions (fastapi/dependencies/utils.py::get_dependant;fastapi/exceptions.py::<module>;fastapi/exceptions.py::ResponseValidationError;fastapi/openapi/utils.py::generate_operation_id and 6 more),False
+devset-c31be8fix-c4,fastapi_14791,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c4,fastapi_14978,incomplete_multi_place_patch,patch reaches 2 of 9 fix functions (docs_src/strict_content_type/tutorial001_py310.py::<new file>;fastapi/applications.py::FastAPI.__init__;fastapi/routing.py::get_request_handler;fastapi/routing.py::get_request_handler.app and 5 more),False
+devset-c31be8fix-c4,fastapi_15763,kept_searching_after_right_function,"first saw a line the fix changes at call 14, first edit at call 25 of 39 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8fix-c4,httpx_3672,kept_searching_after_right_function,"first saw a line the fix changes at call 6, first edit at call 20 of 36 (call_cap); patch reaches 7 of 19 fix function(s)",False
+devset-c31be8fix-c4,requests_7328,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c4,requests_7427,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8fix-c4,requests_7502,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 25 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8fix-c4,rich_3296,other,"no library change; first saw a line the fix changes at call 4, ended itself after 36 calls without editing",False
+devset-c31be8fix-c4,rich_3468,incomplete_multi_place_patch,patch reaches 1 of 4 fix functions (rich/console.py::Console.render_lines;rich/console.py::Console.render_str;rich/console.py::Console;rich/console.py::Console._check_buffer),True
+devset-c31be8fix-c4,rich_3470,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 16, then 20 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8fix-c4,rich_3486,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 6, then 30 more calls without a lasting edit (call_cap, 36 calls)",False
+devset-c31be8fix-c4,rich_3675,incomplete_multi_place_patch,patch reaches 1 of 4 fix functions (rich/console.py::group.decorator;rich/console.py::Console.__init__;rich/console.py::Console.is_terminal;rich/diagnose.py::report),True
+devset-c31be8fix-c4,rich_3938,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 5, then 31 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8fix-c4,rich_4075,wrong_file,"no library change; never read rich/console.py (call_cap, 36 calls)",True
+devset-c31be8-c1,fastapi_12942,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c1,fastapi_14306,kept_searching_after_right_function,"first saw a line the fix changes at call 3, first edit at call 35 of 36 (call_cap); patch reaches 5 of 10 fix function(s)",True
+devset-c31be8-c1,fastapi_14371,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 16, first edit tried at call 28 of 36 (call_cap)",False
+devset-c31be8-c1,fastapi_14448,incomplete_multi_place_patch,patch reaches 4 of 6 fix functions (fastapi/dependencies/models.py::<module>;fastapi/dependencies/models.py::Dependant._unwrapped_call;fastapi/dependencies/models.py::Dependant.is_gen_callable;fastapi/dependencies/models.py::Dependant.is_async_gen_callable and 2 more),True
+devset-c31be8-c1,fastapi_14487,edit_too_late,first edit at call 36 of 36 (call_cap); first saw a line the fix changes at call 23; patch reaches 2 of 2 fix function(s),True
+devset-c31be8-c1,fastapi_14609,incomplete_multi_place_patch,patch reaches 15 of 148 fix functions (docs_src/request_form_models/tutorial002_pv1_an_py39.py::<module>;docs_src/request_form_models/tutorial002_pv1_an_py39.py::FormData;docs_src/request_form_models/tutorial002_pv1_an_py39.py::FormData.Config;docs_src/request_form_models/tutorial002_pv1_an_py39.py::login and 144 more),False
+devset-c31be8-c1,fastapi_14873,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 5, then 31 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8-c1,fastapi_14964,incomplete_multi_place_patch,patch reaches 2 of 3 fix functions (fastapi/responses.py::<module>;fastapi/responses.py::UJSONResponse;fastapi/responses.py::ORJSONResponse),False
+devset-c31be8-c1,fastapi_14986,incomplete_multi_place_patch,patch reaches 3 of 4 fix functions (fastapi/applications.py::FastAPI.setup;fastapi/applications.py::FastAPI.setup.openapi;fastapi/openapi/docs.py::<module>;fastapi/openapi/docs.py::get_swagger_ui_html),True
+devset-c31be8-c1,fastapi_15023,wrong_file,"patch changes 2 other file(s), none of docs_src/stream_data/tutorial002_py310.py; never read a fix file",False
+devset-c31be8-c1,fastapi_15280,right_file_wrong_function,"no library change; first read of a fix file at call 4 but never the lines the fix changes (call_cap, 36 calls)",True
+devset-c31be8-c1,fastapi_15661,wrong_file,"no library change; the fix creates scripts/prepare_release.py, which the run never created (ended_itself, 16 calls)",True
+devset-c31be8-c1,rich_3180,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 4, then 27 more calls without a lasting edit (time_cap, 31 calls)",True
+devset-c31be8-c1,rich_3472,wrong_file,"no library change; never read rich/pretty.py (time_cap, 35 calls); find.py listed the fix file at rank 1",True
+devset-c31be8-c1,rich_3480,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (rich/text.py::Text.append;rich/text.py::Text.append_text),True
+devset-c31be8-c1,rich_3535,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (rich/cells.py::<module>;rich/segment.py::Segment.split_cells),True
+devset-c31be8-c1,rich_3777,edit_too_late,first edit at call 35 of 36 (call_cap); first saw a line the fix changes at call 27; patch reaches 1 of 2 fix function(s),True
+devset-c31be8-c1,rich_3930,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 9 of 16 (time_cap); patch reaches 3 of 31 fix function(s)",True
+devset-c31be8-c1,rich_3934,right_file_wrong_function,patch is in rich/live.py;rich/live_render.py but none of the 2 function(s) the fix changes; first saw a line the fix changes at call 5,True
+devset-c31be8-c1,rich_3935,wrong_file,"patch changes 1 other file(s), none of rich/table.py; never read a fix file; find.py listed the fix file not at all",True
+devset-c31be8-c1,rich_3944,wrong_file,"patch changes 2 other file(s), none of rich/cells.py; never read a fix file; find.py listed the fix file not at all",True
+devset-c31be8-c1,rich_3953,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (rich/cells.py::get_character_cell_size;rich/cells.py::_cell_len),True
+devset-c31be8-c1,rich_4006,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8-c1,rich_4076,wrong_file,"no library change; never read rich/ansi.py (call_cap, 36 calls)",True
+devset-c31be8-c2,fastapi_13920,wrong_file,"patch changes 1 other file(s), none of fastapi/dependencies/utils.py; never read a fix file",True
+devset-c31be8-c2,fastapi_14258,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 31 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",True
+devset-c31be8-c2,fastapi_14360,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 21 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8-c2,fastapi_14361,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c2,fastapi_14455,kept_searching_after_right_function,"first saw a line the fix changes at call 6, first edit at call 25 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8-c2,fastapi_14459,right_file_wrong_function,patch is in fastapi/dependencies/models.py;fastapi/dependencies/utils.py;fastapi/openapi/utils.py but none of the 6 function(s) the fix changes; first saw a line the fix changes at call 3,False
+devset-c31be8-c2,fastapi_15588,incomplete_multi_place_patch,patch reaches 1 of 2 fix functions (fastapi/sse.py::_check_id_no_null;fastapi/sse.py::ServerSentEvent),True
+devset-c31be8-c2,fastapi_15589,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 7, then 21 more calls without a lasting edit (time_cap, 28 calls)",True
+devset-c31be8-c2,fastapi_15800,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 15, then 21 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8-c2,requests_6592,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c2,requests_6629,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 30 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8-c2,requests_6757,wrong_file,"no library change; never read src/requests/compat.py;src/requests/utils.py (error, 36 calls); find.py listed the fix file at rank 7",False
+devset-c31be8-c2,requests_7205,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c2,requests_7309,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c2,requests_7315,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c2,rich_3061,incomplete_multi_place_patch,patch reaches 1 of 10 fix functions (rich/text.py::<module>;rich/text.py::Text;rich/text.py::Text.__init__;rich/text.py::Text.from_ansi and 6 more),True
+devset-c31be8-c2,rich_3105,wrong_file,"no library change; never read rich/_export_format.py (call_cap, 36 calls)",True
+devset-c31be8-c2,rich_3130,incomplete_multi_place_patch,patch reaches 2 of 3 fix functions (rich/markdown.py::TableDataElement.create;rich/markdown.py::TableDataElement.__init__;rich/markdown.py::TableDataElement.on_text),False
+devset-c31be8-c2,rich_3718,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8-c2,rich_3772,right_file_wrong_function,patch is in rich/traceback.py but none of the 1 function(s) the fix changes; never saw a line the fix changes,True
+devset-c31be8-c2,rich_3782,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 4, then 32 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8-c2,rich_4070,incomplete_multi_place_patch,patch reaches 7 of 21 fix functions (rich/_emoji_replace.py::_emoji_replace;rich/console.py::Console.render;rich/console.py::Console._collect_renderables;rich/console.py::Console._caller_frame_info and 17 more),False
+devset-c31be8-c2,rich_4079,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 18, then 18 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8-c3,fastapi_13786,edit_failed_unrecovered,last edit to the fix file failed and was not redone (6 failed of 11); patch reaches 5 of 28,False
+devset-c31be8-c3,fastapi_14099,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 6, then 30 more calls without a lasting edit (call_cap, 36 calls)",False
+devset-c31be8-c3,fastapi_14246,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,fastapi_14262,kept_searching_after_right_function,"first saw a line the fix changes at call 3, first edit at call 29 of 36 (call_cap); patch reaches 1 of 23 fix function(s)",False
+devset-c31be8-c3,fastapi_14266,wrong_file,"no library change; never read fastapi/dependencies/utils.py (call_cap, 36 calls)",False
+devset-c31be8-c3,fastapi_14297,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,fastapi_14303,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,fastapi_14356,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,fastapi_14430,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,fastapi_14583,wrong_file,"patch changes 3 other file(s), none of fastapi/dependencies/utils.py;fastapi/routing.py; never read a fix file; find.py listed the fix file not at all",False
+devset-c31be8-c3,fastapi_14953,incomplete_multi_place_patch,patch reaches 1 of 4 fix functions (docs_src/json_base64_bytes/tutorial001_py310.py::<new file>;fastapi/_compat/v2.py::<module>;fastapi/datastructures.py::UploadFile.__get_pydantic_json_schema__;scripts/playwright/json_base64_bytes/image01.py::<new file>),False
+devset-c31be8-c3,fastapi_14962,right_file_wrong_function,patch is in docs_src/custom_response/tutorial010_py310.py;fastapi/_compat/v2.py;fastapi/routing.py but none of the 5 function(s) the fix changes; first saw a line the fix changes at call 8,False
+devset-c31be8-c3,fastapi_15030,right_file_wrong_function,patch is in docs_src/server_sent_events/tutorial001_py310.py;docs_src/server_sent_events/tutorial002_py310.py;docs_src/server_sent_events/tutorial003_py310.py;docs_src/server_sent_events/tutorial004_py310.py;docs_src/server_sent_events/tutorial005_py310.py;fastapi/openapi/utils.py;fastapi/responses.py;fastapi/routing.py;fastapi/sse.py but none of the 11 function(s) the fix changes; never saw a line the fix changes,False
+devset-c31be8-c3,fastapi_15745,kept_searching_after_right_function,"first saw a line the fix changes at call 4, first edit at call 34 of 36 (call_cap); patch reaches 2 of 21 fix function(s)",False
+devset-c31be8-c3,fastapi_15785,right_file_wrong_function,"no library change; first read of a fix file at call 4 but never the lines the fix changes (call_cap, 36 calls)",False
+devset-c31be8-c3,requests_6589,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,requests_7433,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,requests_7505,other,patch reaches all 4 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,rich_3052,incomplete_multi_place_patch,patch reaches 3 of 6 fix functions (rich/prompt.py::PromptBase;rich/prompt.py::PromptBase.__init__;rich/prompt.py::PromptBase.ask;rich/prompt.py::PromptBase.check_choice and 2 more),True
+devset-c31be8-c3,rich_3063,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8-c3,rich_3064,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c3,rich_3469,wrong_file,"patch changes 1 other file(s), none of rich/markdown.py; never read a fix file",False
+devset-c31be8-c3,rich_3471,other,"no library change; first saw a line the fix changes at call 4, ended itself after 14 calls without editing",True
+devset-c31be8-c3,rich_3521,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8-c3,rich_3942,incomplete_multi_place_patch,patch reaches 1 of 6 fix functions (rich/default_styles.py::<module>;rich/markdown.py::<module>;rich/markdown.py::Heading;rich/markdown.py::Heading.__rich_console__ and 2 more),True
+devset-c31be8-c4,fastapi_11355,right_file_wrong_function,patch is in fastapi/dependencies/utils.py but none of the 2 function(s) the fix changes; first saw a line the fix changes at call 24,False
+devset-c31be8-c4,fastapi_13207,other,patch reaches all 2 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,fastapi_13713,kept_searching_after_right_function,"first saw a line the fix changes at call 14, first edit at call 29 of 36 (call_cap); patch reaches 2 of 3 fix function(s)",False
+devset-c31be8-c4,fastapi_14186,right_file_wrong_function,patch is in fastapi/_compat/__init__.py;fastapi/_compat/main.py;fastapi/_compat/may_v1.py;fastapi/_compat/shared.py;fastapi/_compat/v1.py;fastapi/_compat/v2.py;fastapi/dependencies/utils.py;fastapi/encoders.py;fastapi/temp_pydantic_v1_params.py;fastapi/utils.py but none of the 32 function(s) the fix changes; first saw a line the fix changes at call 7,False
+devset-c31be8-c4,fastapi_14349,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,fastapi_14479,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+devset-c31be8-c4,fastapi_14482,wrong_file,"patch changes 1 other file(s), none of fastapi/_compat/v2.py; first read of a fix file at call 5; find.py listed the fix file not at all",False
+devset-c31be8-c4,fastapi_14485,other,patch reaches all 2 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,fastapi_14512,edit_too_late,no library change; first edit tried at call 27 of 36 (call_cap); first saw a line the fix changes at call 20,False
+devset-c31be8-c4,fastapi_14605,incomplete_multi_place_patch,patch reaches 7 of 10 fix functions (fastapi/dependencies/utils.py::get_dependant;fastapi/exceptions.py::<module>;fastapi/exceptions.py::ResponseValidationError;fastapi/openapi/utils.py::generate_operation_id and 6 more),False
+devset-c31be8-c4,fastapi_14791,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,fastapi_14978,incomplete_multi_place_patch,patch reaches 2 of 9 fix functions (docs_src/strict_content_type/tutorial001_py310.py::<new file>;fastapi/applications.py::FastAPI.__init__;fastapi/routing.py::get_request_handler;fastapi/routing.py::get_request_handler.app and 5 more),False
+devset-c31be8-c4,fastapi_15763,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,httpx_3672,incomplete_multi_place_patch,patch reaches 4 of 19 fix functions (src/ahttpx/_parsers.py::HTTPParser.complete;src/ahttpx/_parsers.py::HTTPParser;src/ahttpx/_pool.py::Connection.send;src/ahttpx/_pool.py::Connection and 15 more),False
+devset-c31be8-c4,requests_7328,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,requests_7427,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,requests_7502,kept_searching_after_right_function,"first saw a line the fix changes at call 5, first edit at call 36 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",False
+devset-c31be8-c4,rich_3296,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),False
+devset-c31be8-c4,rich_3468,kept_searching_after_right_function,"first saw a line the fix changes at call 8, first edit at call 33 of 36 (call_cap); patch reaches 1 of 4 fix function(s)",True
+devset-c31be8-c4,rich_3470,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 15, then 21 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8-c4,rich_3486,incomplete_multi_place_patch,patch reaches 1 of 10 fix functions (rich/default_styles.py::<module>;rich/syntax.py::_SyntaxHighlightRange;rich/syntax.py::Syntax.stylize_range;rich/syntax.py::Syntax._apply_stylized_ranges and 6 more),False
+devset-c31be8-c4,rich_3506,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 5, then 12 more calls without a lasting edit (time_cap, 17 calls)",True
+devset-c31be8-c4,rich_3675,incomplete_multi_place_patch,patch reaches 1 of 4 fix functions (rich/console.py::group.decorator;rich/console.py::Console.__init__;rich/console.py::Console.is_terminal;rich/diagnose.py::report),True
+devset-c31be8-c4,rich_3676,incomplete_multi_place_patch,patch reaches 3 of 6 fix functions (rich/default_styles.py::<module>;rich/traceback.py::_SyntaxError;rich/traceback.py::Stack;rich/traceback.py::Traceback.extract and 2 more),True
+devset-c31be8-c4,rich_3938,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 3, then 33 more calls without a lasting edit (call_cap, 36 calls)",True
+devset-c31be8-c4,rich_4075,wrong_file,"patch changes 1 other file(s), none of rich/console.py; never read a fix file",True
+k-c31be8-hard36,fastapi_15093,kept_searching_after_right_function,"first saw a line the fix changes at call 3, first edit at call 24 of 36 (call_cap); patch reaches 1 of 1 fix function(s)",True
+k-c31be8-hard36,fastapi_16013,right_file_wrong_function,"no library change; first read of a fix file at call 5 but never the lines the fix changes (call_cap, 36 calls)",True
+k-c31be8-hard36,fastapi_16414,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 8, then 28 more calls without a lasting edit (call_cap, 36 calls)",True
+k-c31be8-hard36,fastapi_16484,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 6, then 30 more calls without a lasting edit (call_cap, 36 calls)",True
+k-c31be8-hard36,fastapi_16503,other,patch reaches all 2 fix function(s) and still fails (the change is wrong),True
+k-c31be8-hard36,fastapi_16734,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 8, then 9 more calls without a lasting edit (time_cap, 17 calls)",True
+k-c31be8-hard36,fastapi_16739,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 7, then 10 more calls without a lasting edit (time_cap, 17 calls)",True
+k-c31be8-hard36,onav_03f7a507_fips_match,wrong_file,"no library change; the fix creates scrapers/wikidata/fips_match.py;scrapers/wikidata/rehydrate_county_qids.py;scrapers/wikidata/state_fips.py, which the run never created (ended_itself, 31 calls)",True
+k-c31be8-hard36,onav_36c450cd_browser_block,wrong_file,"no library change; the fix creates scrapers/discovery/browser_block.py, which the run never created (time_cap, 35 calls)",True
+k-c31be8-hard36,onav_3ae795fe_channel_government_mismatch,wrong_file,"no library change; the fix creates scrapers/discovery/channel_government_mismatch.py, which the run never created (ended_itself, 34 calls)",True
+k-c31be8-hard36,onav_47c8b791_schema_guard,wrong_file,"no library change; the fix creates scrapers/youtube/schema_guard.py, which the run never created (ended_itself, 34 calls)",True
+k-c31be8-hard36,onav_7e1fe55c_prices_peak,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 17, then 19 more calls without a lasting edit (call_cap, 36 calls)",True
+k-c31be8-hard36,onav_7e709597_repo_paths,wrong_file,"no library change; the fix creates core_lib/paths.py;scrapers/youtube/recover_misplaced_transcripts.py, which the run never created (call_cap, 36 calls)",True
+k-c31be8-hard36,onav_b150a401_channel_type_normalize,wrong_file,"no library change; the fix creates scrapers/youtube/backfill_channel_from_api.py;scrapers/youtube/channel_type_normalize.py, which the run never created (time_cap, 30 calls)",True
+k-c31be8-hard36,onav_b44fd4d9_prompt_version,wrong_file,"no library change; the fix creates llm/prompt_version.py, which the run never created (ended_itself, 32 calls)",True
+k-c31be8-hard36,onav_b9d1648b_retry_failed_shallow,wrong_file,"no library change; the fix creates scrapers/discovery/retry_failed_shallow.py, which the run never created (ended_itself, 35 calls)",True
+k-c31be8-hard36,onav_cad22430_youtube_primary_channel,kept_searching_after_right_function,"no library change; first saw a line the fix changes at call 6, then 28 more calls without a lasting edit (ended_itself, 34 calls)",True
+k-c31be8-hard36,onav_e026a5cc_bulloch_seed_url,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+k-c31be8-hard36,onav_f08a81fa_contacts_nonperson_url,wrong_file,"patch changes 1 other file(s), none of scripts/discovery/contacts_bundle.py; never read a fix file",True
+k-c31be8-hard36,onav_f2a603c8_diarize_pipeline_token,other,patch reaches all 2 fix function(s) and still fails (the change is wrong),True
+k-c31be8-hard36,onav_fad08b04_meeting_jurisdiction,wrong_file,"no library change; the fix creates llm/gemini/meeting_jurisdiction.py;llm/gemini/repair_tuscaloosa_jurisdiction.py, which the run never created (ended_itself, 35 calls)",True
+k-c31be8-hard36,onavhub_6_ttl_cache,other,patch reaches all 1 fix function(s) and still fails (the change is wrong),True
+k-c31be8-hard36,onavhub_7_name_search,incomplete_multi_place_patch,patch reaches 1 of 4 fix functions (civic_hub/api.py::<module>;civic_hub/jurisdictions.py::<module>;civic_hub/jurisdictions.py::Registry;civic_hub/jurisdictions.py::Registry.all),True
+k-c31be8-hard36,onavhub_8_meetings_table,other,patch reaches all 2 fix function(s) and still fails (the change is wrong),True
+k-c31be8-hard36,onavhub_9_numeric_fips,other,patch reaches all 2 fix function(s) and still fails (the change is wrong),True

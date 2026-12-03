@@ -1,3 +1,18 @@
 __pycache__/
 *.pyc
 *.log
+analysis/pending_approvals.json
+analysis/approval_log.csv
+analysis/control_panel_state.json
+analysis/gpu_ready.json
+analysis/gpu_graded.json
+analysis/submission_candidate.json
+analysis/colab_launches.json
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+.kaggle/
+kaggle.json
+**/kaggle.json

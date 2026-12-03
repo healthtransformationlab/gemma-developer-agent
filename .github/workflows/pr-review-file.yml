@@ -1,0 +1,17 @@
+# Every agent PR must carry pull_requests/pr-private-<n>-review.md with a passing verdict (#120).
+name: PR review file
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+jobs:
+  review-file:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - name: Require pr-private review
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BRANCH: ${{ github.head_ref }}
+        run: python .github/scripts/check_pr_review.py

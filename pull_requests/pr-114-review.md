@@ -1,21 +1,21 @@
-# PR 114 review: measure regex, embedding, graph and hybrid localization offline (#112)
+# PR 114 review: per-set idea results and run hardware (#114)
 
 | Check | Result |
 |---|---|
-| Branch `feat/112-localization-study`, `Closes #112`, issue with its four parts first | ok |
-| Test first: `tests/test_localize.py` failed (no module), then passed; 16 pass | ok |
-| Reproducible: the study run twice gives identical ranks (graph neighbours sorted; an earlier draft iterated a set and moved one figure) | ok |
-| Numbers in `docs/localization-study.md` match `analysis/localization_ranks.csv` (recomputed: top-5/10 counts and every McNemar pair) | ok |
-| No competition files committed (graphs, embeddings, task text); the table has ids, counts and ranks | ok |
-| Not part of the submission: `analysis/` is outside the bundle's entries | ok |
-| `ruff` clean (B023 waived in the file with its reason) | ok |
-| Secrets, real data, claims | none; the doc says ranking is not resolve rate |
+| Branch `docs/114-idea-set-hardware`, `Closes #114`, issue with Done when first | ok |
+| Test first: `tests/test_run_hardware.py` failed (no module), then passed (9 tests) | ok |
+| `analysis/run_hardware.csv` one row per label; hardware never guessed (`unknown` when no evidence) | ok |
+| `ideas.csv` set columns + `is_consistent_code` for the listed pairs | ok |
+| Hard36 A100 vs 4xL4: both 11/36; Kaggle slower; finding 19 says use 4xL4 seconds for time limits | ok |
+| Patchsmith exp025-c2/-c3/-c4 present in UC (c2 deduped to 32 tasks) | ok |
+| No GPU / Colab / Kaggle eval; no submission | ok |
+| Secrets, real data | none |
 
 ## Findings
 
-- Minor: `search_similar_code`'s own lexical fallback for multi-word queries isn't modelled; the study's embedding
-  arm starts from symbols, as the prompt tells the agent to query.
-- Minor: the identifier rule is one reasonable choice, not the agent's. The doc says so.
+- Minor: many Colab practice labels stay `unknown` in UC (no nvidia tag); only labels with log evidence or
+  conventions are coded.
+- Minor: exp025-c1 unfinished (2 tasks) is not loaded; Patchsmith practice cell uses c2–c4 (96 tasks).
 
 ## Verdict
 

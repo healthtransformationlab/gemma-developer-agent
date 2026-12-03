@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "triaged_on": "2026-11-21",
+  "experiment": "/Shared/coding-agent-runs",
+  "issues": [
+    {
+      "key": "harness-missing-test-spec",
+      "issue_id": "iss-fixture-harness-missing-test-spec",
+      "title": "Harness verdicts fail: missing test specification for org-repo tasks.",
+      "description": "The evaluation harness cannot hydrate hidden test specifications, leading to patch_failed outcomes.",
+      "severity": "HIGH",
+      "categories": ["Execution"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "same-runs-ingested-twice",
+      "issue_id": "iss-fixture-same-runs-ingested-twice",
+      "title": "Same runs ingested twice",
+      "description": "Duplicate (run_label, instance_id) pairs in coding_agent_trace_metadata.",
+      "severity": "HIGH",
+      "categories": ["Cost"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "patch-scorers-always-zero",
+      "issue_id": "iss-fixture-patch-scorers-always-zero",
+      "title": "patch_* scorers always zero",
+      "description": "Code scorers for patch outcomes report zero; private PR 81.",
+      "severity": "MEDIUM",
+      "categories": ["Execution"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "doc-table-eight-minute-cap",
+      "issue_id": "iss-fixture-doc-table-eight-minute-cap",
+      "title": "Doc-table tasks exhaust 8-minute cap",
+      "description": "Our-repo documentation/table tasks hit the time cap.",
+      "severity": "HIGH",
+      "categories": ["Latency"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "tool-call-budget-36",
+      "issue_id": "iss-fixture-tool-call-budget-36",
+      "title": "36 tool-call budget exhausted",
+      "description": "Agent hits the 36 call cap before finishing.",
+      "severity": "HIGH",
+      "categories": ["Cost"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "resubmit-same-patch-loop",
+      "issue_id": "iss-fixture-resubmit-same-patch-loop",
+      "title": "Re-submits same patch in a loop",
+      "description": "Agent submits the same patch repeatedly without progress.",
+      "severity": "MEDIUM",
+      "categories": ["Execution"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "sandbox-cannot-import",
+      "issue_id": "iss-fixture-sandbox-cannot-import",
+      "title": "Sandbox cannot import the project package",
+      "description": "ImportError for the project package inside the sandbox.",
+      "severity": "HIGH",
+      "categories": ["Execution"],
+      "databricks_status": "PENDING"
+    },
+    {
+      "key": "find-py-install-race",
+      "issue_id": "iss-fixture-find-py-install-race",
+      "title": "find.py first call races the install",
+      "description": "First find.py invocation runs before install finishes.",
+      "severity": "LOW",
+      "categories": ["Latency"],
+      "databricks_status": "PENDING"
+    }
+  ],
+  "uc_signals": {
+    "harness-missing-test-spec": {
+      "harness_missing_test_pattern": false,
+      "pattern_check_note": "loader fix plus retag",
+      "traces_affected": 40,
+      "tasks_affected": 20,
+      "runs_affected": 5,
+      "agent_labels_affected": 3,
+      "solved_tasks_affected": 20,
+      "unsolved_tasks_affected": 0,
+      "unsolved_runs_affected": 0
+    },
+    "same-runs-ingested-twice": {
+      "duplicate_pairs": 0,
+      "pattern_check_note": "0 duplicates",
+      "traces_affected": 100,
+      "tasks_affected": 50,
+      "runs_affected": 10,
+      "agent_labels_affected": 4,
+      "solved_tasks_affected": 50,
+      "unsolved_tasks_affected": 0,
+      "unsolved_runs_affected": 0
+    },
+    "patch-scorers-always-zero": {
+      "patch_scorers_always_zero": true,
+      "pattern_check_note": "private PR 81 open",
+      "traces_affected": 80,
+      "tasks_affected": 40,
+      "runs_affected": 8,
+      "agent_labels_affected": 2,
+      "solved_tasks_affected": 10,
+      "unsolved_tasks_affected": 30,
+      "unsolved_runs_affected": 6
+    },
+    "doc-table-eight-minute-cap": {
+      "scope": "our_repo_only",
+      "traces_affected": 6,
+      "tasks_affected": 4,
+      "runs_affected": 2,
+      "agent_labels_affected": 1,
+      "solved_tasks_affected": 1,
+      "unsolved_tasks_affected": 3,
+      "unsolved_runs_affected": 1
+    },
+    "tool-call-budget-36": {
+      "prior_test_result": "tested",
+      "prior_test_note": "50 calls: mixed, then timed out on the leaderboard",
+      "traces_affected": 36,
+      "tasks_affected": 25,
+      "runs_affected": 4,
+      "agent_labels_affected": 2,
+      "solved_tasks_affected": 8,
+      "unsolved_tasks_affected": 17,
+      "unsolved_runs_affected": 3
+    },
+    "resubmit-same-patch-loop": {
+      "prior_test_result": "tested",
+      "prior_test_note": "fast exit: no effect",
+      "traces_affected": 22,
+      "tasks_affected": 15,
+      "runs_affected": 3,
+      "agent_labels_affected": 2,
+      "solved_tasks_affected": 5,
+      "unsolved_tasks_affected": 10,
+      "unsolved_runs_affected": 2
+    },
+    "sandbox-cannot-import": {
+      "prior_test_result": "tested",
+      "prior_test_note": "import hint: worse, 17 to 12",
+      "traces_affected": 30,
+      "tasks_affected": 20,
+      "runs_affected": 3,
+      "agent_labels_affected": 2,
+      "solved_tasks_affected": 4,
+      "unsolved_tasks_affected": 16,
+      "unsolved_runs_affected": 3
+    },
+    "find-py-install-race": {
+      "traces_affected": 4,
+      "tasks_affected": 3,
+      "runs_affected": 1,
+      "agent_labels_affected": 1,
+      "solved_tasks_affected": 1,
+      "unsolved_tasks_affected": 2,
+      "unsolved_runs_affected": 1
+    }
+  },
+  "expected": [
+    {
+      "key": "harness-missing-test-spec",
+      "bucket": "tooling",
+      "pattern_resolved": true,
+      "idea_state": "none"
+    },
+    {
+      "key": "same-runs-ingested-twice",
+      "bucket": "tooling",
+      "pattern_resolved": true,
+      "idea_state": "none"
+    },
+    {
+      "key": "patch-scorers-always-zero",
+      "bucket": "tooling",
+      "pattern_resolved": false,
+      "idea_state": "none"
+    },
+    {
+      "key": "doc-table-eight-minute-cap",
+      "bucket": "agent_behaviour",
+      "pattern_resolved": false,
+      "idea_state": "untested"
+    },
+    {
+      "key": "tool-call-budget-36",
+      "bucket": "agent_behaviour",
+      "pattern_resolved": false,
+      "idea_state": "tested"
+    },
+    {
+      "key": "resubmit-same-patch-loop",
+      "bucket": "agent_behaviour",
+      "pattern_resolved": false,
+      "idea_state": "tested"
+    },
+    {
+      "key": "sandbox-cannot-import",
+      "bucket": "agent_behaviour",
+      "pattern_resolved": false,
+      "idea_state": "tested"
+    },
+    {
+      "key": "find-py-install-race",
+      "bucket": "agent_behaviour",
+      "pattern_resolved": false,
+      "idea_state": "untested"
+    }
+  ]
+}

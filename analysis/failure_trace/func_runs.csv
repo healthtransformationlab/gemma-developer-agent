@@ -1,0 +1,301 @@
+task,agent,solved,stage,ref_units,agent_units,hit_units,missed_units,extra_units,ref_new_def,ref_new_class,ref_raise,ref_branch,ref_import,fstage,nfun
+fastapi_14492,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3934,31B-e8,0,4 patched some of the fix's files,3,2,0,3,2,1,0,0,2,1,no fix function touched,3-4
+fastapi_14448,31B-e8,0,4 patched some of the fix's files,3,5,1,2,4,2,0,0,22,0,some fix functions touched,3-4
+rich_3930,31B-e8,0,4 patched some of the fix's files,27,3,1,26,2,11,1,1,33,34,some fix functions touched,5+
+rich_3454,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3953,31B-e8,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,2,0,some fix functions touched,2
+rich_4006,31B-e8,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,3,0,some fix functions touched,2
+rich_3180,31B-e8,0,2 no patch,4,0,0,4,0,3,0,0,3,4,no patch,3-4
+fastapi_14463,31B-e8,1,1 solved,2,2,2,0,0,0,0,0,0,1,solved,2
+fastapi_14306,31B-e8,0,4 patched some of the fix's files,7,1,1,6,0,7,1,0,11,1,some fix functions touched,5+
+rich_4076,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_11194,31B-e8,1,1 solved,1,2,1,0,1,0,0,0,0,0,solved,1
+fastapi_14873,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_13537,31B-e8,1,1 solved,1,2,0,1,2,0,0,0,1,0,solved,1
+rich_3472,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+rich_3480,31B-e8,0,"5 patched all the fix's files, tests still fail",2,1,0,2,1,0,0,0,0,0,no fix function touched,2
+rich_3535,31B-e8,0,4 patched some of the fix's files,2,1,1,1,0,0,0,0,0,0,some fix functions touched,2
+rich_3518,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14986,31B-e8,0,"5 patched all the fix's files, tests still fail",3,2,1,2,1,1,0,0,2,0,some fix functions touched,3-4
+fastapi_15280,31B-e8,0,2 no patch,3,0,0,3,0,3,0,1,0,5,no patch,3-4
+fastapi_14616,31B-e8,1,1 solved,2,4,0,2,4,1,0,0,1,1,solved,2
+rich_3944,31B-e8,0,3 patched only other files,1,3,0,1,3,0,0,0,0,0,no fix function touched,1
+fastapi_14487,31B-e8,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,1,0,0,0,0,"all fix functions touched, still fails",1
+fastapi_15661,31B-e8,0,3 patched only other files,1,1,0,1,1,9,0,8,11,5,no fix function touched,1
+fastapi_14301,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3905,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3777,31B-e8,0,4 patched some of the fix's files,3,1,0,3,1,0,0,0,4,0,no fix function touched,3-4
+rich_3935,31B-e8,0,3 patched only other files,5,1,0,5,1,0,0,0,3,0,no fix function touched,5+
+fastapi_9753,31B-e8,1,1 solved,2,6,1,1,5,0,0,0,1,1,solved,2
+rich_3772,31B-e8,0,"5 patched all the fix's files, tests still fail",4,1,0,4,1,0,0,0,4,0,no fix function touched,3-4
+rich_3882,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14258,31B-e8,0,"5 patched all the fix's files, tests still fail",1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_14786,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2943,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+rich_3105,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_15800,31B-e8,0,2 no patch,17,0,0,17,0,34,4,15,64,15,no patch,5+
+rich_3061,31B-e8,0,"5 patched all the fix's files, tests still fail",12,1,1,11,0,2,0,0,10,0,some fix functions touched,5+
+rich_3718,31B-e8,0,"5 patched all the fix's files, tests still fail",2,1,0,2,1,0,0,0,0,0,no fix function touched,2
+rich_4079,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+fastapi_15589,31B-e8,0,3 patched only other files,1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_15588,31B-e8,0,"5 patched all the fix's files, tests still fail",2,2,2,0,0,3,0,1,1,0,"all fix functions touched, still fails",2
+rich_3067,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+fastapi_14458,31B-e8,1,1 solved,3,1,0,3,1,0,0,0,3,0,solved,3-4
+rich_3782,31B-e8,0,2 no patch,7,0,0,7,0,2,1,0,1,1,no patch,5+
+fastapi_13920,31B-e8,0,3 patched only other files,2,6,0,2,6,0,0,0,1,1,no fix function touched,2
+fastapi_5077,31B-e8,1,1 solved,2,2,1,1,1,0,0,0,0,0,solved,2
+fastapi_14851,31B-e8,1,1 solved,5,0,0,5,0,12,2,0,6,3,solved,5+
+rich_4077,31B-e8,1,1 solved,1,1,0,1,1,1,0,0,0,0,solved,1
+rich_3471,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_9425,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3063,31B-e8,0,"5 patched all the fix's files, tests still fail",2,1,0,2,1,0,0,0,1,0,no fix function touched,2
+rich_3052,31B-e8,0,"5 patched all the fix's files, tests still fail",5,1,1,4,0,0,0,1,4,0,some fix functions touched,5+
+fastapi_14077,31B-e8,1,1 solved,5,5,5,0,0,0,0,0,0,2,solved,5+
+fastapi_14372,31B-e8,1,1 solved,3,3,2,1,1,0,0,0,0,1,solved,3-4
+fastapi_14419,31B-e8,1,1 solved,5,2,1,4,1,2,0,0,4,1,solved,5+
+rich_3043,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3006,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3521,31B-e8,0,"5 patched all the fix's files, tests still fail",1,1,0,1,1,0,0,0,4,0,no fix function touched,1
+rich_3942,31B-e8,0,4 patched some of the fix's files,5,1,1,4,0,0,1,0,0,1,some fix functions touched,5+
+requests_6644,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3938,31B-e8,0,2 no patch,2,0,0,2,0,1,0,0,5,0,no patch,2
+fastapi_14794,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,1,0,solved,1
+fastapi_9555,31B-e8,1,1 solved,1,1,0,1,1,1,0,0,5,0,solved,1
+rich_4075,31B-e8,0,3 patched only other files,3,1,0,3,1,1,0,0,1,1,no fix function touched,3-4
+fastapi_5624,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3278,31B-e8,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2725,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14479,31B-e8,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,0,0,0,0,0,"all fix functions touched, still fails",1
+rich_3470,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+rich_3468,31B-e8,0,"5 patched all the fix's files, tests still fail",4,2,0,4,2,2,0,1,2,0,no fix function touched,3-4
+rich_3675,31B-e8,0,4 patched some of the fix's files,4,1,0,4,1,0,0,0,4,0,no fix function touched,3-4
+rich_3894,31B-e8,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3676,31B-e8,0,4 patched some of the fix's files,6,2,1,5,1,0,0,0,0,0,some fix functions touched,5+
+rich_3506,31B-e8,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+fastapi_14492,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3934,cpub,0,4 patched some of the fix's files,3,1,0,3,1,1,0,0,2,1,no fix function touched,3-4
+fastapi_14448,cpub,0,3 patched only other files,3,2,0,3,2,2,0,0,22,0,no fix function touched,3-4
+rich_3930,cpub,0,4 patched some of the fix's files,27,3,2,25,1,11,1,1,33,34,some fix functions touched,5+
+rich_3454,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3953,cpub,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,2,0,some fix functions touched,2
+rich_4006,cpub,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,3,0,some fix functions touched,2
+rich_3180,cpub,1,1 solved,4,1,1,3,0,3,0,0,3,4,solved,3-4
+fastapi_14463,cpub,1,1 solved,2,2,2,0,0,0,0,0,0,1,solved,2
+fastapi_14306,cpub,0,"5 patched all the fix's files, tests still fail",7,5,3,4,2,7,1,0,11,1,some fix functions touched,5+
+rich_4076,cpub,0,3 patched only other files,1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_11194,cpub,1,1 solved,1,3,1,0,2,0,0,0,0,0,solved,1
+fastapi_14873,cpub,1,1 solved,1,2,0,1,2,0,0,0,0,0,solved,1
+fastapi_13537,cpub,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3472,cpub,0,3 patched only other files,1,1,0,1,1,0,0,0,1,0,no fix function touched,1
+rich_3480,cpub,1,1 solved,2,1,0,2,1,0,0,0,0,0,solved,2
+rich_3535,cpub,0,4 patched some of the fix's files,2,1,1,1,0,0,0,0,0,0,some fix functions touched,2
+rich_3518,cpub,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14986,cpub,0,"5 patched all the fix's files, tests still fail",3,4,2,1,2,1,0,0,2,0,some fix functions touched,3-4
+fastapi_15280,cpub,0,2 no patch,3,0,0,3,0,3,0,1,0,5,no patch,3-4
+fastapi_14616,cpub,0,3 patched only other files,2,2,0,2,2,1,0,0,1,1,no fix function touched,2
+rich_3944,cpub,0,3 patched only other files,1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_14487,cpub,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,1,0,0,0,0,"all fix functions touched, still fails",1
+fastapi_15661,cpub,0,3 patched only other files,1,1,0,1,1,9,0,8,11,5,no fix function touched,1
+fastapi_14301,cpub,1,1 solved,1,3,1,0,2,0,0,0,0,0,solved,1
+rich_3905,cpub,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3777,cpub,0,4 patched some of the fix's files,3,2,0,3,2,0,0,0,4,0,no fix function touched,3-4
+rich_3935,cpub,0,3 patched only other files,5,4,0,5,4,0,0,0,3,0,no fix function touched,5+
+fastapi_9753,cpub,1,1 solved,2,2,1,1,1,0,0,0,1,1,solved,2
+rich_3772,cpub,0,"5 patched all the fix's files, tests still fail",4,3,1,3,2,0,0,0,4,0,some fix functions touched,3-4
+rich_3882,cpub,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14258,cpub,0,"5 patched all the fix's files, tests still fail",1,3,0,1,3,0,0,0,0,0,no fix function touched,1
+fastapi_14786,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2943,cpub,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+rich_3105,cpub,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_15800,cpub,0,4 patched some of the fix's files,17,2,0,17,2,34,4,15,64,15,no fix function touched,5+
+rich_3061,cpub,0,"5 patched all the fix's files, tests still fail",12,2,1,11,1,2,0,0,10,0,some fix functions touched,5+
+rich_3718,cpub,1,1 solved,2,1,0,2,1,0,0,0,0,0,solved,2
+rich_4079,cpub,0,3 patched only other files,1,1,0,1,1,0,0,0,1,0,no fix function touched,1
+fastapi_15589,cpub,1,1 solved,1,4,1,0,3,0,0,0,0,0,solved,1
+fastapi_15588,cpub,0,"5 patched all the fix's files, tests still fail",2,3,2,0,1,3,0,1,1,0,"all fix functions touched, still fails",2
+rich_3067,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+fastapi_14458,cpub,1,1 solved,3,2,0,3,2,0,0,0,3,0,solved,3-4
+rich_3782,cpub,0,"5 patched all the fix's files, tests still fail",7,1,0,7,1,2,1,0,1,1,no fix function touched,5+
+fastapi_13920,cpub,0,3 patched only other files,2,7,0,2,7,0,0,0,1,1,no fix function touched,2
+fastapi_5077,cpub,1,1 solved,2,2,1,1,1,0,0,0,0,0,solved,2
+fastapi_14851,cpub,1,1 solved,5,0,0,5,0,12,2,0,6,3,solved,5+
+rich_4077,cpub,1,1 solved,1,1,0,1,1,1,0,0,0,0,solved,1
+rich_3471,cpub,0,"5 patched all the fix's files, tests still fail",1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_9425,cpub,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3063,cpub,0,3 patched only other files,2,1,0,2,1,0,0,0,1,0,no fix function touched,2
+rich_3052,cpub,0,"5 patched all the fix's files, tests still fail",5,1,1,4,0,0,0,1,4,0,some fix functions touched,5+
+fastapi_14077,cpub,1,1 solved,5,5,5,0,0,0,0,0,0,2,solved,5+
+fastapi_14372,cpub,1,1 solved,3,1,0,3,1,0,0,0,0,1,solved,3-4
+fastapi_14419,cpub,1,1 solved,5,2,1,4,1,2,0,0,4,1,solved,5+
+rich_3043,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3006,cpub,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3521,cpub,0,"5 patched all the fix's files, tests still fail",1,1,0,1,1,0,0,0,4,0,no fix function touched,1
+rich_3942,cpub,0,4 patched some of the fix's files,5,1,1,4,0,0,1,0,0,1,some fix functions touched,5+
+requests_6644,cpub,1,1 solved,1,2,0,1,2,0,0,0,1,0,solved,1
+rich_3938,cpub,0,2 no patch,2,0,0,2,0,1,0,0,5,0,no patch,2
+fastapi_14794,cpub,1,1 solved,1,1,1,0,0,0,0,0,1,0,solved,1
+fastapi_9555,cpub,1,1 solved,1,1,0,1,1,1,0,0,5,0,solved,1
+rich_4075,cpub,0,2 no patch,3,0,0,3,0,1,0,0,1,1,no patch,3-4
+fastapi_5624,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3278,cpub,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2725,cpub,1,1 solved,1,2,0,1,2,0,0,0,0,0,solved,1
+fastapi_14479,cpub,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,0,0,0,0,0,"all fix functions touched, still fails",1
+rich_3470,cpub,0,3 patched only other files,1,2,0,1,2,0,0,0,1,0,no fix function touched,1
+rich_3468,cpub,0,"5 patched all the fix's files, tests still fail",4,1,0,4,1,2,0,1,2,0,no fix function touched,3-4
+rich_3675,cpub,0,4 patched some of the fix's files,4,1,0,4,1,0,0,0,4,0,no fix function touched,3-4
+rich_3894,cpub,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3676,cpub,0,4 patched some of the fix's files,6,2,1,5,1,0,0,0,0,0,some fix functions touched,5+
+rich_3506,cpub,1,1 solved,1,3,0,1,3,0,0,0,1,0,solved,1
+fastapi_14492,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3934,cpubtests,0,4 patched some of the fix's files,3,1,0,3,1,1,0,0,2,1,no fix function touched,3-4
+fastapi_14448,cpubtests,0,4 patched some of the fix's files,3,1,0,3,1,2,0,0,22,0,no fix function touched,3-4
+rich_3930,cpubtests,0,4 patched some of the fix's files,27,4,2,25,2,11,1,1,33,34,some fix functions touched,5+
+rich_3454,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3953,cpubtests,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,2,0,some fix functions touched,2
+rich_4006,cpubtests,0,3 patched only other files,2,3,0,2,3,0,0,0,3,0,no fix function touched,2
+rich_3180,cpubtests,0,4 patched some of the fix's files,4,2,0,4,2,3,0,0,3,4,no fix function touched,3-4
+fastapi_14463,cpubtests,1,1 solved,2,3,2,0,1,0,0,0,0,1,solved,2
+fastapi_14306,cpubtests,0,4 patched some of the fix's files,7,1,1,6,0,7,1,0,11,1,some fix functions touched,5+
+rich_4076,cpubtests,0,3 patched only other files,1,2,0,1,2,0,0,0,0,0,no fix function touched,1
+fastapi_11194,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+fastapi_14873,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_13537,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3472,cpubtests,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+rich_3480,cpubtests,1,1 solved,2,1,0,2,1,0,0,0,0,0,solved,2
+rich_3535,cpubtests,0,4 patched some of the fix's files,2,1,1,1,0,0,0,0,0,0,some fix functions touched,2
+rich_3518,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14986,cpubtests,0,"5 patched all the fix's files, tests still fail",3,2,1,2,1,1,0,0,2,0,some fix functions touched,3-4
+fastapi_15280,cpubtests,0,4 patched some of the fix's files,3,2,0,3,2,3,0,1,0,5,no fix function touched,3-4
+fastapi_14616,cpubtests,0,3 patched only other files,2,3,0,2,3,1,0,0,1,1,no fix function touched,2
+rich_3944,cpubtests,0,3 patched only other files,1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_14487,cpubtests,0,"5 patched all the fix's files, tests still fail",1,3,1,0,2,1,0,0,0,0,"all fix functions touched, still fails",1
+fastapi_15661,cpubtests,0,3 patched only other files,1,1,0,1,1,9,0,8,11,5,no fix function touched,1
+fastapi_14301,cpubtests,1,1 solved,1,3,1,0,2,0,0,0,0,0,solved,1
+rich_3905,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3777,cpubtests,0,4 patched some of the fix's files,3,2,0,3,2,0,0,0,4,0,no fix function touched,3-4
+rich_3935,cpubtests,0,3 patched only other files,5,2,0,5,2,0,0,0,3,0,no fix function touched,5+
+fastapi_9753,cpubtests,0,3 patched only other files,2,4,0,2,4,0,0,0,1,1,no fix function touched,2
+rich_3772,cpubtests,0,"5 patched all the fix's files, tests still fail",4,1,0,4,1,0,0,0,4,0,no fix function touched,3-4
+rich_3882,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14258,cpubtests,0,"5 patched all the fix's files, tests still fail",1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_14786,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2943,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+rich_3105,cpubtests,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_15800,cpubtests,0,2 no patch,17,0,0,17,0,34,4,15,64,15,no patch,5+
+rich_3061,cpubtests,0,2 no patch,12,0,0,12,0,2,0,0,10,0,no patch,5+
+rich_3718,cpubtests,1,1 solved,2,1,0,2,1,0,0,0,0,0,solved,2
+rich_4079,cpubtests,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+fastapi_15589,cpubtests,1,1 solved,1,2,1,0,1,0,0,0,0,0,solved,1
+fastapi_15588,cpubtests,0,"5 patched all the fix's files, tests still fail",2,2,2,0,0,3,0,1,1,0,"all fix functions touched, still fails",2
+rich_3067,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+fastapi_14458,cpubtests,1,1 solved,3,3,0,3,3,0,0,0,3,0,solved,3-4
+rich_3782,cpubtests,0,"5 patched all the fix's files, tests still fail",7,4,0,7,4,2,1,0,1,1,no fix function touched,5+
+fastapi_13920,cpubtests,0,3 patched only other files,2,5,0,2,5,0,0,0,1,1,no fix function touched,2
+fastapi_5077,cpubtests,1,1 solved,2,3,1,1,2,0,0,0,0,0,solved,2
+fastapi_14851,cpubtests,1,1 solved,5,0,0,5,0,12,2,0,6,3,solved,5+
+rich_4077,cpubtests,1,1 solved,1,3,0,1,3,1,0,0,0,0,solved,1
+rich_3471,cpubtests,0,"5 patched all the fix's files, tests still fail",1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_9425,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3063,cpubtests,1,1 solved,2,1,0,2,1,0,0,0,1,0,solved,2
+rich_3052,cpubtests,0,"5 patched all the fix's files, tests still fail",5,1,1,4,0,0,0,1,4,0,some fix functions touched,5+
+fastapi_14077,cpubtests,1,1 solved,5,5,5,0,0,0,0,0,0,2,solved,5+
+fastapi_14372,cpubtests,1,1 solved,3,1,0,3,1,0,0,0,0,1,solved,3-4
+fastapi_14419,cpubtests,1,1 solved,5,1,1,4,0,2,0,0,4,1,solved,5+
+rich_3043,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3006,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3521,cpubtests,0,2 no patch,1,0,0,1,0,0,0,0,4,0,no patch,1
+rich_3942,cpubtests,0,4 patched some of the fix's files,5,1,1,4,0,0,1,0,0,1,some fix functions touched,5+
+requests_6644,cpubtests,1,1 solved,1,2,0,1,2,0,0,0,1,0,solved,1
+rich_3938,cpubtests,0,3 patched only other files,2,2,0,2,2,1,0,0,5,0,no fix function touched,2
+fastapi_14794,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,1,0,solved,1
+fastapi_9555,cpubtests,1,1 solved,1,1,0,1,1,1,0,0,5,0,solved,1
+rich_4075,cpubtests,0,2 no patch,3,0,0,3,0,1,0,0,1,1,no patch,3-4
+fastapi_5624,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3278,cpubtests,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2725,cpubtests,1,1 solved,1,4,0,1,4,0,0,0,0,0,solved,1
+fastapi_14479,cpubtests,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,0,0,0,0,0,"all fix functions touched, still fails",1
+rich_3470,cpubtests,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+rich_3468,cpubtests,0,"5 patched all the fix's files, tests still fail",4,2,0,4,2,2,0,1,2,0,no fix function touched,3-4
+rich_3675,cpubtests,0,4 patched some of the fix's files,4,1,0,4,1,0,0,0,4,0,no fix function touched,3-4
+rich_3894,cpubtests,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3676,cpubtests,0,4 patched some of the fix's files,6,4,1,5,3,0,0,0,0,0,some fix functions touched,5+
+rich_3506,cpubtests,1,1 solved,1,2,0,1,2,0,0,0,1,0,solved,1
+rich_3938,cpubbig,0,3 patched only other files,2,1,0,2,1,1,0,0,5,0,no fix function touched,2
+fastapi_14794,cpubbig,1,1 solved,1,2,1,0,1,0,0,0,1,0,solved,1
+fastapi_9753,cpubbig,1,1 solved,2,6,1,1,5,0,0,0,1,1,solved,2
+rich_3772,cpubbig,0,"5 patched all the fix's files, tests still fail",4,3,0,4,3,0,0,0,4,0,no fix function touched,3-4
+fastapi_9555,cpubbig,1,1 solved,1,1,0,1,1,1,0,0,5,0,solved,1
+rich_3934,cpubbig,0,3 patched only other files,3,1,0,3,1,1,0,0,2,1,no fix function touched,3-4
+fastapi_14448,cpubbig,0,4 patched some of the fix's files,3,1,0,3,1,2,0,0,22,0,no fix function touched,3-4
+fastapi_14786,cpubbig,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3930,cpubbig,0,4 patched some of the fix's files,27,2,1,26,1,11,1,1,33,34,some fix functions touched,5+
+rich_2943,cpubbig,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+rich_3105,cpubbig,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_15800,cpubbig,0,2 no patch,17,0,0,17,0,34,4,15,64,15,no patch,5+
+rich_3052,cpubbig,0,"5 patched all the fix's files, tests still fail",5,2,1,4,1,0,0,1,4,0,some fix functions touched,5+
+rich_3278,cpubbig,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,0,0,0,0,0,"all fix functions touched, still fails",1
+rich_3953,cpubbig,0,"5 patched all the fix's files, tests still fail",2,3,1,1,2,0,0,0,2,0,some fix functions touched,2
+fastapi_14077,cpubbig,1,1 solved,5,5,5,0,0,0,0,0,0,2,solved,5+
+rich_4006,cpubbig,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,3,0,some fix functions touched,2
+fastapi_14479,cpubbig,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,0,0,0,0,0,"all fix functions touched, still fails",1
+rich_3180,cpubbig,0,4 patched some of the fix's files,4,1,0,4,1,3,0,0,3,4,no fix function touched,3-4
+rich_3061,cpubbig,0,"5 patched all the fix's files, tests still fail",12,2,1,11,1,2,0,0,10,0,some fix functions touched,5+
+fastapi_14419,cpubbig,1,1 solved,5,2,2,3,0,2,0,0,4,1,solved,5+
+fastapi_14463,cpubbig,1,1 solved,2,2,2,0,0,0,0,0,0,1,solved,2
+rich_3718,cpubbig,1,1 solved,2,2,0,2,2,0,0,0,0,0,solved,2
+fastapi_14306,cpubbig,0,4 patched some of the fix's files,7,2,1,6,1,7,1,0,11,1,some fix functions touched,5+
+fastapi_15588,cpubbig,0,"5 patched all the fix's files, tests still fail",2,2,2,0,0,3,0,1,1,0,"all fix functions touched, still fails",2
+rich_3521,cpubbig,1,1 solved,1,1,0,1,1,0,0,0,4,0,solved,1
+fastapi_13537,cpubbig,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3942,cpubbig,0,2 no patch,5,0,0,5,0,0,1,0,0,1,no patch,5+
+fastapi_14986,cpubbig,0,2 no patch,3,0,0,3,0,1,0,0,2,0,no patch,3-4
+fastapi_15280,cpubbig,0,3 patched only other files,3,1,0,3,1,3,0,1,0,5,no fix function touched,3-4
+rich_3468,cpubbig,0,"5 patched all the fix's files, tests still fail",4,1,0,4,1,2,0,1,2,0,no fix function touched,3-4
+rich_3782,cpubbig,0,3 patched only other files,7,0,0,7,0,2,1,0,1,1,no patch,5+
+fastapi_14616,cpubbig,1,1 solved,2,3,1,1,2,1,0,0,1,1,solved,2
+fastapi_14851,cpubbig,1,1 solved,5,0,0,5,0,12,2,0,6,3,solved,5+
+rich_3675,cpubbig,0,4 patched some of the fix's files,4,1,0,4,1,0,0,0,4,0,no fix function touched,3-4
+rich_3905,cpubbig,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+fastapi_14492,31B-e8-fix,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3934,31B-e8-fix,0,2 no patch,3,0,0,3,0,1,0,0,2,1,no patch,3-4
+fastapi_14448,31B-e8-fix,0,4 patched some of the fix's files,3,1,0,3,1,2,0,0,22,0,no fix function touched,3-4
+rich_3930,31B-e8-fix,0,4 patched some of the fix's files,27,5,2,25,3,11,1,1,33,34,some fix functions touched,5+
+rich_3454,31B-e8-fix,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3953,31B-e8-fix,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,2,0,some fix functions touched,2
+rich_4006,31B-e8-fix,0,"5 patched all the fix's files, tests still fail",2,1,1,1,0,0,0,0,3,0,some fix functions touched,2
+rich_3180,31B-e8-fix,0,2 no patch,4,0,0,4,0,3,0,0,3,4,no patch,3-4
+fastapi_14463,31B-e8-fix,1,1 solved,2,3,2,0,1,0,0,0,0,1,solved,2
+fastapi_14306,31B-e8-fix,0,4 patched some of the fix's files,7,1,1,6,0,7,1,0,11,1,some fix functions touched,5+
+rich_4076,31B-e8-fix,0,2 no patch,1,0,0,1,0,0,0,0,0,0,no patch,1
+fastapi_11194,31B-e8-fix,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+fastapi_14873,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_13537,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1
+rich_3472,31B-e8-fix,0,3 patched only other files,1,1,0,1,1,0,0,0,1,0,no fix function touched,1
+rich_3480,31B-e8-fix,1,1 solved,2,1,0,2,1,0,0,0,0,0,solved,2
+rich_3535,31B-e8-fix,0,4 patched some of the fix's files,2,1,1,1,0,0,0,0,0,0,some fix functions touched,2
+rich_3518,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+fastapi_14986,31B-e8-fix,0,"5 patched all the fix's files, tests still fail",3,2,1,2,1,1,0,0,2,0,some fix functions touched,3-4
+fastapi_15280,31B-e8-fix,0,2 no patch,3,0,0,3,0,3,0,1,0,5,no patch,3-4
+fastapi_14616,31B-e8-fix,1,1 solved,2,1,0,2,1,1,0,0,1,1,solved,2
+rich_3944,31B-e8-fix,0,3 patched only other files,1,2,0,1,2,0,0,0,0,0,no fix function touched,1
+fastapi_14487,31B-e8-fix,0,"5 patched all the fix's files, tests still fail",1,1,1,0,0,1,0,0,0,0,"all fix functions touched, still fails",1
+fastapi_15661,31B-e8-fix,0,3 patched only other files,1,1,0,1,1,9,0,8,11,5,no fix function touched,1
+fastapi_14301,31B-e8-fix,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_3905,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,2,0,solved,1
+rich_3777,31B-e8-fix,0,4 patched some of the fix's files,3,3,0,3,3,0,0,0,4,0,no fix function touched,3-4
+rich_3935,31B-e8-fix,0,3 patched only other files,5,2,0,5,2,0,0,0,3,0,no fix function touched,5+
+rich_3772,31B-e8-fix,0,2 no patch,4,0,0,4,0,0,0,0,4,0,no patch,3-4
+rich_2943,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+rich_3105,31B-e8-fix,0,3 patched only other files,1,1,0,1,1,0,0,0,0,0,no fix function touched,1
+fastapi_15800,31B-e8-fix,0,4 patched some of the fix's files,17,5,2,15,3,34,4,15,64,15,some fix functions touched,5+
+rich_3061,31B-e8-fix,0,"5 patched all the fix's files, tests still fail",12,1,1,11,0,2,0,0,10,0,some fix functions touched,5+
+rich_4079,31B-e8-fix,0,2 no patch,1,0,0,1,0,0,0,0,1,0,no patch,1
+rich_3782,31B-e8-fix,0,2 no patch,7,0,0,7,0,2,1,0,1,1,no patch,5+
+fastapi_13920,31B-e8-fix,0,3 patched only other files,2,9,0,2,9,0,0,0,1,1,no fix function touched,2
+fastapi_5077,31B-e8-fix,1,1 solved,2,2,1,1,1,0,0,0,0,0,solved,2
+rich_4077,31B-e8-fix,1,1 solved,1,1,0,1,1,1,0,0,0,0,solved,1
+rich_3278,31B-e8-fix,1,1 solved,1,1,1,0,0,0,0,0,0,0,solved,1
+rich_2725,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,0,0,solved,1
+rich_3676,31B-e8-fix,1,1 solved,6,2,1,5,1,0,0,0,0,0,solved,5+
+rich_3506,31B-e8-fix,1,1 solved,1,1,0,1,1,0,0,0,1,0,solved,1

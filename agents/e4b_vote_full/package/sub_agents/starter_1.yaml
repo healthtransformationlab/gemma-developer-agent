@@ -1,0 +1,8 @@
+name: starter_1
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: Starts attempt 1 (saves the previous attempt and resets the code).
+instruction: !include ../prompts/starter.md
+include_contents: none
+skills:
+  - skills/attempt
+generate_content_config: !include ../configs/control.yaml

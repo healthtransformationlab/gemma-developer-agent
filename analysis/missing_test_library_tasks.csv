@@ -1,0 +1,22 @@
+instance_id,missing_module_name,task_run_count,solved_run_count,is_reference_pass
+fastapi_12942,inline_snapshot dirty_equals,7,0,false
+fastapi_14246,inline_snapshot,7,0,false
+fastapi_14266,inline_snapshot,8,0,false
+fastapi_14303,dirty_equals,7,0,false
+fastapi_14349,inline_snapshot,6,0,false
+fastapi_14360,dirty_equals,7,0,false
+fastapi_14361,inline_snapshot,8,0,false
+fastapi_14371,dirty_equals,7,0,false
+fastapi_14455,inline_snapshot,8,0,false
+fastapi_14459,inline_snapshot,7,0,false
+fastapi_14482,inline_snapshot,5,0,false
+fastapi_14485,inline_snapshot,6,0,false
+fastapi_14512,inline_snapshot,6,0,false
+fastapi_14583,inline_snapshot,7,0,false
+fastapi_14605,inline_snapshot dirty_equals,5,0,false
+fastapi_14609,inline_snapshot,6,0,false
+fastapi_14953,inline_snapshot,7,0,false
+fastapi_14962,inline_snapshot,7,0,false
+fastapi_14964,inline_snapshot,6,0,false
+fastapi_15030,inline_snapshot,7,0,false
+fastapi_15745,inline_snapshot,8,0,false
